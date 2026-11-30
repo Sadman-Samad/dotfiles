@@ -34,7 +34,7 @@ ln -sf "$PWD/zsh/zprofile"             ~/.zprofile
 ln -sf "$PWD/p10k/p10k.zsh"            ~/.p10k.zsh
 ln -sf "$PWD/ghostty/config"           "$HOME/Library/Application Support/com.mitchellh.ghostty/config"
 ln -sf "$PWD/kitty/kitty.conf"         ~/.config/kitty/kitty.conf
-ln -sfn "$PWD/nvim"                    ~/.config/nvim
+ln -sfn "$PWD/nvim/.config/nvim"       ~/.config/nvim
 
 # 4. Enable in macOS
 #    - AeroSpace: System Settings → General → Login Items → confirm "Allow in Background"
