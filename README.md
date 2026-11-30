@@ -8,8 +8,9 @@ Other branches (`main`, `arch`, `fedora`) hold Linux setups and are **not** affe
 
 ```
 aerospace/aerospace.toml   # AeroSpace tiling WM config
+alacritty/                 # Alacritty config (Catppuccin Mocha, 0.85 opacity)
 brew/Brewfile              # Minimal desktop-app bundle (aerospace, sketchybar, stats, ghostty, kitty, fonts)
-ghostty/config             # Ghostty terminal config
+ghostty/config             # Ghostty terminal config (0.85 background opacity + blur)
 git/gitconfig              # Git config
 kitty/kitty.conf           # Kitty terminal config
 nvim/                      # LazyVim config (TypeScript, Flutter, Prettier, auto-save + format)
@@ -34,6 +35,7 @@ ln -sf "$PWD/zsh/zprofile"             ~/.zprofile
 ln -sf "$PWD/p10k/p10k.zsh"            ~/.p10k.zsh
 ln -sf "$PWD/ghostty/config"           "$HOME/Library/Application Support/com.mitchellh.ghostty/config"
 ln -sf "$PWD/kitty/kitty.conf"         ~/.config/kitty/kitty.conf
+ln -sfn "$PWD/alacritty/.config/alacritty" ~/.config/alacritty
 ln -sfn "$PWD/nvim/.config/nvim"       ~/.config/nvim
 
 # 4. Enable in macOS
