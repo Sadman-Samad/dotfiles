@@ -109,9 +109,8 @@ alias t='tmux-se'
 alias c='clear'
 alias fv='nvim $(fd . -H ~ | fzf --algo=v1 -m --preview="bat --color=always {}")'
 alias fp='tmux-se'
-alias vps='ssh -i ~/.ssh/id_rsa galib@147.93.153.135'
-alias kube_vps='ssh -i ~/.ssh/kube_rsa faisal@13.126.197.249'
-alias local_vps='ssh -i ~/.ssh/kube_rsa root@vm.softcellbd.net -p 65535'
+alias kube_vps='ssh -i ~/.ssh/id_ed25519 faisal@13.126.197.249'
+alias local_vps='ssh -i ~/.ssh/id_ed25519 root@vm.softcellbd.net -p 65535'
 
 # Claude Code aliases
 alias cc='claude'
@@ -203,13 +202,11 @@ eval "$(zoxide init --cmd cd zsh)"
 
 
 ## Completion scripts setup. Remove the following line to uninstall
-[[ -f /home/galib/.dart-cli-completion/zsh-config.zsh ]] && . /home/galib/.dart-cli-completion/zsh-config.zsh || true
+[[ -f "$HOME/.dart-cli-completion/zsh-config.zsh" ]] && . "$HOME/.dart-cli-completion/zsh-config.zsh" || true
 ## [/Completion]
 
-export PATH="/home/galib/.shorebird/bin:$PATH"
-
 # bun completions
-[ -s "/home/galib/.bun/_bun" ] && source "/home/galib/.bun/_bun"
+[ -s "$HOME/.bun/_bun" ] && source "$HOME/.bun/_bun"
 export PATH="$HOME/.shorebird/bin:$PATH"
 
 # Shorebird token conditional activation
@@ -245,19 +242,11 @@ shorebird() {
 export SDKMAN_DIR="$HOME/.sdkman"
 [[ -s "$HOME/.sdkman/bin/sdkman-init.sh" ]] && source "$HOME/.sdkman/bin/sdkman-init.sh"
 
-export PATH="/home/sadman/.local/bin:$PATH"
-
 # Android SDK & JDK
 export ANDROID_HOME=/home/sadman/android-sdk
 export ANDROID_SDK_ROOT=/home/sadman/android-sdk
 export JAVA_HOME=/home/sadman/android-sdk/jdk-17.0.13+11
 export PATH="$JAVA_HOME/bin:$ANDROID_HOME/platform-tools:$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"
-
-# Java/Android SDK
-export JAVA_HOME=/home/sadman/android-sdk/jdk-17.0.13+11
-export ANDROID_HOME=/home/sadman/android-sdk
-export ANDROID_SDK_ROOT=/home/sadman/android-sdk
-export PATH="$JAVA_HOME/bin:$ANDROID_HOME/platform-tools:$PATH"
 
 # opencode
 export PATH=/home/sadman/.opencode/bin:$PATH
