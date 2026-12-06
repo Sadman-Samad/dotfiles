@@ -1,0 +1,49 @@
+model = "gpt-6-sol"
+model_reasoning_effort = "medium"
+[projects."/Users/sadmansamad"]
+trust_level = "trusted"
+
+[projects."/Users/sadmansamad/Documents"]
+trust_level = "trusted"
+
+[projects."/Users/sadmansamad/Documents/Balanced"]
+trust_level = "trusted"
+
+[projects."/Users/sadmansamad/Documents/Balance App"]
+trust_level = "trusted"
+
+[projects."/Users/sadmansamad/Documents/Kube/kube-app-flutter"]
+trust_level = "trusted"
+
+[projects."/Users/sadmansamad/Documents/Balanced Wb"]
+trust_level = "trusted"
+
+[projects."/Users/sadmansamad/Documents/Dana/app-user-react"]
+trust_level = "trusted"
+
+[projects."/Users/sadmansamad/Documents/Balance/Balance App"]
+trust_level = "trusted"
+
+[projects."/Users/sadmansamad/Documents/Dana/karbar"]
+trust_level = "trusted"
+
+[tui]
+screen_reader_detection_done = true
+
+[tui.model_availability_nux]
+"gpt-5.6-sol" = 1
+gpt-6-astra = 4
+"gpt-6.1-sol" = 4
+
+[marketplaces.postman]
+source_type = "git"
+source = "https://github.com/postmanlabs/postman-plugin.git"
+
+[plugins."postman@postman"]
+enabled = true
+
+[hooks.state]
+
+[hooks.state."postman@postman:hooks/codex-hooks.json:session_start:0:0"]
+trusted_hash = "sha256:b67ddd1ece328f5a6f9103ce011bb58adb8411daea644f284732cff85d15cbb3"
+trusted_content_hash = "sha256:7305afe9499971c17526465076887c0a9670affcc50f1a24d09eec59cbb39c9c"

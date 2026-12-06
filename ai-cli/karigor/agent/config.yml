@@ -1,0 +1,10 @@
+providers: 
+  webSearch: auto
+symbolPreset: unicode
+theme: 
+  dark: dark-volcanic
+  light: light
+setupVersion: 1
+modelRoles: 
+  default: xai-oauth/grok-4.3
+defaultThinkingLevel: auto

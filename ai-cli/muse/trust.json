@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "projects": {
+    "/Users/sadmansamad": {
+      "decision": "trusted"
+    },
+    "/Users/sadmansamad/Documents/Dana Invertory": {
+      "decision": "trusted"
+    },
+    "/Users/sadmansamad/Documents/Dana/app-user-react": {
+      "decision": "trusted"
+    },
+    "/Users/sadmansamad/Documents/Dana/karbar": {
+      "decision": "trusted"
+    },
+    "/Users/sadmansamad/Documents/Dana/vrdb": {
+      "decision": "trusted"
+    },
+    "/Users/sadmansamad/Documents/un/Agent Hub": {
+      "decision": "trusted"
+    },
+    "/Users/sadmansamad/Documents/un/PeerDrop": {
+      "decision": "trusted"
+    },
+    "/Users/sadmansamad/Documents/un/agent_hub_rust": {
+      "decision": "trusted"
+    }
+  }
+}

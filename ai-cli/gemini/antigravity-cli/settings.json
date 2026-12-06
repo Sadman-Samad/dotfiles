@@ -1,0 +1,16 @@
+{
+  "model": "Gemini 4 Neon (High)",
+  "trustedWorkspaces": [
+    "/Users/sadmansamad",
+    "/Users/sadmansamad/Documents/dana/vrdb",
+    "/Users/sadmansamad/Documents/dana/karbar",
+    "/Users/sadmansamad/Documents/dana/softcell_flutter",
+    "/Users/sadmansamad/Documents/dana/karbar-app-sdk",
+    "/Users/sadmansamad/Documents/un/PeerDrop",
+    "/Users/sadmansamad/Documents/dana/app-user-react",
+    "/Users/sadmansamad/Documents/un/OS Lab",
+    "/Users/sadmansamad/Documents/un/agent_hub_rust",
+    "/Users/sadmansamad/Documents/Dana Invertory",
+    "/Users/sadmansamad/Documents"
+  ]
+}

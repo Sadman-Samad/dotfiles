@@ -1,0 +1,235 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "aihubmix/coding-glm-5.3-flash-free",
+  "provider": {
+    "aihubmix": {
+      "models": {
+        "coding-glm-5.1-free": {},
+        "coding-glm-5.2-free": {},
+        "coding-glm-5.3-flash-free": {},
+        "coding-glm-5.3-free": {},
+        "coding-minimax-m2.7-free": {},
+        "gemma-4-26b-a4b-it-free": {},
+        "gemma-4-31b-it-free": {},
+        "glm-4.7-flash-free": {},
+        "ling-3.0-flash-free": {},
+        "nemotron-3-nano-omni-30b-a3b-reasoning-free": {},
+        "nemotron-3-super-120b-a12b-free": {},
+        "nemotron-3-ultra-550b-a55b-free": {},
+        "nemotron-3.5-content-safety-free": {},
+        "nemotron-3.5-lightning-free": {},
+        "qwen3.8-flash-free": {},
+        "qwen3.8-max-free": {},
+        "xiaomi-mimo-v2.5-free": {},
+        "xiaomi-mimo-v2.5-pro-free": {}
+      }
+    },
+    "openrouter": {
+      "models": {
+        "baidu/ernie-5.5-flash-preview:free": {},
+        "dots-studio/dots-3-note-preview:free": {},
+        "google/gemma-4-26b-a4b-it:free": {},
+        "google/gemma-4-31b-it:free": {},
+        "google/lyria-3-clip-preview": {},
+        "google/lyria-3-pro-preview": {},
+        "inclusionai/ling-3.2-flash:free": {},
+        "liquid/lfm-3-1.7b:free": {},
+        "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {},
+        "nvidia/nemotron-3-ultra-550b-a55b:free": {},
+        "nvidia/nemotron-3.5-lightning:free": {},
+        "nvidia/nemotron-3.5-super-vl:free": {},
+        "openrouter/free": {},
+        "particle-ai/particle-1:free": {},
+        "recursive/flint-v1.0:free": {}
+      }
+    },
+    "google": {
+      "models": {
+        "gemma-4-26b-a4b-it": {},
+        "gemma-4-31b-it": {},
+        "lyria-3-clip-preview": {},
+        "lyria-3-pro-preview": {}
+      }
+    },
+    "groq": {
+      "models": {
+        "allam-2-7b": {}
+      }
+    },
+    "zai": {
+      "models": {
+        "glm-4.5-flash": {},
+        "glm-4.6v-flash": {},
+        "glm-4.7-flash": {}
+      }
+    },
+    "orcarouter": {
+      "models": {
+        "deepseek/deepseek-v4-flash-free": {},
+        "orcarouter/auto": {},
+        "orcarouter/free": {},
+        "tencent/hy3-free": {},
+        "z-ai/glm-5.3-flash-free": {}
+      }
+    },
+    "coarena": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Coarena",
+      "options": {
+        "baseURL": "https://coarena.ai/api/v1"
+      },
+      "models": {
+        "deepseek-v4-1-flash-1017": {
+          "name": "DeepSeek V4.1 Flash 1017"
+        },
+        "ergo-1-0": {
+          "name": "Ergo 1.0"
+        },
+        "gemini-3-8-flash": {
+          "name": "Gemini 3.8 Flash"
+        },
+        "gemini-4-argon": {
+          "name": "Gemini 4 Argon"
+        },
+        "gemini-4-carbon": {
+          "name": "Gemini 4 Carbon"
+        },
+        "gpt-6-1-sol": {
+          "name": "GPT-6.1 Sol"
+        },
+        "gpt-6-1-terra": {
+          "name": "GPT-6.1 Terra"
+        },
+        "gpt-6-2-astra": {
+          "name": "GPT-6.2 Astra"
+        },
+        "gpt-6-2-sol": {
+          "name": "GPT-6.2 Sol"
+        },
+        "gpt-6-astra": {
+          "name": "GPT-6 Astra"
+        },
+        "gpt-6-luna": {
+          "name": "GPT-6 Luna"
+        },
+        "grok-4-7": {
+          "name": "Grok 4.7"
+        },
+        "hy4": {
+          "name": "Hy4"
+        },
+        "kimi-k2-5": {
+          "name": "Kimi K2.5"
+        },
+        "kimi-k3": {
+          "name": "Kimi K3"
+        },
+        "kimi-k3-1-pro": {
+          "name": "Kimi K3.1 Pro"
+        },
+        "mimo-v2-6-pro": {
+          "name": "MiMo V2.6 Pro"
+        },
+        "ministral-3-14b": {
+          "name": "Ministral 3 14B"
+        },
+        "ministral-3-3b": {
+          "name": "Ministral 3 3B"
+        },
+        "ministral-3-8b": {
+          "name": "Ministral 3 8B"
+        },
+        "mistral-large-3": {
+          "name": "Mistral Large 3"
+        },
+        "nova-2-lite": {
+          "name": "Nova 2 Lite"
+        },
+        "nova-lite": {
+          "name": "Nova Lite"
+        },
+        "nova-pro": {
+          "name": "Nova Pro"
+        }
+      }
+    },
+    "vercel": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Vercel AI Gateway",
+      "env": [
+        "AI_GATEWAY_API_KEY"
+      ],
+      "options": {
+        "baseURL": "https://ai-gateway.vercel.sh/v1"
+      },
+      "models": {
+        "sol": {
+          "id": "openai/gpt-6.1-sol",
+          "name": "GPT-6.1 Sol",
+          "attachment": true,
+          "tool_call": true,
+          "reasoning": true,
+          "limit": {
+            "context": 1050000,
+            "output": 128000
+          }
+        },
+        "terra": {
+          "id": "openai/gpt-6.1-terra",
+          "name": "GPT-6.1 Terra",
+          "attachment": true,
+          "tool_call": true,
+          "reasoning": true,
+          "limit": {
+            "context": 1050000,
+            "output": 128000
+          }
+        },
+        "astra": {
+          "id": "openai/gpt-6-astra",
+          "name": "GPT-6 Astra",
+          "attachment": true,
+          "tool_call": true,
+          "reasoning": true,
+          "limit": {
+            "context": 1050000,
+            "output": 128000
+          }
+        },
+        "sol-6.2": {
+          "id": "openai/gpt-6.2-sol",
+          "name": "GPT-6.2 Sol",
+          "attachment": true,
+          "tool_call": true,
+          "reasoning": true,
+          "limit": {
+            "context": 1050000,
+            "output": 128000
+          }
+        },
+        "astra-6.2": {
+          "id": "openai/gpt-6.2-astra",
+          "name": "GPT-6.2 Astra",
+          "attachment": true,
+          "tool_call": true,
+          "reasoning": true,
+          "limit": {
+            "context": 1050000,
+            "output": 128000
+          }
+        },
+        "luna": {
+          "id": "openai/gpt-6-luna",
+          "name": "GPT-6 Luna",
+          "attachment": true,
+          "tool_call": true,
+          "reasoning": true,
+          "limit": {
+            "context": 1050000,
+            "output": 128000
+          }
+        }
+      }
+    }
+  }
+}

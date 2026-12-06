@@ -1,0 +1,22 @@
+# Never commit AI CLI credentials, tokens, or local databases/history
+auth.json
+secrets.json
+providers.json
+.env
+models.yml
+antigravity-oauth-token
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+*.db-shm
+*.db-wal
+*.lock
+node_modules/
+logs/
+sessions/
+brain/
+conversations/
+history.jsonl
+tui-history.jsonl
+.DS_Store
