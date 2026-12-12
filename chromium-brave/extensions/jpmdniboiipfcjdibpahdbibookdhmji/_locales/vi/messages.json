@@ -1,0 +1,398 @@
+{
+  "extName": {
+    "message": "Tiện ích mở rộng quyền riêng tư cho WhatsApp™ Web"
+  },
+  "extDescription": {
+    "message": "Đây là tiện ích mở rộng bảo mật cho WhatsApp™. Ẩn tin nhắn WhatsApp™ web, phương tiện, ảnh hồ sơ, v.v. cho đến khi bạn di chuột qua chúng. Kiểm soát cài đặt bảo mật của bạn và bảo vệ dữ liệu của bạn."
+  },
+  "extTitle": {
+    "message": "Tiện ích mở rộng quyền riêng tư cho WhatsApp Web"
+  },
+  "settings": {
+    "message": "Cài đặt"
+  },
+  "moreTools": {
+    "message": "Thêm công cụ"
+  },
+  "faqs": {
+    "message": "Câu hỏi thường gặp"
+  },
+  "faqsTitle": {
+    "message": "Câu hỏi thường gặp"
+  },
+  "faqsSubtitle": {
+    "message": "Câu trả lời cho các câu hỏi được hỏi nhiều nhất."
+  },
+  "faqDeepDive": {
+    "message": "Tìm hiểu sâu:"
+  },
+  "faqVideoGuide": {
+    "message": "Hướng dẫn video:"
+  },
+  "faq0Question": {
+    "message": "Công cụ WhatsApp Web Privacy bảo vệ tài khoản và dữ liệu của tôi như thế nào?"
+  },
+  "faq0Answer": {
+    "message": "Công cụ được xây dựng với ưu tiên quyền riêng tư. Nó chạy hoàn toàn ở phía client (trình duyệt của bạn) để che giấu tin nhắn trên màn hình và tên liên hệ khỏi ánh mắt tò mò, đảm bảo dữ liệu trò chuyện riêng tư của bạn không bao giờ rời khỏi máy tính."
+  },
+  "faq1Question": {
+    "message": "Tôi có phải trả phí để sử dụng tiện ích WhatsApp Web Privacy không?"
+  },
+  "faq1Answer": {
+    "message": "Không, hoàn toàn miễn phí. Bạn có thể bảo vệ không gian làm việc hoặc màn hình công cộng bằng cách làm mờ tin nhắn, phương tiện và chi tiết liên hệ mà không cần nâng cấp premium hoặc đăng ký tài khoản."
+  },
+  "faq2Question": {
+    "message": "Làm thế nào để tìm và tham gia nhóm WhatsApp?"
+  },
+  "faq2Intro": {
+    "message": "Tính năng WA Contact Extractor – Group & Link Finder giúp bạn nhanh chóng khám phá các nhóm WhatsApp đang hoạt động. Thay vì dành hàng giờ tìm kiếm liên kết, công cụ này cho phép bạn tìm, phát hiện và tham gia các nhóm WhatsApp liên quan chỉ trong vài cú nhấp chuột."
+  },
+  "faq2StepsTitle": {
+    "message": "Cách hoạt động (các bước đơn giản):"
+  },
+  "faq2Step1": {
+    "message": "Cài đặt và ghim WA Contact Extractor trong Chrome."
+  },
+  "faq2Step2": {
+    "message": "Mở bất kỳ trang web nào chứa liên kết nhóm WhatsApp (ví dụ: blog hoặc kết quả tìm kiếm Google)."
+  },
+  "faq2Step3": {
+    "message": "Khởi chạy tiện ích và mở Link Finder."
+  },
+  "faq2Step4": {
+    "message": "Nhấp \"Find URLs\" để phát hiện tất cả liên kết nhóm trên trang."
+  },
+  "faq2Step5": {
+    "message": "Dùng \"Join Groups\" để tham gia ngay hoặc \"Copy All\" để lưu liên kết."
+  },
+  "faq2Link1Label": {
+    "message": "Hướng dẫn đầy đủ: Cách sử dụng WhatsApp Groups and Links Finder"
+  },
+  "faq2Link2Label": {
+    "message": "Duyệt liên kết nhóm WhatsApp đang hoạt động theo danh mục"
+  },
+  "faq2VideoLabel": {
+    "message": "Xem hướng dẫn video"
+  },
+  "faq3Question": {
+    "message": "Làm thế nào để xuất danh bạ bằng WA Contact Extractor?"
+  },
+  "faq3Intro": {
+    "message": "Bạn có thể nhanh chóng xuất danh bạ nhóm WhatsApp và xây dựng danh sách liên hệ sạch bằng WA Contact Extractor."
+  },
+  "faq3StepsTitle": {
+    "message": "Hướng dẫn từng bước:"
+  },
+  "faq3Step1": {
+    "message": "Mở WhatsApp Web và đảm bảo WA Contact Extractor đã được cài đặt và ghim."
+  },
+  "faq3Step2": {
+    "message": "Nhấp biểu tượng tiện ích và chọn nội dung bạn muốn trích xuất (nhóm, nhãn, trò chuyện, v.v.)."
+  },
+  "faq3Step3": {
+    "message": "Nhấp \"Export Contacts\" để bắt đầu quá trình trích xuất."
+  },
+  "faq3Step4": {
+    "message": "Tải xuống tệp ở định dạng bạn muốn (Excel hoặc CSV)."
+  },
+  "faq3VideoLabel": {
+    "message": "Xem hướng dẫn video"
+  },
+  "faq4Question": {
+    "message": "Làm thế nào để xác minh số điện thoại bằng WA Filter?"
+  },
+  "faq4Intro": {
+    "message": "WA Filter giúp bạn xác định số điện thoại nào đang hoạt động trên WhatsApp để lọc bỏ liên hệ không hợp lệ và cải thiện hiệu suất chiến dịch marketing."
+  },
+  "faq4StepsTitle": {
+    "message": "Hướng dẫn từng bước:"
+  },
+  "faq4Step1": {
+    "message": "Cài đặt WA Filter từ Chrome Web Store và mở WhatsApp Web."
+  },
+  "faq4Step2": {
+    "message": "Dán số trực tiếp vào công cụ hoặc tải lên tệp CSV."
+  },
+  "faq4Step3": {
+    "message": "Nhấp \"Start Filter\" để bắt đầu quá trình xác minh."
+  },
+  "faq4Step4": {
+    "message": "Tải xuống báo cáo hiển thị phân loại số hợp lệ và không hợp lệ."
+  },
+  "faq4VideoLabel": {
+    "message": "Xem hướng dẫn video đầy đủ"
+  },
+  "faq5Question": {
+    "message": "Làm thế nào để gửi tin nhắn hàng loạt bằng Premium Sender?"
+  },
+  "faq5Intro": {
+    "message": "Premium Sender cho phép bạn gửi tin nhắn WhatsApp cá nhân hóa quy mô lớn trong khi duy trì hành vi gửi an toàn để bảo vệ tài khoản."
+  },
+  "faq5StepsTitle": {
+    "message": "Hướng dẫn từng bước:"
+  },
+  "faq5Step1": {
+    "message": "Cài đặt tiện ích Premium Sender."
+  },
+  "faq5Step2": {
+    "message": "Thêm liên hệ thủ công hoặc tải lên bằng tệp Excel hoặc CSV."
+  },
+  "faq5Step3": {
+    "message": "Soạn tin nhắn và sử dụng trường cá nhân hóa (như tên, email hoặc số)."
+  },
+  "faq5Step4": {
+    "message": "Đính kèm tệp nếu cần (hình ảnh, PDF, video, v.v.)."
+  },
+  "faq5Step5": {
+    "message": "Đặt độ trễ giữa các tin nhắn để đảm bảo khoảng thời gian gửi an toàn."
+  },
+  "faq5Step6": {
+    "message": "Nhấp \"Send\" để khởi chạy chiến dịch."
+  },
+  "faq5VideoLabel": {
+    "message": "Xem hướng dẫn từng bước đầy đủ"
+  },
+  "faq6Question": {
+    "message": "Làm thế nào để dịch tin nhắn bằng WhatsApp Web Translator?"
+  },
+  "faq6Intro": {
+    "message": "WhatsApp Web Translator cho phép bạn dịch trò chuyện ngay lập tức sang hơn 100 ngôn ngữ."
+  },
+  "faq6StepsTitle": {
+    "message": "Hướng dẫn từng bước:"
+  },
+  "faq6Step1": {
+    "message": "Cài đặt tiện ích: thêm vào Chrome và ghim lên thanh công cụ để truy cập dễ dàng."
+  },
+  "faq6Step2": {
+    "message": "Dịch một cú nhấp: mở WhatsApp Web, chọn văn bản trong trò chuyện và nhấp biểu tượng dịch."
+  },
+  "faq6Step3": {
+    "message": "Tự động phát hiện: dùng tính năng phát hiện để tự động nhận diện ngôn ngữ không xác định."
+  },
+  "faq6Step4": {
+    "message": "Trả lời bằng bất kỳ ngôn ngữ nào: nhập câu trả lời và dùng biểu tượng để dịch sang ngôn ngữ người nhận trước khi gửi."
+  },
+  "faq6Step5": {
+    "message": "Tự động dịch: bật tính năng tự động dịch thời gian thực để dịch nền liền mạch khi bạn gõ."
+  },
+  "faq6VideoLabel": {
+    "message": "Xem hướng dẫn từng bước đầy đủ"
+  },
+  "faq7Question": {
+    "message": "Làm thế nào để dịch tin nhắn bằng Telegram Web Translator?"
+  },
+  "faq7Intro": {
+    "message": "Telegram Web Translator cung cấp dịch tin nhắn thời gian thực liền mạch ngay trong trình duyệt."
+  },
+  "faq7StepsTitle": {
+    "message": "Hướng dẫn từng bước:"
+  },
+  "faq7Step1": {
+    "message": "Cài đặt tiện ích: thêm Lang Translator for Telegram từ Chrome Web Store và ghim lại."
+  },
+  "faq7Step2": {
+    "message": "Dịch tin nhắn đến: mở Telegram Web, chọn ngôn ngữ đích trong tiện ích và nhấp biểu tượng bên cạnh tin nhắn."
+  },
+  "faq7Step3": {
+    "message": "Nhận diện ngôn ngữ: dùng công cụ \"Detect Language\" nếu nhận tin nhắn bằng ngôn ngữ không quen."
+  },
+  "faq7Step4": {
+    "message": "Dịch câu trả lời: viết tin nhắn bằng ngôn ngữ mẹ đẻ và nhấp biểu tượng dịch để chuyển sang ngôn ngữ người nhận."
+  },
+  "faq7Step5": {
+    "message": "Bật Tự động dịch: kích hoạt công tắc để trò chuyện được dịch tự động theo thời gian thực."
+  },
+  "faq7VideoLabel": {
+    "message": "Xem hướng dẫn từng bước đầy đủ"
+  },
+  "faq8Question": {
+    "message": "Làm thế nào để gửi tin nhắn hàng loạt bằng Telegram Bulk Sender?"
+  },
+  "faq8Intro": {
+    "message": "Telegram Bulk Sender cho phép bạn tiếp cận đối tượng lớn một cách an toàn và hiệu quả."
+  },
+  "faq8StepsTitle": {
+    "message": "Hướng dẫn từng bước:"
+  },
+  "faq8Step1": {
+    "message": "Cài đặt tiện ích: thêm vào Chrome và bật để tự động chuyển hướng đến Telegram Web."
+  },
+  "faq8Step2": {
+    "message": "Thêm liên hệ: nhập số thủ công (kèm mã quốc gia) hoặc tải lên danh sách hàng loạt qua tệp Excel/CSV."
+  },
+  "faq8Step3": {
+    "message": "Soạn tin nhắn: viết văn bản trong vùng tin nhắn. Bạn cũng có thể lưu làm mẫu cho tương lai."
+  },
+  "faq8Step4": {
+    "message": "Đính kèm phương tiện: thêm tối đa 7 tệp đính kèm, bao gồm hình ảnh, video hoặc tài liệu."
+  },
+  "faq8Step5": {
+    "message": "Đặt khoảng thời gian: cấu hình độ trễ (khuyến nghị 15–20 giây) giữa các tin nhắn để gửi an toàn."
+  },
+  "faq8Step6": {
+    "message": "Theo dõi hiệu suất: sau khi gửi, dùng tab \"Reports\" để xem tỷ lệ gửi thành công và tải dữ liệu."
+  },
+  "faq8VideoLabel": {
+    "message": "Xem hướng dẫn từng bước đầy đủ"
+  },
+  "faq9Question": {
+    "message": "Làm thế nào để tải video bằng Telegram Video Downloader?"
+  },
+  "faq9Intro": {
+    "message": "Telegram Video Downloader cho phép lưu phương tiện từ trò chuyện vào thiết bị cục bộ chỉ với một cú nhấp."
+  },
+  "faq9StepsTitle": {
+    "message": "Hướng dẫn từng bước:"
+  },
+  "faq9Step1": {
+    "message": "Cài đặt tiện ích: thêm công cụ vào trình duyệt và ghim lên thanh công cụ."
+  },
+  "faq9Step2": {
+    "message": "Quét video: mở Telegram Web và nhấp biểu tượng tiện ích để xem danh sách video có sẵn trên trang."
+  },
+  "faq9Step3": {
+    "message": "Tải trực tiếp: tìm nút xanh \"Download\" xuất hiện trên hình ảnh và video trong thanh trò chuyện."
+  },
+  "faq9Step4": {
+    "message": "Tải hình ảnh hàng loạt: chuyển sang tab \"Images\" trong tiện ích để xem trước và tải tất cả hình ảnh từ trò chuyện."
+  },
+  "faq9Step5": {
+    "message": "Theo dõi tiến trình: dùng tab \"Downloads\" để theo dõi tiến trình trực tiếp và làm mới trang để đặt lại trình quét."
+  },
+  "faq9VideoLabel": {
+    "message": "Xem hướng dẫn từng bước đầy đủ"
+  },
+  "faq10Question": {
+    "message": "Làm thế nào để dịch tin nhắn bằng Discord Web Translator?"
+  },
+  "faq10Intro": {
+    "message": "Discord Web Translator giúp bạn vượt qua rào cản ngôn ngữ trên máy chủ và DM. Thực hiện các bước sau:"
+  },
+  "faq10StepsTitle": {
+    "message": "Hướng dẫn từng bước:"
+  },
+  "faq10Step1": {
+    "message": "Cài đặt tiện ích: tải và ghim tiện ích Discord Translator vào trình duyệt Chrome."
+  },
+  "faq10Step2": {
+    "message": "Dịch tức thì: mở Discord Web và nhấp biểu tượng dịch trên bất kỳ tin nhắn nào."
+  },
+  "faq10Step3": {
+    "message": "Nhận diện ngôn ngữ: dán văn bản vào công cụ để tự động phát hiện ngôn ngữ nguồn."
+  },
+  "faq10Step4": {
+    "message": "Gửi tin nhắn đã dịch: nhập câu trả lời, chọn ngôn ngữ đích và công cụ sẽ dịch văn bản cho trò chuyện."
+  },
+  "faq10Step5": {
+    "message": "Tự động dịch nền: bật tính năng auto-translate để xử lý tin nhắn đến và đi tự động."
+  },
+  "faq10VideoLabel": {
+    "message": "Xem hướng dẫn từng bước đầy đủ"
+  },
+  "faq11Question": {
+    "message": "Làm thế nào để sao lưu cuộc trò chuyện WhatsApp bằng WA Chat Backup?"
+  },
+  "faq11Intro": {
+    "message": "WA Chat Backup cho phép bạn dễ dàng xuất và lưu các cuộc trò chuyện WhatsApp Web theo số lượng tin nhắn hoặc khoảng ngày, với hỗ trợ nhiều định dạng tệp."
+  },
+  "faq11StepsTitle": {
+    "message": "Hướng dẫn từng bước:"
+  },
+  "faq11Step1": {
+    "message": "Cài đặt tiện ích WA Chat Backup và mở WhatsApp Web."
+  },
+  "faq11Step2": {
+    "message": "Nhấp vào biểu tượng tiện ích và chọn \"Backup based on\" từ menu thả xuống."
+  },
+  "faq11Step3": {
+    "message": "Chọn Count of messages hoặc Date range cho bản sao lưu."
+  },
+  "faq11Step4": {
+    "message": "Bắt đầu sao lưu và chờ cho đến khi các cuộc trò chuyện được xuất."
+  },
+  "faq11Step5": {
+    "message": "Nhấp \"Download Chats\" để lưu các cuộc trò chuyện đã xuất."
+  },
+  "faq11Step6": {
+    "message": "Chọn định dạng bạn muốn, chẳng hạn như HTML, Excel, CSV hoặc JSON, để xem và lưu các cuộc trò chuyện."
+  },
+  "faq11VideoLabel": {
+    "message": "Xem hướng dẫn từng bước đầy đủ"
+  },
+  "toggleAllPrivacy": {
+    "message": "Chuyển đổi tất cả tính năng bảo mật"
+  },
+  "blurIntensity": {
+    "message": "Cường độ làm mờ"
+  },
+  "blurMessages": {
+    "message": "Làm mờ tin nhắn"
+  },
+  "blurLastMessagePreview": {
+    "message": "Làm mờ xem trước tin nhắn cuối cùng"
+  },
+  "blurUserGroupNames": {
+    "message": "Làm mờ tên người dùng/nhóm"
+  },
+  "blurProfilePictures": {
+    "message": "Làm mờ ảnh hồ sơ"
+  },
+  "blurImages": {
+    "message": "Làm mờ hình ảnh"
+  },
+  "blurMediaGallery": {
+    "message": "Làm mờ thư viện phương tiện"
+  },
+  "blurEntireWhatsapp": {
+    "message": "Làm mờ toàn bộ WhatsApp"
+  },
+  "review": {
+    "message": "Đánh giá"
+  },
+  "extPremiumSender": {
+    "message": "Người gửi Premium"
+  },
+  "extWADownloader": {
+    "message": "Trình tải xuống nhóm WhatsApp"
+  },
+  "extWAFilter": {
+    "message": "Bộ lọc số WhatsApp"
+  },
+  "extTGBulkSender": {
+    "message": "Người gửi tin nhắn hàng loạt Telegram"
+  },
+  "extWABackup": {
+    "message": "Sao lưu trò chuyện WhatsApp"
+  },
+  "extWAStatusDownloader": {
+    "message": "Trình tải trạng thái WhatsApp"
+  },
+  "extDCTranslator": {
+    "message": "Trình dịch Discord Web"
+  },
+  "extTGDownloader": {
+    "message": "Trình tải xuống phương tiện Telegram"
+  },
+  "extTGTranslator": {
+    "message": "Trình dịch Telegram Web"
+  },
+  "extWATranslator": {
+    "message": "Trình dịch WhatsApp Web"
+  },
+  "extTGPrivacy": {
+    "message": "Bảo mật Telegram"
+  },
+  "howToUse": {
+    "message": "Cách sử dụng?"
+  },
+  "support": {
+    "message": "Hỗ trợ"
+  },
+  "growOnWA": {
+    "message": "Phát triển trên WA"
+  },
+  "version": {
+    "message": "Phiên bản"
+  }
+} 

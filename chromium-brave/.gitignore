@@ -1,0 +1,23 @@
+# Chromium-generated theme cache — rebuilt on first launch, not source.
+extensions/brave-theme/Cached Theme.pak
+
+# Extension payloads — vendored binary content from the Chrome Web Store and
+# the real Brave profile. Rebuild via:
+#   ~/.config/chromium-brave/bootstrap-extensions.sh
+extensions/bhlhnicpbhignbdhedgjhgdocnmhomnp
+extensions/fdgfkebogiimcoedlicjlajpkdmockpc
+extensions/mbcghjiodcjankhkllfohcgnckhdbkmi
+extensions/cjpalhdlnbpafiamejdnhcphjbkeiagm
+extensions/ddkjiahejlhfcafbddmgiahcphecmpfh
+
+# Extension signing private keys (if --pack-extension is ever used).
+extensions/*.pem
+extensions/*.crx
+extensions/*.update.xml
+
+# macOS metadata
+.DS_Store
+
+# Editor cruft
+*.swp
+*~

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>New Tab</title>
+  <link rel="stylesheet" href="newtab.css">
+</head>
+<body>
+  <div class="clock" id="clock"></div>
+
+  <main class="wrap">
+    <div class="logo-wrap">
+      <img src="brave-lion.svg" alt="Brave" class="logo">
+    </div>
+
+    <form class="search" action="https://search.brave.com/search" method="GET">
+      <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20">
+        <path fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 1 0-.7.7l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0A4.5 4.5 0 1 1 14 9.5 4.5 4.5 0 0 1 9.5 14z"/>
+      </svg>
+      <input type="text" name="q" placeholder="Search the web privately" autocomplete="off" autofocus>
+    </form>
+
+    <div class="shortcuts" id="shortcuts"></div>
+  </main>
+
+  <script src="newtab.js"></script>
+</body>
+</html>

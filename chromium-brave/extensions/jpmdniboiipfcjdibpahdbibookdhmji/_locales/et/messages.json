@@ -1,0 +1,398 @@
+{
+  "extName": {
+    "message": "Privaatsuse laiendus WhatsApp™ Webile"
+  },
+  "extDescription": {
+    "message": "See on WhatsApp™ privaatsuse laiendus. Peidab teie WhatsApp™ veebi sõnumid, meedia, profiilipildi jne, kuni hiir on nende kohal. Kontrollige oma privaatsusseadeid ja kaitsege oma andmeid."
+  },
+  "extTitle": {
+    "message": "Privaatsuse laiendus WhatsApp Webile"
+  },
+  "settings": {
+    "message": "Seaded"
+  },
+  "moreTools": {
+    "message": "Rohkem Tööriistu"
+  },
+  "faqs": {
+    "message": "KKK"
+  },
+  "faqsTitle": {
+    "message": "KKK"
+  },
+  "faqsSubtitle": {
+    "message": "Vastused kõige sagedamini esitatud küsimustele."
+  },
+  "faqDeepDive": {
+    "message": "Sügavam ülevaade:"
+  },
+  "faqVideoGuide": {
+    "message": "Videojuhend:"
+  },
+  "faq0Question": {
+    "message": "Kuidas WhatsApp Webi privaatsustööriist hoiab minu kontot ja andmeid turvaliselt?"
+  },
+  "faq0Answer": {
+    "message": "Tööriist on loodud privaatsusele keskenduva lähenemisega. See töötab puhtalt kliendipoolselt (teie brauseris), et peita teie ekraanil olevaid sõnumeid ja kontaktide nimesid uteliailt vaatajate eest, tagades, et ükski teie privaatse vestluse andmed ei lahku kunagi teie arvutist."
+  },
+  "faq1Question": {
+    "message": "Kas WhatsApp Webi privaatsuslaienduse kasutamise eest tuleb maksta?"
+  },
+  "faq1Answer": {
+    "message": "Ei, see on täiesti tasuta. Saate kaitsta oma tööruumi või avalikku ekraani, hägustades sõnumeid, meediat ja kontaktandmeid ilma premium-täienduse või konto registreerimiseta."
+  },
+  "faq2Question": {
+    "message": "Kuidas leida ja liituda WhatsAppi gruppidega?"
+  },
+  "faq2Intro": {
+    "message": "WA Contact Extractor – Group & Link Finder funktsioon aitab teil kiiresti avastada aktiivseid WhatsAppi gruppe. Linkide otsimisele tundide kulutamise asemel võimaldab see tööriist leida, tuvastada ja liituda asjakohaste WhatsAppi gruppidega vaid mõne klõpsuga."
+  },
+  "faq2StepsTitle": {
+    "message": "Kuidas see töötab (lihtsad sammud):"
+  },
+  "faq2Step1": {
+    "message": "Installige ja kinnitage WA Contact Extractor Chrome'i."
+  },
+  "faq2Step2": {
+    "message": "Avage mis tahes veebileht, mis sisaldab WhatsAppi grupilinkide (nt blogid või Google'i otsingutulemused)."
+  },
+  "faq2Step3": {
+    "message": "Käivitage laiendus ja avage Link Finder."
+  },
+  "faq2Step4": {
+    "message": "Klõpsake \"Find URLs\", et tuvastada kõik grupilinkid lehel."
+  },
+  "faq2Step5": {
+    "message": "Kasutage \"Join Groups\" koheseks liitumiseks või \"Copy All\" linkide salvestamiseks."
+  },
+  "faq2Link1Label": {
+    "message": "Täielik juhend: WhatsApp Groups and Links Finderi kasutamine"
+  },
+  "faq2Link2Label": {
+    "message": "Sirvi aktiivseid WhatsAppi grupilinke kategooriate kaupa"
+  },
+  "faq2VideoLabel": {
+    "message": "Vaadake videoõpetust"
+  },
+  "faq3Question": {
+    "message": "Kuidas eksportida kontakte WA Contact Extractoriga?"
+  },
+  "faq3Intro": {
+    "message": "Saate kiiresti eksportida WhatsAppi grupikontakte ja luua puhtaid kontaktide nimekirju WA Contact Extractoriga."
+  },
+  "faq3StepsTitle": {
+    "message": "Samm-sammult juhised:"
+  },
+  "faq3Step1": {
+    "message": "Avage WhatsApp Web ja veenduge, et WA Contact Extractor on installitud ja kinnitatud."
+  },
+  "faq3Step2": {
+    "message": "Klõpsake laienduse ikoonil ja valige, mida soovite eraldada (grupid, sildid, vestlused jne)."
+  },
+  "faq3Step3": {
+    "message": "Klõpsake \"Export Contacts\", et alustada eraldamisprotsessi."
+  },
+  "faq3Step4": {
+    "message": "Laadige fail alla eelistatud vormingus (Excel või CSV)."
+  },
+  "faq3VideoLabel": {
+    "message": "Vaadake videoõpetust"
+  },
+  "faq4Question": {
+    "message": "Kuidas numbreid WA Filteriga kontrollida?"
+  },
+  "faq4Intro": {
+    "message": "WA Filter aitab teil tuvastada, millised telefoninumbrid on WhatsAppis aktiivsed, et saaksite filtreerida välja kehtetud kontaktid ja parandada oma turunduskampaaniate tulemuslikkust."
+  },
+  "faq4StepsTitle": {
+    "message": "Samm-sammult juhised:"
+  },
+  "faq4Step1": {
+    "message": "Installige WA Filter Chrome Web Store'ist ja avage WhatsApp Web."
+  },
+  "faq4Step2": {
+    "message": "Kleepige numbrid otse tööriista või laadige üles CSV-fail."
+  },
+  "faq4Step3": {
+    "message": "Klõpsake \"Start Filter\", et alustada kontrollimisprotsessi."
+  },
+  "faq4Step4": {
+    "message": "Laadige alla aruanne, mis näitab kehtivate ja kehtetute numbrite jaotust."
+  },
+  "faq4VideoLabel": {
+    "message": "Vaadake täielikku videojuhendit"
+  },
+  "faq5Question": {
+    "message": "Kuidas saata hulksõnumeid Premium Senderiga?"
+  },
+  "faq5Intro": {
+    "message": "Premium Sender võimaldab saata isikupärastatud WhatsAppi sõnumeid suures mahus, säilitades samal ajal turvalised saatmiskäitumised teie konto kaitsmiseks."
+  },
+  "faq5StepsTitle": {
+    "message": "Samm-sammult juhised:"
+  },
+  "faq5Step1": {
+    "message": "Installige Premium Sender laiendus."
+  },
+  "faq5Step2": {
+    "message": "Lisage kontaktid käsitsi või laadige need üles Excel- või CSV-failiga."
+  },
+  "faq5Step3": {
+    "message": "Koostage oma sõnum ja kasutage isikupärastamise välju (nt nimi, e-post või number)."
+  },
+  "faq5Step4": {
+    "message": "Lisage vajadusel manuseid (pildid, PDF-id, videod jne)."
+  },
+  "faq5Step5": {
+    "message": "Määrake sõnumite vahele viivitus, et tagada turvalised saatmise intervallid."
+  },
+  "faq5Step6": {
+    "message": "Klõpsake \"Send\", et käivitada oma kampaania."
+  },
+  "faq5VideoLabel": {
+    "message": "Vaadake täielikku samm-sammult õpetust"
+  },
+  "faq6Question": {
+    "message": "Kuidas tõlkida sõnumeid WhatsApp Web Translatoriga?"
+  },
+  "faq6Intro": {
+    "message": "WhatsApp Web Translator võimaldab teil tõlkida vestlusi koheselt üle 100 keelde."
+  },
+  "faq6StepsTitle": {
+    "message": "Samm-sammult juhised:"
+  },
+  "faq6Step1": {
+    "message": "Installige laiendus: lisage see Chrome'i ja kinnitage see tööriistaribale lihtsa juurdepääsu jaoks."
+  },
+  "faq6Step2": {
+    "message": "Ühe klõpsuga tõlge: avage WhatsApp Web, valige vestluses mis tahes tekst ja klõpsake tõlke ikoonil, et näha seda valitud keeles."
+  },
+  "faq6Step3": {
+    "message": "Automaatne tuvastamine: kasutage tuvastusfunktsiooni tundmatute keelte automaatseks tuvastamiseks."
+  },
+  "faq6Step4": {
+    "message": "Vastake mis tahes keeles: sisestage oma vastus ja kasutage ikooni, et tõlkida see saaja keelde enne saatmist."
+  },
+  "faq6Step5": {
+    "message": "Automaattõlge: lülitage sisse reaalajas automaattõlke funktsioon, et käsitleda taustatõlkeid sujuvalt kirjutamise ajal."
+  },
+  "faq6VideoLabel": {
+    "message": "Vaadake täielikku samm-sammult õpetust"
+  },
+  "faq7Question": {
+    "message": "Kuidas tõlkida sõnumeid Telegram Web Translatoriga?"
+  },
+  "faq7Intro": {
+    "message": "Telegram Web Translator pakub sujuvat, reaalajas sõnumite tõlkimist otse teie brauseris."
+  },
+  "faq7StepsTitle": {
+    "message": "Samm-sammult juhised:"
+  },
+  "faq7Step1": {
+    "message": "Installige laiendus: lisage Lang Translator for Telegram Chrome Web Store'ist ja kinnitage see."
+  },
+  "faq7Step2": {
+    "message": "Tõlkige sissetulevaid sõnumeid: avage Telegram Web, valige laienduses sihtkeel ja klõpsake mis tahes sõnumi kõrval olevat ikooni, et seda tõlkida."
+  },
+  "faq7Step3": {
+    "message": "Tuvastage keeled: kasutage \"Detect Language\" tööriista, kui saate sõnumi tundmatul keeles."
+  },
+  "faq7Step4": {
+    "message": "Tõlkige vastused: kirjutage sõnum oma emakeeles ja klõpsake tõlke ikoonil, et teisendada see saaja keelde."
+  },
+  "faq7Step5": {
+    "message": "Lülitage automaattõlge sisse: aktiveerige lüliti, et vestlused tõlgitaks automaatselt reaalajas."
+  },
+  "faq7VideoLabel": {
+    "message": "Vaadake täielikku samm-sammult õpetust"
+  },
+  "faq8Question": {
+    "message": "Kuidas saata hulksõnumeid Telegram Bulk Senderiga?"
+  },
+  "faq8Intro": {
+    "message": "Telegram Bulk Sender võimaldab jõuda suure auditooriumini turvaliselt ja tõhusalt."
+  },
+  "faq8StepsTitle": {
+    "message": "Samm-sammult juhised:"
+  },
+  "faq8Step1": {
+    "message": "Installige laiendus: lisage see Chrome'i ja lülitage see sisse, et automaatselt suunata Telegram Webi."
+  },
+  "faq8Step2": {
+    "message": "Lisage kontaktid: sisestage numbrid käsitsi (riigikoodidega) või laadige üles hulkinimekiri Excel/CSV-failiga."
+  },
+  "faq8Step3": {
+    "message": "Koostage oma sõnum: kirjutage tekst sõnumi alale. Saate need ka mallidena tulevaseks kasutamiseks salvestada."
+  },
+  "faq8Step4": {
+    "message": "Lisage meedia: lisage kuni 7 manust, sealhulgas pildid, videod või dokumendid."
+  },
+  "faq8Step5": {
+    "message": "Määrake ajavahe: seadistage viivitus (soovitatav 15–20 sekundit) sõnumite vahele turvalise kohaletoimetamise tagamiseks."
+  },
+  "faq8Step6": {
+    "message": "Jälgige tulemuslikkust: pärast saatmist kasutage vahekaarti \"Reports\", et vaadata kohaletoimetamise edukuse suhtarvu ja alla laadida andmeid."
+  },
+  "faq8VideoLabel": {
+    "message": "Vaadake täielikku samm-sammult õpetust"
+  },
+  "faq9Question": {
+    "message": "Kuidas alla laadida videoid Telegram Video Downloaderiga?"
+  },
+  "faq9Intro": {
+    "message": "Telegram Video Downloader võimaldab salvestada vestluste meediat kohalikule seadmele vaid ühe klõpsuga."
+  },
+  "faq9StepsTitle": {
+    "message": "Samm-sammult juhised:"
+  },
+  "faq9Step1": {
+    "message": "Installige laiendus: lisage tööriist brauserisse ja veenduge, et see on kinnitatud tööriistaribale."
+  },
+  "faq9Step2": {
+    "message": "Skaneerige videod: avage Telegram Web ja klõpsake laienduse ikoonil, et näha nimekirja kõigist praegusel lehel saadaolevatest videotest."
+  },
+  "faq9Step3": {
+    "message": "Otsene allalaadimine: otsige rohelist \"Download\" nuppu, mis ilmub otse piltide ja videote peale teie vestluse ribal."
+  },
+  "faq9Step4": {
+    "message": "Hulgpildid: lülitage laienduse vahekaardile \"Images\", et eelvaadata ja alla laadida kõik pildid vestlusest korraga."
+  },
+  "faq9Step5": {
+    "message": "Jälgige edenemist: kasutage vahekaarti \"Downloads\" reaalajas edenemise jälgimiseks ja värskendage lehte skanneri lähtestamiseks."
+  },
+  "faq9VideoLabel": {
+    "message": "Vaadake täielikku samm-sammult õpetust"
+  },
+  "faq10Question": {
+    "message": "Kuidas tõlkida sõnumeid Discord Web Translatoriga?"
+  },
+  "faq10Intro": {
+    "message": "Discord Web Translator aitab murda keelebarjääre serverites ja privaatsõnumites. Järgige neid samme:"
+  },
+  "faq10StepsTitle": {
+    "message": "Samm-sammult juhised:"
+  },
+  "faq10Step1": {
+    "message": "Installige laiendus: laadige alla ja kinnitage Discord Translator laiendus oma Chrome'i brauserisse."
+  },
+  "faq10Step2": {
+    "message": "Kohene tõlge: avage Discord Web ja klõpsake mis tahes sõnumi tõlke ikoonil, et kohe näha tõlgitud versiooni."
+  },
+  "faq10Step3": {
+    "message": "Keele tuvastamine: kleepige mis tahes tekst tööriista, et automaatselt tuvastada selle lähtekeel."
+  },
+  "faq10Step4": {
+    "message": "Saatke tõlgitud sõnumeid: sisestage oma vastus, valige sihtkeel ja tööriist tõlgib teie teksti vestluse jaoks."
+  },
+  "faq10Step5": {
+    "message": "Taustal automaattõlge: lubage automaattõlke funktsioon, et sissetulevaid ja väljuvaid sõnumeid käsitletaks automaatselt."
+  },
+  "faq10VideoLabel": {
+    "message": "Vaadake täielikku samm-sammult õpetust"
+  },
+  "faq11Question": {
+    "message": "Kuidas varundada WhatsAppi vestlusi rakendusega WA Chat Backup?"
+  },
+  "faq11Intro": {
+    "message": "WA Chat Backup võimaldab hõlpsasti eksportida ja salvestada WhatsApp Webi vestlusi sõnumite arvu või kuupäevavahemiku järgi ning toetab mitut failivormingut."
+  },
+  "faq11StepsTitle": {
+    "message": "Samm-sammult juhised:"
+  },
+  "faq11Step1": {
+    "message": "Installige laiendus WA Chat Backup ja avage WhatsApp Web."
+  },
+  "faq11Step2": {
+    "message": "Klõpsake laienduse ikooni ja valige rippmenüüst „Backup based on“."
+  },
+  "faq11Step3": {
+    "message": "Valige varukoopia jaoks Count of messages või Date range."
+  },
+  "faq11Step4": {
+    "message": "Alustage varundamist ja oodake, kuni vestlused on eksporditud."
+  },
+  "faq11Step5": {
+    "message": "Eksporditud vestluste salvestamiseks klõpsake „Download Chats“."
+  },
+  "faq11Step6": {
+    "message": "Valige eelistatud vorming, näiteks HTML, Excel, CSV või JSON, et vestlusi vaadata ja talletada."
+  },
+  "faq11VideoLabel": {
+    "message": "Vaadake täielikku samm-sammult õpetust"
+  },
+  "toggleAllPrivacy": {
+    "message": "Lülita Kõik Privaatsusfunktsioonid"
+  },
+  "blurIntensity": {
+    "message": "Hägustuse Intensiivsus"
+  },
+  "blurMessages": {
+    "message": "Hägusta Sõnumid"
+  },
+  "blurLastMessagePreview": {
+    "message": "Hägusta Viimase Sõnumi Eelvaade"
+  },
+  "blurUserGroupNames": {
+    "message": "Hägusta Kasutaja/Grupi Nimed"
+  },
+  "blurProfilePictures": {
+    "message": "Hägusta Profiilipildid"
+  },
+  "blurImages": {
+    "message": "Hägusta Pildid"
+  },
+  "blurMediaGallery": {
+    "message": "Hägusta Meediagalerii"
+  },
+  "blurEntireWhatsapp": {
+    "message": "Hägusta Kogu WhatsApp"
+  },
+  "review": {
+    "message": "Ülevaade"
+  },
+  "extPremiumSender": {
+    "message": "Premium Saatja"
+  },
+  "extWADownloader": {
+    "message": "WhatsApp Grupi Allalaadija"
+  },
+  "extWAFilter": {
+    "message": "WhatsApp Numbri Filter"
+  },
+  "extTGBulkSender": {
+    "message": "Telegram Hulgisõnumi Saatja"
+  },
+  "extWABackup": {
+    "message": "WhatsApp vestluste varukoopia"
+  },
+  "extWAStatusDownloader": {
+    "message": "WhatsApp staatuse allalaadija"
+  },
+  "extDCTranslator": {
+    "message": "Discord Web tõlkija"
+  },
+  "extTGDownloader": {
+    "message": "Telegram Meedia Allalaadija"
+  },
+  "extTGTranslator": {
+    "message": "Telegram Web tõlkija"
+  },
+  "extWATranslator": {
+    "message": "WhatsApp Web tõlkija"
+  },
+  "extTGPrivacy": {
+    "message": "Telegram Privaatsus"
+  },
+  "howToUse": {
+    "message": "Kuidas kasutada?"
+  },
+  "support": {
+    "message": "Tugi"
+  },
+  "growOnWA": {
+    "message": "Kasva WA-s"
+  },
+  "version": {
+    "message": "Versioon"
+  }
+} 

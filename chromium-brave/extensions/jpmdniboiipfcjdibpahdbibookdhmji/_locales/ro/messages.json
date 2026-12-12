@@ -1,0 +1,398 @@
+{
+  "extName": {
+    "message": "Extensie de confidențialitate pentru WhatsApp™ Web"
+  },
+  "extDescription": {
+    "message": "Aceasta este o extensie de confidențialitate pentru WhatsApp™. Ascunde mesajele WhatsApp™ web, media, pozele de profil etc. până când treceți mouse-ul peste ele. Controlați setările de confidențialitate și protejați-vă datele."
+  },
+  "extTitle": {
+    "message": "Extensie de confidențialitate pentru WhatsApp Web"
+  },
+  "settings": {
+    "message": "Setări"
+  },
+  "moreTools": {
+    "message": "Mai multe instrumente"
+  },
+  "faqs": {
+    "message": "Întrebări frecvente"
+  },
+  "faqsTitle": {
+    "message": "Întrebări frecvente"
+  },
+  "faqsSubtitle": {
+    "message": "Răspunsuri la cele mai frecvente întrebări."
+  },
+  "faqDeepDive": {
+    "message": "Analiză detaliată:"
+  },
+  "faqVideoGuide": {
+    "message": "Ghid video:"
+  },
+  "faq0Question": {
+    "message": "Cum menține instrumentul de confidențialitate WhatsApp Web contul și datele mele în siguranță?"
+  },
+  "faq0Answer": {
+    "message": "Instrumentul este construit cu o abordare axată pe confidențialitate. Rulează exclusiv pe partea clientului (în browserul dvs.) pentru a ascunde mesajele de pe ecran și numele contactelor de priviri indiscrete, asigurându-se că niciunul dintre datele private ale chatului nu părăsesc computerul."
+  },
+  "faq1Question": {
+    "message": "Trebuie să plătesc pentru a folosi extensia de confidențialitate WhatsApp Web?"
+  },
+  "faq1Answer": {
+    "message": "Nu, este complet gratuită. Puteți proteja spațiul de lucru sau ecranul public estompând mesajele, media și detaliile contactelor fără upgrade premium sau înregistrare de cont."
+  },
+  "faq2Question": {
+    "message": "Cum să găsiți și să vă alăturați grupurilor WhatsApp?"
+  },
+  "faq2Intro": {
+    "message": "Funcția WA Contact Extractor – Group & Link Finder vă ajută să descoperiți rapid grupuri WhatsApp active. În loc să petreceți ore căutând linkuri, acest instrument vă permite să găsiți, detectați și să vă alăturați grupurilor relevante în doar câteva clicuri."
+  },
+  "faq2StepsTitle": {
+    "message": "Cum funcționează (pași simpli):"
+  },
+  "faq2Step1": {
+    "message": "Instalați și fixați WA Contact Extractor în Chrome."
+  },
+  "faq2Step2": {
+    "message": "Deschideți orice pagină web care conține linkuri de grup WhatsApp (de ex., bloguri sau rezultate Google)."
+  },
+  "faq2Step3": {
+    "message": "Lansați extensia și deschideți Link Finder."
+  },
+  "faq2Step4": {
+    "message": "Faceți clic pe \"Find URLs\" pentru a detecta toate linkurile de grup de pe pagină."
+  },
+  "faq2Step5": {
+    "message": "Folosiți \"Join Groups\" pentru a vă alătura instant sau \"Copy All\" pentru a salva linkurile."
+  },
+  "faq2Link1Label": {
+    "message": "Ghid complet: Cum să folosiți WhatsApp Groups and Links Finder"
+  },
+  "faq2Link2Label": {
+    "message": "Răsfoiți linkuri active de grup WhatsApp pe categorii"
+  },
+  "faq2VideoLabel": {
+    "message": "Urmăriți tutorialul video"
+  },
+  "faq3Question": {
+    "message": "Cum să exportați contacte folosind WA Contact Extractor?"
+  },
+  "faq3Intro": {
+    "message": "Puteți exporta rapid contactele din grupurile WhatsApp și construi liste de contacte curate folosind WA Contact Extractor."
+  },
+  "faq3StepsTitle": {
+    "message": "Instrucțiuni pas cu pas:"
+  },
+  "faq3Step1": {
+    "message": "Deschideți WhatsApp Web și asigurați-vă că WA Contact Extractor este instalat și fixat."
+  },
+  "faq3Step2": {
+    "message": "Faceți clic pe pictograma extensiei și alegeți ce doriți să extrageți (grupuri, etichete, chat-uri etc.)."
+  },
+  "faq3Step3": {
+    "message": "Faceți clic pe \"Export Contacts\" pentru a începe procesul de extragere."
+  },
+  "faq3Step4": {
+    "message": "Descărcați fișierul în formatul preferat (Excel sau CSV)."
+  },
+  "faq3VideoLabel": {
+    "message": "Urmăriți tutorialul video"
+  },
+  "faq4Question": {
+    "message": "Cum să verificați numerele folosind WA Filter?"
+  },
+  "faq4Intro": {
+    "message": "WA Filter vă ajută să identificați ce numere de telefon sunt active pe WhatsApp, astfel încât să puteți filtra contactele invalide și să îmbunătățiți performanța campaniilor de marketing."
+  },
+  "faq4StepsTitle": {
+    "message": "Instrucțiuni pas cu pas:"
+  },
+  "faq4Step1": {
+    "message": "Instalați WA Filter din Chrome Web Store și deschideți WhatsApp Web."
+  },
+  "faq4Step2": {
+    "message": "Lipiți numerele direct în instrument sau încărcați un fișier CSV."
+  },
+  "faq4Step3": {
+    "message": "Faceți clic pe \"Start Filter\" pentru a începe procesul de verificare."
+  },
+  "faq4Step4": {
+    "message": "Descărcați raportul care arată defalcarea numerelor valide și invalide."
+  },
+  "faq4VideoLabel": {
+    "message": "Urmăriți ghidul video complet"
+  },
+  "faq5Question": {
+    "message": "Cum să trimiteți mesaje în masă folosind Premium Sender?"
+  },
+  "faq5Intro": {
+    "message": "Premium Sender vă permite să trimiteți mesaje WhatsApp personalizate la scară, menținând comportamente de trimitere sigure pentru a vă proteja contul."
+  },
+  "faq5StepsTitle": {
+    "message": "Instrucțiuni pas cu pas:"
+  },
+  "faq5Step1": {
+    "message": "Instalați extensia Premium Sender."
+  },
+  "faq5Step2": {
+    "message": "Adăugați contacte manual sau încărcați-le folosind un fișier Excel sau CSV."
+  },
+  "faq5Step3": {
+    "message": "Compuneți mesajul și folosiți câmpuri de personalizare (cum ar fi nume, e-mail sau număr)."
+  },
+  "faq5Step4": {
+    "message": "Atașați fișiere dacă este necesar (imagini, PDF-uri, videoclipuri etc.)."
+  },
+  "faq5Step5": {
+    "message": "Setați o întârziere între mesaje pentru a asigura intervale de livrare sigure."
+  },
+  "faq5Step6": {
+    "message": "Faceți clic pe \"Send\" pentru a lansa campania."
+  },
+  "faq5VideoLabel": {
+    "message": "Urmăriți tutorialul complet pas cu pas"
+  },
+  "faq6Question": {
+    "message": "Cum să traduceți mesaje folosind WhatsApp Web Translator?"
+  },
+  "faq6Intro": {
+    "message": "WhatsApp Web Translator vă permite să traduceți chat-urile instant în peste 100 de limbi."
+  },
+  "faq6StepsTitle": {
+    "message": "Instrucțiuni pas cu pas:"
+  },
+  "faq6Step1": {
+    "message": "Instalați extensia: Adăugați-o în Chrome și fixați-o pe bara de instrumente pentru acces ușor."
+  },
+  "faq6Step2": {
+    "message": "Traducere cu un clic: Deschideți WhatsApp Web, selectați orice text dintr-un chat și faceți clic pe pictograma traducătorului."
+  },
+  "faq6Step3": {
+    "message": "Detectare automată: Folosiți funcția de detectare pentru a identifica automat limbile necunoscute."
+  },
+  "faq6Step4": {
+    "message": "Răspundeți în orice limbă: Tastați răspunsul și folosiți pictograma pentru a-l traduce în limba destinatarului înainte de trimitere."
+  },
+  "faq6Step5": {
+    "message": "Traducere automată: Activați funcția de traducere automată în timp real pentru traduceri în fundal pe măsură ce tastați."
+  },
+  "faq6VideoLabel": {
+    "message": "Urmăriți tutorialul complet pas cu pas"
+  },
+  "faq7Question": {
+    "message": "Cum să traduceți mesaje folosind Telegram Web Translator?"
+  },
+  "faq7Intro": {
+    "message": "Telegram Web Translator oferă traducere de mesaje în timp real, direct în browser."
+  },
+  "faq7StepsTitle": {
+    "message": "Instrucțiuni pas cu pas:"
+  },
+  "faq7Step1": {
+    "message": "Instalați extensia: Adăugați Lang Translator for Telegram din Chrome Web Store și fixați-o."
+  },
+  "faq7Step2": {
+    "message": "Traduceți mesajele primite: Deschideți Telegram Web, alegeți limba țintă în extensie și faceți clic pe pictograma de lângă mesaj."
+  },
+  "faq7Step3": {
+    "message": "Identificați limbile: Folosiți instrumentul \"Detect Language\" dacă primiți un mesaj într-o limbă necunoscută."
+  },
+  "faq7Step4": {
+    "message": "Traduceți răspunsurile: Scrieți mesajul în limba maternă și faceți clic pe pictograma traducătorului pentru a-l converti în limba destinatarului."
+  },
+  "faq7Step5": {
+    "message": "Activați traducerea automată: Activați comutatorul pentru a avea chat-urile traduse automat în timp real."
+  },
+  "faq7VideoLabel": {
+    "message": "Urmăriți tutorialul complet pas cu pas"
+  },
+  "faq8Question": {
+    "message": "Cum să trimiteți mesaje în masă folosind Telegram Bulk Sender?"
+  },
+  "faq8Intro": {
+    "message": "Telegram Bulk Sender vă permite să ajungeți la un public larg în mod sigur și eficient."
+  },
+  "faq8StepsTitle": {
+    "message": "Instrucțiuni pas cu pas:"
+  },
+  "faq8Step1": {
+    "message": "Instalați extensia: Adăugați-o în Chrome și activați-o pentru redirecționare automată către Telegram Web."
+  },
+  "faq8Step2": {
+    "message": "Adăugați contacte: Tastați manual numerele (cu cod de țară) sau încărcați o listă în masă prin fișier Excel/CSV."
+  },
+  "faq8Step3": {
+    "message": "Compuneți mesajul: Scrieți textul în zona de mesaje. Puteți salva acestea ca șabloane pentru viitor."
+  },
+  "faq8Step4": {
+    "message": "Atașați media: Adăugați până la 7 atașamente, inclusiv imagini, videoclipuri sau documente."
+  },
+  "faq8Step5": {
+    "message": "Setați intervalul de timp: Configurați o întârziere (recomandat 15–20 secunde) între mesaje pentru livrare sigură."
+  },
+  "faq8Step6": {
+    "message": "Urmăriți performanța: După trimitere, folosiți fila \"Reports\" pentru rapoarte de livrare și descărcare date."
+  },
+  "faq8VideoLabel": {
+    "message": "Urmăriți tutorialul complet pas cu pas"
+  },
+  "faq9Question": {
+    "message": "Cum să descărcați videoclipuri folosind Telegram Video Downloader?"
+  },
+  "faq9Intro": {
+    "message": "Telegram Video Downloader vă permite să salvați media din chat-uri pe dispozitivul local cu un singur clic."
+  },
+  "faq9StepsTitle": {
+    "message": "Instrucțiuni pas cu pas:"
+  },
+  "faq9Step1": {
+    "message": "Instalați extensia: Adăugați instrumentul în browser și asigurați-vă că este fixat pe bara de instrumente."
+  },
+  "faq9Step2": {
+    "message": "Scanați videoclipurile: Deschideți Telegram Web și faceți clic pe pictograma extensiei pentru lista videoclipurilor disponibile."
+  },
+  "faq9Step3": {
+    "message": "Descărcare directă: Căutați butonul verde \"Download\" de deasupra imaginilor și videoclipurilor din bara de chat."
+  },
+  "faq9Step4": {
+    "message": "Imagini în masă: Comutați la fila \"Images\" din extensie pentru a previzualiza și descărca toate imaginile dintr-un chat."
+  },
+  "faq9Step5": {
+    "message": "Monitorizați progresul: Folosiți fila \"Downloads\" pentru progres live și reîmprospătați pagina pentru a reseta scanerul."
+  },
+  "faq9VideoLabel": {
+    "message": "Urmăriți tutorialul complet pas cu pas"
+  },
+  "faq10Question": {
+    "message": "Cum să traduceți mesaje folosind Discord Web Translator?"
+  },
+  "faq10Intro": {
+    "message": "Discord Web Translator vă ajută să depășiți barierele lingvistice pe servere și în DM. Urmați acești pași:"
+  },
+  "faq10StepsTitle": {
+    "message": "Instrucțiuni pas cu pas:"
+  },
+  "faq10Step1": {
+    "message": "Instalați extensia: Descărcați și fixați extensia Discord Translator în Chrome."
+  },
+  "faq10Step2": {
+    "message": "Traducere instantanee: Deschideți Discord Web și faceți clic pe pictograma traducătorului pe orice mesaj."
+  },
+  "faq10Step3": {
+    "message": "Identificare limbă: Lipiți orice text în instrument pentru a detecta automat limba sursă."
+  },
+  "faq10Step4": {
+    "message": "Trimiteți mesaje traduse: Tastați răspunsul, selectați limba țintă, iar instrumentul va traduce textul pentru chat."
+  },
+  "faq10Step5": {
+    "message": "Traducere automată în fundal: Activați funcția auto-translate pentru mesaje primite și trimise automat."
+  },
+  "faq10VideoLabel": {
+    "message": "Urmăriți tutorialul complet pas cu pas"
+  },
+  "faq11Question": {
+    "message": "Cum fac o copie de rezervă a conversațiilor WhatsApp cu WA Chat Backup?"
+  },
+  "faq11Intro": {
+    "message": "WA Chat Backup vă permite să exportați și să salvați ușor conversațiile WhatsApp Web după numărul de mesaje sau intervalul de date, cu suport pentru mai multe formate de fișier."
+  },
+  "faq11StepsTitle": {
+    "message": "Instrucțiuni pas cu pas:"
+  },
+  "faq11Step1": {
+    "message": "Instalați extensia WA Chat Backup și deschideți WhatsApp Web."
+  },
+  "faq11Step2": {
+    "message": "Faceți clic pe pictograma extensiei și selectați „Backup based on” din meniul derulant."
+  },
+  "faq11Step3": {
+    "message": "Alegeți Count of messages sau Date range pentru copia de rezervă."
+  },
+  "faq11Step4": {
+    "message": "Porniți copia de rezervă și așteptați până când conversațiile sunt exportate."
+  },
+  "faq11Step5": {
+    "message": "Faceți clic pe „Download Chats” pentru a salva conversațiile exportate."
+  },
+  "faq11Step6": {
+    "message": "Alegeți formatul preferat, cum ar fi HTML, Excel, CSV sau JSON, pentru a vizualiza și stoca conversațiile."
+  },
+  "faq11VideoLabel": {
+    "message": "Urmăriți tutorialul complet pas cu pas"
+  },
+  "toggleAllPrivacy": {
+    "message": "Comutați toate funcțiile de confidențialitate"
+  },
+  "blurIntensity": {
+    "message": "Intensitatea estompării"
+  },
+  "blurMessages": {
+    "message": "Estompați mesajele"
+  },
+  "blurLastMessagePreview": {
+    "message": "Estompați previzualizarea ultimului mesaj"
+  },
+  "blurUserGroupNames": {
+    "message": "Estompați numele utilizatorilor/grupurilor"
+  },
+  "blurProfilePictures": {
+    "message": "Estompați pozele de profil"
+  },
+  "blurImages": {
+    "message": "Estompați imaginile"
+  },
+  "blurMediaGallery": {
+    "message": "Estompați galeria media"
+  },
+  "blurEntireWhatsapp": {
+    "message": "Estompați întregul WhatsApp"
+  },
+  "review": {
+    "message": "Recenzie"
+  },
+  "extPremiumSender": {
+    "message": "Expeditor Premium"
+  },
+  "extWADownloader": {
+    "message": "Descărcător de grupuri WhatsApp"
+  },
+  "extWAFilter": {
+    "message": "Filtru de numere WhatsApp"
+  },
+  "extTGBulkSender": {
+    "message": "Expeditor de mesaje în masă Telegram"
+  },
+  "extWABackup": {
+    "message": "Backup chat WhatsApp"
+  },
+  "extWAStatusDownloader": {
+    "message": "Descărcător de statusuri WhatsApp"
+  },
+  "extDCTranslator": {
+    "message": "Traducător Discord Web"
+  },
+  "extTGDownloader": {
+    "message": "Descărcător de media Telegram"
+  },
+  "extTGTranslator": {
+    "message": "Traducător Telegram Web"
+  },
+  "extWATranslator": {
+    "message": "Traducător WhatsApp Web"
+  },
+  "extTGPrivacy": {
+    "message": "Confidențialitate Telegram"
+  },
+  "howToUse": {
+    "message": "Cum se folosește?"
+  },
+  "support": {
+    "message": "Asistență"
+  },
+  "growOnWA": {
+    "message": "Crește pe WA"
+  },
+  "version": {
+    "message": "Versiune"
+  }
+} 

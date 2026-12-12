@@ -1,0 +1,398 @@
+{
+  "extName": {
+    "message": "WhatsApp™ Web 隱私擴充功能"
+  },
+  "extDescription": {
+    "message": "WhatsApp™ Web 隱私擴充功能。隱藏訊息、媒體和圖片直到滑鼠懸停。控制隱私設定並保護資料。"
+  },
+  "extTitle": {
+    "message": "WhatsApp 網頁版隱私擴充功能"
+  },
+  "settings": {
+    "message": "設定"
+  },
+  "moreTools": {
+    "message": "更多工具"
+  },
+  "faqs": {
+    "message": "常見問題"
+  },
+  "faqsTitle": {
+    "message": "常見問題"
+  },
+  "faqsSubtitle": {
+    "message": "最常見問題的解答。"
+  },
+  "faqDeepDive": {
+    "message": "深入了解："
+  },
+  "faqVideoGuide": {
+    "message": "影片指南："
+  },
+  "faq0Question": {
+    "message": "WhatsApp Web Privacy 工具如何保護我的帳戶和資料？"
+  },
+  "faq0Answer": {
+    "message": "此工具以隱私為首要原則建構。它完全在用戶端（您的瀏覽器）執行，隱藏螢幕上的訊息和聯絡人姓名，防止旁人窺視，確保您的私人聊天資料不會離開您的電腦。"
+  },
+  "faq1Question": {
+    "message": "使用 WhatsApp Web Privacy 擴充功能需要付費嗎？"
+  },
+  "faq1Answer": {
+    "message": "不需要，完全免費。您可以透過模糊訊息、媒體和聯絡人詳情來保護工作區或公共螢幕，無需進階升級或帳戶註冊。"
+  },
+  "faq2Question": {
+    "message": "如何尋找並加入 WhatsApp 群組？"
+  },
+  "faq2Intro": {
+    "message": "WA Contact Extractor – Group & Link Finder 功能可協助您快速發現活躍的 WhatsApp 群組。無需花費數小時搜尋連結，只需幾次點擊即可找到、偵測並加入相關 WhatsApp 群組。"
+  },
+  "faq2StepsTitle": {
+    "message": "使用方法（簡單步驟）："
+  },
+  "faq2Step1": {
+    "message": "在 Chrome 中安裝並固定 WA Contact Extractor。"
+  },
+  "faq2Step2": {
+    "message": "開啟任何包含 WhatsApp 群組連結的網頁（例如部落格或 Google 搜尋結果）。"
+  },
+  "faq2Step3": {
+    "message": "啟動擴充功能並開啟 Link Finder。"
+  },
+  "faq2Step4": {
+    "message": "點擊 \"Find URLs\" 偵測頁面上的所有群組連結。"
+  },
+  "faq2Step5": {
+    "message": "使用 \"Join Groups\" 立即加入，或使用 \"Copy All\" 儲存連結。"
+  },
+  "faq2Link1Label": {
+    "message": "完整指南：如何使用 WhatsApp Groups and Links Finder"
+  },
+  "faq2Link2Label": {
+    "message": "按類別瀏覽活躍的 WhatsApp 群組連結"
+  },
+  "faq2VideoLabel": {
+    "message": "觀看影片教學"
+  },
+  "faq3Question": {
+    "message": "如何使用 WA Contact Extractor 匯出聯絡人？"
+  },
+  "faq3Intro": {
+    "message": "您可以使用 WA Contact Extractor 快速匯出 WhatsApp 群組聯絡人並建立乾淨的聯絡人清單。"
+  },
+  "faq3StepsTitle": {
+    "message": "逐步說明："
+  },
+  "faq3Step1": {
+    "message": "開啟 WhatsApp Web 並確保 WA Contact Extractor 已安裝並固定。"
+  },
+  "faq3Step2": {
+    "message": "點擊擴充功能圖示並選擇要擷取的內容（群組、標籤、聊天等）。"
+  },
+  "faq3Step3": {
+    "message": "點擊 \"Export Contacts\" 開始擷取程序。"
+  },
+  "faq3Step4": {
+    "message": "以偏好的格式（Excel 或 CSV）下載檔案。"
+  },
+  "faq3VideoLabel": {
+    "message": "觀看影片教學"
+  },
+  "faq4Question": {
+    "message": "如何使用 WA Filter 驗證號碼？"
+  },
+  "faq4Intro": {
+    "message": "WA Filter 協助您識別哪些電話號碼在 WhatsApp 上處於活躍狀態，以便過濾無效聯絡人並提高行銷活動效果。"
+  },
+  "faq4StepsTitle": {
+    "message": "逐步說明："
+  },
+  "faq4Step1": {
+    "message": "從 Chrome Web Store 安裝 WA Filter 並開啟 WhatsApp Web。"
+  },
+  "faq4Step2": {
+    "message": "直接將號碼貼到工具中或上傳 CSV 檔案。"
+  },
+  "faq4Step3": {
+    "message": "點擊 \"Start Filter\" 開始驗證程序。"
+  },
+  "faq4Step4": {
+    "message": "下載顯示有效和無效號碼明細的報告。"
+  },
+  "faq4VideoLabel": {
+    "message": "觀看完整影片指南"
+  },
+  "faq5Question": {
+    "message": "如何使用 Premium Sender 傳送批量訊息？"
+  },
+  "faq5Intro": {
+    "message": "Premium Sender 允許您大規模傳送個人化 WhatsApp 訊息，同時保持安全的傳送行為以保護您的帳戶。"
+  },
+  "faq5StepsTitle": {
+    "message": "逐步說明："
+  },
+  "faq5Step1": {
+    "message": "安裝 Premium Sender 擴充功能。"
+  },
+  "faq5Step2": {
+    "message": "手動新增聯絡人或使用 Excel 或 CSV 檔案上傳。"
+  },
+  "faq5Step3": {
+    "message": "撰寫訊息並使用個人化欄位（如姓名、電子郵件或號碼）。"
+  },
+  "faq5Step4": {
+    "message": "如需要，附加檔案（圖片、PDF、影片等）。"
+  },
+  "faq5Step5": {
+    "message": "設定訊息之間的延遲以確保安全的傳送間隔。"
+  },
+  "faq5Step6": {
+    "message": "點擊 \"Send\" 啟動您的活動。"
+  },
+  "faq5VideoLabel": {
+    "message": "觀看完整逐步教學"
+  },
+  "faq6Question": {
+    "message": "如何使用 WhatsApp Web Translator 翻譯訊息？"
+  },
+  "faq6Intro": {
+    "message": "WhatsApp Web Translator 可讓您將聊天即時翻譯成 100 多種語言。"
+  },
+  "faq6StepsTitle": {
+    "message": "逐步說明："
+  },
+  "faq6Step1": {
+    "message": "安裝擴充功能：新增到 Chrome 並固定到工具列以便存取。"
+  },
+  "faq6Step2": {
+    "message": "一鍵翻譯：開啟 WhatsApp Web，選取聊天中的文字並點擊翻譯圖示。"
+  },
+  "faq6Step3": {
+    "message": "自動偵測：使用偵測功能自動識別未知語言。"
+  },
+  "faq6Step4": {
+    "message": "用任何語言回覆：輸入回覆並使用圖示在傳送前翻譯成收件人的語言。"
+  },
+  "faq6Step5": {
+    "message": "自動翻譯：開啟即時自動翻譯功能，在輸入時無縫進行背景翻譯。"
+  },
+  "faq6VideoLabel": {
+    "message": "觀看完整逐步教學"
+  },
+  "faq7Question": {
+    "message": "如何使用 Telegram Web Translator 翻譯訊息？"
+  },
+  "faq7Intro": {
+    "message": "Telegram Web Translator 可在瀏覽器中提供無縫的即時訊息翻譯。"
+  },
+  "faq7StepsTitle": {
+    "message": "逐步說明："
+  },
+  "faq7Step1": {
+    "message": "安裝擴充功能：從 Chrome Web Store 新增 Lang Translator for Telegram 並固定。"
+  },
+  "faq7Step2": {
+    "message": "翻譯收到的訊息：開啟 Telegram Web，在擴充功能中選擇目標語言並點擊訊息旁的圖示。"
+  },
+  "faq7Step3": {
+    "message": "識別語言：如收到不熟悉語言的訊息，請使用 \"Detect Language\" 工具。"
+  },
+  "faq7Step4": {
+    "message": "翻譯回覆：用母語撰寫訊息並點擊翻譯圖示轉換為收件人的語言。"
+  },
+  "faq7Step5": {
+    "message": "啟用自動翻譯：開啟開關以即時自動翻譯聊天。"
+  },
+  "faq7VideoLabel": {
+    "message": "觀看完整逐步教學"
+  },
+  "faq8Question": {
+    "message": "如何使用 Telegram Bulk Sender 傳送批量訊息？"
+  },
+  "faq8Intro": {
+    "message": "Telegram Bulk Sender 可讓您安全高效地觸及大量受眾。"
+  },
+  "faq8StepsTitle": {
+    "message": "逐步說明："
+  },
+  "faq8Step1": {
+    "message": "安裝擴充功能：新增到 Chrome 並開啟以自動跳轉到 Telegram Web。"
+  },
+  "faq8Step2": {
+    "message": "新增聯絡人：手動輸入號碼（含國家代碼）或透過 Excel/CSV 檔案上傳批量清單。"
+  },
+  "faq8Step3": {
+    "message": "撰寫訊息：在訊息區域輸入文字。也可儲存為範本供將來使用。"
+  },
+  "faq8Step4": {
+    "message": "附加媒體：最多新增 7 個附件，包括圖片、影片或文件。"
+  },
+  "faq8Step5": {
+    "message": "設定時間間隔：設定訊息之間的延遲（建議 15–20 秒）以確保安全傳送。"
+  },
+  "faq8Step6": {
+    "message": "追蹤效果：傳送後使用 \"Reports\" 分頁查看送達成功率並下載資料。"
+  },
+  "faq8VideoLabel": {
+    "message": "觀看完整逐步教學"
+  },
+  "faq9Question": {
+    "message": "如何使用 Telegram Video Downloader 下載影片？"
+  },
+  "faq9Intro": {
+    "message": "Telegram Video Downloader 可一鍵將聊天中的媒體儲存到本機裝置。"
+  },
+  "faq9StepsTitle": {
+    "message": "逐步說明："
+  },
+  "faq9Step1": {
+    "message": "安裝擴充功能：將工具新增到瀏覽器並固定到工具列。"
+  },
+  "faq9Step2": {
+    "message": "掃描影片：開啟 Telegram Web 並點擊擴充功能圖示查看目前頁面所有可用影片。"
+  },
+  "faq9Step3": {
+    "message": "直接下載：在聊天列的圖片和影片上方尋找綠色 \"Download\" 按鈕。"
+  },
+  "faq9Step4": {
+    "message": "批量圖片：切換到擴充功能中的 \"Images\" 分頁以預覽並一次下載聊天中的所有圖片。"
+  },
+  "faq9Step5": {
+    "message": "監控進度：使用 \"Downloads\" 分頁追蹤即時進度，重新整理頁面以重設掃描器。"
+  },
+  "faq9VideoLabel": {
+    "message": "觀看完整逐步教學"
+  },
+  "faq10Question": {
+    "message": "如何使用 Discord Web Translator 翻譯訊息？"
+  },
+  "faq10Intro": {
+    "message": "Discord Web Translator 協助您突破伺服器和私訊中的語言障礙。請依下列步驟操作："
+  },
+  "faq10StepsTitle": {
+    "message": "逐步說明："
+  },
+  "faq10Step1": {
+    "message": "安裝擴充功能：下載並將 Discord Translator 擴充功能固定到 Chrome 瀏覽器。"
+  },
+  "faq10Step2": {
+    "message": "即時翻譯：開啟 Discord Web 並點擊任意訊息上的翻譯圖示。"
+  },
+  "faq10Step3": {
+    "message": "語言識別：將文字貼到工具中以自動偵測來源語言。"
+  },
+  "faq10Step4": {
+    "message": "傳送翻譯訊息：輸入回覆、選擇目標語言，工具將為聊天翻譯文字。"
+  },
+  "faq10Step5": {
+    "message": "背景自動翻譯：啟用 auto-translate 功能以自動處理收發的訊息。"
+  },
+  "faq10VideoLabel": {
+    "message": "觀看完整逐步教學"
+  },
+  "faq11Question": {
+    "message": "如何使用 WA Chat Backup 備份 WhatsApp 聊天紀錄？"
+  },
+  "faq11Intro": {
+    "message": "WA Chat Backup 可讓你依訊息數量或日期範圍輕鬆匯出並儲存 WhatsApp Web 聊天紀錄，並支援多種檔案格式。"
+  },
+  "faq11StepsTitle": {
+    "message": "逐步說明："
+  },
+  "faq11Step1": {
+    "message": "安裝 WA Chat Backup 擴充功能並開啟 WhatsApp Web。"
+  },
+  "faq11Step2": {
+    "message": "點選擴充功能圖示，從下拉式選單中選擇「Backup based on」。"
+  },
+  "faq11Step3": {
+    "message": "選擇 Count of messages 或 Date range 作為備份方式。"
+  },
+  "faq11Step4": {
+    "message": "開始備份，並等待聊天紀錄匯出完成。"
+  },
+  "faq11Step5": {
+    "message": "點選「Download Chats」以儲存已匯出的對話。"
+  },
+  "faq11Step6": {
+    "message": "選擇你偏好的格式，例如 HTML、Excel、CSV 或 JSON，以便檢視和儲存聊天紀錄。"
+  },
+  "faq11VideoLabel": {
+    "message": "觀看完整逐步教學"
+  },
+  "toggleAllPrivacy": {
+    "message": "切換所有隱私功能"
+  },
+  "blurIntensity": {
+    "message": "模糊強度"
+  },
+  "blurMessages": {
+    "message": "模糊訊息"
+  },
+  "blurLastMessagePreview": {
+    "message": "模糊最後訊息預覽"
+  },
+  "blurUserGroupNames": {
+    "message": "模糊使用者/群組名稱"
+  },
+  "blurProfilePictures": {
+    "message": "模糊個人資料圖片"
+  },
+  "blurImages": {
+    "message": "模糊圖片"
+  },
+  "blurMediaGallery": {
+    "message": "模糊媒體庫"
+  },
+  "blurEntireWhatsapp": {
+    "message": "模糊整個 WhatsApp"
+  },
+  "review": {
+    "message": "評價"
+  },
+  "extPremiumSender": {
+    "message": "進階傳送者"
+  },
+  "extWADownloader": {
+    "message": "WhatsApp 群組下載器"
+  },
+  "extWAFilter": {
+    "message": "WhatsApp 號碼過濾器"
+  },
+  "extTGBulkSender": {
+    "message": "Telegram 批量訊息傳送器"
+  },
+  "extWABackup": {
+    "message": "WhatsApp 聊天備份"
+  },
+  "extWAStatusDownloader": {
+    "message": "WhatsApp 狀態下載器"
+  },
+  "extDCTranslator": {
+    "message": "Discord Web 翻譯器"
+  },
+  "extTGDownloader": {
+    "message": "Telegram 媒體下載器"
+  },
+  "extTGTranslator": {
+    "message": "Telegram Web 翻譯器"
+  },
+  "extWATranslator": {
+    "message": "WhatsApp Web 翻譯器"
+  },
+  "extTGPrivacy": {
+    "message": "Telegram 隱私"
+  },
+  "howToUse": {
+    "message": "如何使用？"
+  },
+  "support": {
+    "message": "支援"
+  },
+  "growOnWA": {
+    "message": "在 WA 上成長"
+  },
+  "version": {
+    "message": "版本"
+  }
+} 

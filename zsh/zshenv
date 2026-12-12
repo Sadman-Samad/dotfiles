@@ -1,2 +1,4 @@
 export PATH="/Users/sadmansamad/flutter/bin:$PATH"
-. "$HOME/.cargo/env"
+# brew's rust has no ~/.cargo/env; keep cargo bins on PATH and source rustup env when present
+export PATH="$HOME/.cargo/bin:$PATH"
+[ -s "$HOME/.cargo/env" ] && . "$HOME/.cargo/env"

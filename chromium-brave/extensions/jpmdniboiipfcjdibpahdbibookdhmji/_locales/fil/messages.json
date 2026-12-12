@@ -1,0 +1,398 @@
+{
+  "extName": {
+    "message": "Privacy Extension para sa WhatsApp™ Web"
+  },
+  "extDescription": {
+    "message": "Ito ay extension ng privacy para sa WhatsApp™. Itinatago ang iyong mga mensahe sa WhatsApp™ web, media, profile picture, atbp. hanggang sa i-hover mo ang mouse sa mga ito. Kontrolin ang iyong mga setting ng privacy at protektahan ang iyong data."
+  },
+  "extTitle": {
+    "message": "Privacy Extension para sa WhatsApp Web"
+  },
+  "settings": {
+    "message": "Mga Setting"
+  },
+  "moreTools": {
+    "message": "Marami pang Tools"
+  },
+  "faqs": {
+    "message": "Mga FAQ"
+  },
+  "faqsTitle": {
+    "message": "Mga FAQ"
+  },
+  "faqsSubtitle": {
+    "message": "Mga sagot sa pinakamadalas itanong na mga katanungan."
+  },
+  "faqDeepDive": {
+    "message": "Mas Malalim na Pagtalakay:"
+  },
+  "faqVideoGuide": {
+    "message": "Gabay sa Video:"
+  },
+  "faq0Question": {
+    "message": "Paano pinapanatiling ligtas ng WhatsApp Web Privacy tool ang aking account at data?"
+  },
+  "faq0Answer": {
+    "message": "Ang tool ay binuo na may privacy-first na approach. Tumatakbo ito nang client-side lang (sa iyong browser) upang itago ang iyong mga mensahe sa screen at pangalan ng contact mula sa mga mapusok na mata, tinitiyak na walang pribadong chat data ang aalis sa iyong computer."
+  },
+  "faq1Question": {
+    "message": "Kailangan ko bang magbayad para gamitin ang WhatsApp Web Privacy extension?"
+  },
+  "faq1Answer": {
+    "message": "Hindi, ito ay ganap na libre. Maaari mong protektahan ang iyong workspace o pampublikong screen sa pamamagitan ng pag-blur sa mga mensahe, media, at detalye ng contact nang hindi kailangan ng premium upgrade o pagrehistro ng account."
+  },
+  "faq2Question": {
+    "message": "Paano Maghanap at Sumali sa WhatsApp Groups?"
+  },
+  "faq2Intro": {
+    "message": "Ang WA Contact Extractor – Group & Link Finder feature ay tumutulong sa iyo na mabilis na matuklasan ang mga aktibong WhatsApp group. Sa halip na gumugol ng oras sa paghahanap ng mga link, pinapayagan ka ng tool na ito na maghanap, matukoy, at sumali sa mga relevant na WhatsApp group sa ilang click lang."
+  },
+  "faq2StepsTitle": {
+    "message": "Paano Ito Gumagana (Simpleng Hakbang):"
+  },
+  "faq2Step1": {
+    "message": "I-install at i-pin ang WA Contact Extractor sa Chrome."
+  },
+  "faq2Step2": {
+    "message": "Buksan ang anumang webpage na may mga WhatsApp group link (hal. mga blog o Google search results)."
+  },
+  "faq2Step3": {
+    "message": "Ilunsad ang extension at buksan ang Link Finder."
+  },
+  "faq2Step4": {
+    "message": "I-click ang \"Find URLs\" upang matukoy ang lahat ng group link sa page."
+  },
+  "faq2Step5": {
+    "message": "Gamitin ang \"Join Groups\" para sumali agad o \"Copy All\" para i-save ang mga link."
+  },
+  "faq2Link1Label": {
+    "message": "Kumpletong gabay: Paano gamitin ang WhatsApp Groups and Links Finder"
+  },
+  "faq2Link2Label": {
+    "message": "Mag-browse ng mga aktibong WhatsApp group link ayon sa kategorya"
+  },
+  "faq2VideoLabel": {
+    "message": "Panoorin ang video tutorial"
+  },
+  "faq3Question": {
+    "message": "Paano Mag-export ng Contacts Gamit ang WA Contact Extractor?"
+  },
+  "faq3Intro": {
+    "message": "Maaari mong mabilis na i-export ang mga WhatsApp group contact at bumuo ng malinis na contact list gamit ang WA Contact Extractor."
+  },
+  "faq3StepsTitle": {
+    "message": "Mga Hakbang-hakbang na Tagubilin:"
+  },
+  "faq3Step1": {
+    "message": "Buksan ang WhatsApp Web at tiyaking naka-install at naka-pin ang WA Contact Extractor."
+  },
+  "faq3Step2": {
+    "message": "I-click ang icon ng extension at piliin kung ano ang gusto mong i-extract (mga group, label, chat, atbp.)."
+  },
+  "faq3Step3": {
+    "message": "I-click ang \"Export Contacts\" upang simulan ang extraction process."
+  },
+  "faq3Step4": {
+    "message": "I-download ang file sa iyong gustong format (Excel o CSV)."
+  },
+  "faq3VideoLabel": {
+    "message": "Panoorin ang video tutorial"
+  },
+  "faq4Question": {
+    "message": "Paano I-verify ang mga Numero Gamit ang WA Filter?"
+  },
+  "faq4Intro": {
+    "message": "Tumutulong ang WA Filter na matukoy kung aling mga phone number ang aktibo sa WhatsApp upang ma-filter mo ang mga invalid na contact at mapabuti ang performance ng iyong marketing campaign."
+  },
+  "faq4StepsTitle": {
+    "message": "Mga Hakbang-hakbang na Tagubilin:"
+  },
+  "faq4Step1": {
+    "message": "I-install ang WA Filter mula sa Chrome Web Store at buksan ang WhatsApp Web."
+  },
+  "faq4Step2": {
+    "message": "I-paste ang mga numero direkta sa tool o mag-upload ng CSV file."
+  },
+  "faq4Step3": {
+    "message": "I-click ang \"Start Filter\" upang simulan ang verification process."
+  },
+  "faq4Step4": {
+    "message": "I-download ang report na nagpapakita ng breakdown ng valid at invalid na mga numero."
+  },
+  "faq4VideoLabel": {
+    "message": "Panoorin ang buong video guide"
+  },
+  "faq5Question": {
+    "message": "Paano Magpadala ng Bulk Messages Gamit ang Premium Sender?"
+  },
+  "faq5Intro": {
+    "message": "Pinapayagan ka ng Premium Sender na magpadala ng personalized na WhatsApp messages sa malaking scale habang pinapanatili ang ligtas na sending behavior upang protektahan ang iyong account."
+  },
+  "faq5StepsTitle": {
+    "message": "Mga Hakbang-hakbang na Tagubilin:"
+  },
+  "faq5Step1": {
+    "message": "I-install ang Premium Sender extension."
+  },
+  "faq5Step2": {
+    "message": "Magdagdag ng contacts manually o i-upload gamit ang Excel o CSV file."
+  },
+  "faq5Step3": {
+    "message": "Gumawa ng mensahe at gumamit ng personalization fields (tulad ng pangalan, email, o numero)."
+  },
+  "faq5Step4": {
+    "message": "Mag-attach ng files kung kinakailangan (mga larawan, PDF, video, atbp.)."
+  },
+  "faq5Step5": {
+    "message": "Mag-set ng delay sa pagitan ng mga mensahe upang matiyak ang ligtas na delivery intervals."
+  },
+  "faq5Step6": {
+    "message": "I-click ang \"Send\" upang ilunsad ang iyong campaign."
+  },
+  "faq5VideoLabel": {
+    "message": "Panoorin ang kumpletong step-by-step tutorial"
+  },
+  "faq6Question": {
+    "message": "Paano Isalin ang mga Mensahe Gamit ang WhatsApp Web Translator?"
+  },
+  "faq6Intro": {
+    "message": "Pinapayagan ka ng WhatsApp Web Translator na isalin agad ang iyong mga chat sa higit sa 100 wika."
+  },
+  "faq6StepsTitle": {
+    "message": "Mga Hakbang-hakbang na Tagubilin:"
+  },
+  "faq6Step1": {
+    "message": "I-install ang extension: idagdag ito sa Chrome at i-pin sa toolbar para sa madaling access."
+  },
+  "faq6Step2": {
+    "message": "One-click translation: buksan ang WhatsApp Web, pumili ng anumang text sa chat, at i-click ang translator icon upang makita ito sa iyong napiling wika."
+  },
+  "faq6Step3": {
+    "message": "Automatic Detection: gamitin ang detection feature upang awtomatikong matukoy ang mga hindi kilalang wika."
+  },
+  "faq6Step4": {
+    "message": "Sumagot sa anumang wika: i-type ang iyong sagot at gamitin ang icon upang isalin ito sa wika ng tatanggap bago ipadala."
+  },
+  "faq6Step5": {
+    "message": "Auto-Translate: i-on ang real-time auto-translate feature upang hawakan ang background translations nang seamless habang nagta-type ka."
+  },
+  "faq6VideoLabel": {
+    "message": "Panoorin ang kumpletong step-by-step tutorial"
+  },
+  "faq7Question": {
+    "message": "Paano Isalin ang mga Mensahe Gamit ang Telegram Web Translator?"
+  },
+  "faq7Intro": {
+    "message": "Nagbibigay ang Telegram Web Translator ng seamless, real-time na message translation direkta sa iyong browser."
+  },
+  "faq7StepsTitle": {
+    "message": "Mga Hakbang-hakbang na Tagubilin:"
+  },
+  "faq7Step1": {
+    "message": "I-install ang extension: idagdag ang Lang Translator for Telegram mula sa Chrome Web Store at i-pin ito."
+  },
+  "faq7Step2": {
+    "message": "Isalin ang mga papasok na mensahe: buksan ang Telegram Web, piliin ang target language sa extension, at i-click ang icon sa tabi ng anumang mensahe upang isalin ito."
+  },
+  "faq7Step3": {
+    "message": "Tukuyin ang mga wika: gamitin ang \"Detect Language\" tool kung makakatanggap ka ng mensahe sa hindi pamilyar na wika."
+  },
+  "faq7Step4": {
+    "message": "Isalin ang mga sagot: isulat ang mensahe sa iyong sariling wika at i-click ang translator icon upang i-convert ito sa wika ng tatanggap."
+  },
+  "faq7Step5": {
+    "message": "I-enable ang Auto-Translate: i-activate ang toggle upang awtomatikong maisalin ang iyong mga chat sa real-time."
+  },
+  "faq7VideoLabel": {
+    "message": "Panoorin ang kumpletong step-by-step tutorial"
+  },
+  "faq8Question": {
+    "message": "Paano Magpadala ng Bulk Messages Gamit ang Telegram Bulk Sender?"
+  },
+  "faq8Intro": {
+    "message": "Pinapayagan ka ng Telegram Bulk Sender na maabot ang malaking audience nang ligtas at mahusay."
+  },
+  "faq8StepsTitle": {
+    "message": "Mga Hakbang-hakbang na Tagubilin:"
+  },
+  "faq8Step1": {
+    "message": "I-install ang extension: idagdag ito sa Chrome at i-toggle upang awtomatikong mag-redirect sa Telegram Web."
+  },
+  "faq8Step2": {
+    "message": "Magdagdag ng contacts: manually i-type ang mga numero (may country codes) o mag-upload ng bulk list via Excel/CSV file."
+  },
+  "faq8Step3": {
+    "message": "Gumawa ng mensahe: isulat ang text sa message area. Maaari mo ring i-save ang mga ito bilang templates para sa future use."
+  },
+  "faq8Step4": {
+    "message": "Mag-attach ng media: magdagdag ng hanggang 7 attachments, kasama ang mga larawan, video, o documents."
+  },
+  "faq8Step5": {
+    "message": "Mag-set ng Time Gap: i-configure ang delay (inirerekomenda 15–20 segundo) sa pagitan ng mga mensahe upang matiyak ang ligtas na delivery."
+  },
+  "faq8Step6": {
+    "message": "Subaybayan ang performance: pagkatapos magpadala, gamitin ang \"Reports\" tab upang makita ang delivery success ratios at i-download ang iyong data."
+  },
+  "faq8VideoLabel": {
+    "message": "Panoorin ang kumpletong step-by-step tutorial"
+  },
+  "faq9Question": {
+    "message": "Paano Mag-download ng Videos Gamit ang Telegram Video Downloader?"
+  },
+  "faq9Intro": {
+    "message": "Pinapayagan ka ng Telegram Video Downloader na i-save ang media mula sa mga chat sa iyong local device sa isang click lang."
+  },
+  "faq9StepsTitle": {
+    "message": "Mga Hakbang-hakbang na Tagubilin:"
+  },
+  "faq9Step1": {
+    "message": "I-install ang extension: idagdag ang tool sa browser at tiyaking naka-pin sa toolbar."
+  },
+  "faq9Step2": {
+    "message": "I-scan ang mga video: buksan ang Telegram Web at i-click ang extension icon upang makita ang listahan ng lahat ng available na video sa current page."
+  },
+  "faq9Step3": {
+    "message": "Direct Download: hanapin ang berdeng \"Download\" button na lumalabas direkta sa mga larawan at video sa chat bar mo."
+  },
+  "faq9Step4": {
+    "message": "Bulk Images: lumipat sa \"Images\" tab sa extension upang i-preview at i-download ang lahat ng larawan mula sa isang chat nang sabay-sabay."
+  },
+  "faq9Step5": {
+    "message": "Subaybayan ang Progress: gamitin ang \"Downloads\" tab upang subaybayan ang live progress, at i-refresh ang page upang i-reset ang scanner."
+  },
+  "faq9VideoLabel": {
+    "message": "Panoorin ang kumpletong step-by-step tutorial"
+  },
+  "faq10Question": {
+    "message": "Paano isalin ang mga mensahe gamit ang Discord Web Translator?"
+  },
+  "faq10Intro": {
+    "message": "Tumutulong ang Discord Web Translator na basagin ang language barriers sa mga server at DM. Sundin ang mga hakbang na ito:"
+  },
+  "faq10StepsTitle": {
+    "message": "Mga Hakbang-hakbang na Tagubilin:"
+  },
+  "faq10Step1": {
+    "message": "I-install ang extension: i-download at i-pin ang Discord Translator extension sa iyong Chrome browser."
+  },
+  "faq10Step2": {
+    "message": "Instant Translation: buksan ang Discord Web at i-click ang translator icon sa anumang mensahe upang agad makita ang translated version."
+  },
+  "faq10Step3": {
+    "message": "Language Identification: i-paste ang anumang text sa tool upang awtomatikong matukoy ang source language nito."
+  },
+  "faq10Step4": {
+    "message": "Magpadala ng translated messages: i-type ang sagot, piliin ang target language, at isasalin ng tool ang text mo para sa chat."
+  },
+  "faq10Step5": {
+    "message": "Background Auto-Translation: i-enable ang auto-translate feature upang awtomatikong mahawakan ang papasok at papalabas na mga mensahe."
+  },
+  "faq10VideoLabel": {
+    "message": "Panoorin ang kumpletong step-by-step tutorial"
+  },
+  "faq11Question": {
+    "message": "Paano mag-backup ng mga chat sa WhatsApp gamit ang WA Chat Backup?"
+  },
+  "faq11Intro": {
+    "message": "Hinahayaan ka ng WA Chat Backup na madaling i-export at i-save ang mga chat sa WhatsApp Web ayon sa bilang ng mensahe o hanay ng petsa, na may suporta para sa maraming format ng file."
+  },
+  "faq11StepsTitle": {
+    "message": "Mga Hakbang-hakbang na Tagubilin:"
+  },
+  "faq11Step1": {
+    "message": "I-install ang extension na WA Chat Backup at buksan ang WhatsApp Web."
+  },
+  "faq11Step2": {
+    "message": "I-click ang icon ng extension at piliin ang \"Backup based on\" mula sa dropdown."
+  },
+  "faq11Step3": {
+    "message": "Piliin ang Count of messages o Date range para sa iyong backup."
+  },
+  "faq11Step4": {
+    "message": "Simulan ang backup at hintaying ma-export ang iyong mga chat."
+  },
+  "faq11Step5": {
+    "message": "I-click ang \"Download Chats\" para i-save ang mga na-export na pag-uusap."
+  },
+  "faq11Step6": {
+    "message": "Piliin ang gusto mong format, gaya ng HTML, Excel, CSV, o JSON, para tingnan at itago ang iyong mga chat."
+  },
+  "faq11VideoLabel": {
+    "message": "Panoorin ang kumpletong step-by-step tutorial"
+  },
+  "toggleAllPrivacy": {
+    "message": "I-toggle ang Lahat ng Privacy Features"
+  },
+  "blurIntensity": {
+    "message": "Intensidad ng Blur"
+  },
+  "blurMessages": {
+    "message": "I-blur ang mga Mensahe"
+  },
+  "blurLastMessagePreview": {
+    "message": "I-blur ang Preview ng Huling Mensahe"
+  },
+  "blurUserGroupNames": {
+    "message": "I-blur ang mga Pangalan ng User/Grupo"
+  },
+  "blurProfilePictures": {
+    "message": "I-blur ang mga Larawan sa Profile"
+  },
+  "blurImages": {
+    "message": "I-blur ang mga Larawan"
+  },
+  "blurMediaGallery": {
+    "message": "I-blur ang Media Gallery"
+  },
+  "blurEntireWhatsapp": {
+    "message": "I-blur ang Buong WhatsApp"
+  },
+  "review": {
+    "message": "Review"
+  },
+  "extPremiumSender": {
+    "message": "Premium na Tagapadala"
+  },
+  "extWADownloader": {
+    "message": "Tagapag-download ng WhatsApp Group"
+  },
+  "extWAFilter": {
+    "message": "Filter ng WhatsApp Number"
+  },
+  "extTGBulkSender": {
+    "message": "Tagapadala ng Bulk Message sa Telegram"
+  },
+  "extWABackup": {
+    "message": "Backup ng WhatsApp Chat"
+  },
+  "extWAStatusDownloader": {
+    "message": "Tagapag-download ng Status ng WhatsApp"
+  },
+  "extDCTranslator": {
+    "message": "Discord Web Translator"
+  },
+  "extTGDownloader": {
+    "message": "Tagapag-download ng Media sa Telegram"
+  },
+  "extTGTranslator": {
+    "message": "Telegram Web Translator"
+  },
+  "extWATranslator": {
+    "message": "WhatsApp Web Translator"
+  },
+  "extTGPrivacy": {
+    "message": "Privacy ng Telegram"
+  },
+  "howToUse": {
+    "message": "Paano gamitin?"
+  },
+  "support": {
+    "message": "Suporta"
+  },
+  "growOnWA": {
+    "message": "Lumago sa WA"
+  },
+  "version": {
+    "message": "Bersyon"
+  }
+} 

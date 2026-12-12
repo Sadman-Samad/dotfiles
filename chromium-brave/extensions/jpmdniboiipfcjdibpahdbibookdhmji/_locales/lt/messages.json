@@ -1,0 +1,398 @@
+{
+  "extName": {
+    "message": "Privatumo plėtinys WhatsApp™ Web"
+  },
+  "extDescription": {
+    "message": "Tai yra WhatsApp™ privatumo plėtinys. Slepiąs jūsų WhatsApp™ web žinutes, medijas, profilio nuotrauką ir kt., kol užvedate pelę. Valdykite savo privatumo nustatymus ir apsaugokite savo duomenis."
+  },
+  "extTitle": {
+    "message": "Privatumo plėtinys WhatsApp Web"
+  },
+  "settings": {
+    "message": "Nustatymai"
+  },
+  "moreTools": {
+    "message": "Daugiau Įrankių"
+  },
+  "faqs": {
+    "message": "DUK"
+  },
+  "faqsTitle": {
+    "message": "DUK"
+  },
+  "faqsSubtitle": {
+    "message": "Atsakymai į dažniausiai užduodamus klausimus."
+  },
+  "faqDeepDive": {
+    "message": "Išsamus vadovas:"
+  },
+  "faqVideoGuide": {
+    "message": "Vaizdo vadovas:"
+  },
+  "faq0Question": {
+    "message": "Kaip WhatsApp Web Privacy įrankis saugo mano paskyrą ir duomenis?"
+  },
+  "faq0Answer": {
+    "message": "Įrankis sukurtas prioritetą teikiant privatumui. Jis veikia tik kliento pusėje (jūsų naršyklėje), kad paslėptų ekrane rodomas žinutes ir kontaktų vardus nuo smalsių akių, užtikrindamas, kad jokie privatūs pokalbių duomenys niekada nepaliktų jūsų kompiuterio."
+  },
+  "faq1Question": {
+    "message": "Ar turiu mokėti už WhatsApp Web Privacy plėtinį?"
+  },
+  "faq1Answer": {
+    "message": "Ne, jis visiškai nemokamas. Galite apsaugoti savo darbo vietą ar viešą ekraną, suliedami žinutes, mediją ir kontaktų duomenis be premium atnaujinimo ar paskyros registracijos."
+  },
+  "faq2Question": {
+    "message": "Kaip rasti ir prisijungti prie WhatsApp grupių?"
+  },
+  "faq2Intro": {
+    "message": "WA Contact Extractor – Group & Link Finder funkcija padeda greitai atrasti aktyvias WhatsApp grupes. Vietoj valandų, praleistų ieškant nuorodų, šis įrankis leidžia vos keliais paspaudimais rasti, aptikti ir prisijungti prie atitinkamų WhatsApp grupių."
+  },
+  "faq2StepsTitle": {
+    "message": "Kaip tai veikia (paprasti žingsniai):"
+  },
+  "faq2Step1": {
+    "message": "Įdiekite ir prisekite WA Contact Extractor naršyklėje Chrome."
+  },
+  "faq2Step2": {
+    "message": "Atidarykite bet kurį tinklalapį su WhatsApp grupių nuorodomis (pvz., tinklaraščius ar Google paieškos rezultatus)."
+  },
+  "faq2Step3": {
+    "message": "Paleiskite plėtinį ir atidarykite Link Finder."
+  },
+  "faq2Step4": {
+    "message": "Spustelėkite \"Find URLs\", kad aptiktumėte visas grupių nuorodas puslapyje."
+  },
+  "faq2Step5": {
+    "message": "Naudokite \"Join Groups\", kad prisijungtumėte iš karto, arba \"Copy All\", kad išsaugotumėte nuorodas."
+  },
+  "faq2Link1Label": {
+    "message": "Pilnas vadovas: Kaip naudoti WhatsApp Groups and Links Finder"
+  },
+  "faq2Link2Label": {
+    "message": "Naršykite aktyvias WhatsApp grupių nuorodas pagal kategoriją"
+  },
+  "faq2VideoLabel": {
+    "message": "Žiūrėkite vaizdo pamoką"
+  },
+  "faq3Question": {
+    "message": "Kaip eksportuoti kontaktus naudojant WA Contact Extractor?"
+  },
+  "faq3Intro": {
+    "message": "Galite greitai eksportuoti WhatsApp grupių kontaktus ir kurti tvarkingus kontaktų sąrašus naudodami WA Contact Extractor."
+  },
+  "faq3StepsTitle": {
+    "message": "Žingsnis po žingsnio instrukcijos:"
+  },
+  "faq3Step1": {
+    "message": "Atidarykite WhatsApp Web ir įsitikinkite, kad WA Contact Extractor įdiegtas ir prisegtas."
+  },
+  "faq3Step2": {
+    "message": "Spustelėkite plėtinio piktogramą ir pasirinkite, ką norite išgauti (grupes, etiketes, pokalbius ir kt.)."
+  },
+  "faq3Step3": {
+    "message": "Spustelėkite \"Export Contacts\", kad pradėtumėte išgavimo procesą."
+  },
+  "faq3Step4": {
+    "message": "Atsisiųskite failą pageidaujamu formatu (Excel arba CSV)."
+  },
+  "faq3VideoLabel": {
+    "message": "Žiūrėkite vaizdo pamoką"
+  },
+  "faq4Question": {
+    "message": "Kaip patvirtinti numerius naudojant WA Filter?"
+  },
+  "faq4Intro": {
+    "message": "WA Filter padeda nustatyti, kurie telefono numeriai aktyvūs WhatsApp, kad galėtumėte filtruoti netinkamus kontaktus ir pagerinti rinkodaros kampanijos rezultatus."
+  },
+  "faq4StepsTitle": {
+    "message": "Žingsnis po žingsnio instrukcijos:"
+  },
+  "faq4Step1": {
+    "message": "Įdiekite WA Filter iš Chrome Web Store ir atidarykite WhatsApp Web."
+  },
+  "faq4Step2": {
+    "message": "Įklijuokite numerius tiesiai į įrankį arba įkelkite CSV failą."
+  },
+  "faq4Step3": {
+    "message": "Spustelėkite \"Start Filter\", kad pradėtumėte patvirtinimo procesą."
+  },
+  "faq4Step4": {
+    "message": "Atsisiųskite ataskaitą, rodančią tinkamų ir netinkamų numerių suskirstymą."
+  },
+  "faq4VideoLabel": {
+    "message": "Žiūrėkite visą vaizdo vadovą"
+  },
+  "faq5Question": {
+    "message": "Kaip siųsti masinius pranešimus naudojant Premium Sender?"
+  },
+  "faq5Intro": {
+    "message": "Premium Sender leidžia siųsti personalizuotus WhatsApp pranešimus dideliu mastu, išlaikant saugų siuntimo elgesį, kad apsaugotumėte savo paskyrą."
+  },
+  "faq5StepsTitle": {
+    "message": "Žingsnis po žingsnio instrukcijos:"
+  },
+  "faq5Step1": {
+    "message": "Įdiekite Premium Sender plėtinį."
+  },
+  "faq5Step2": {
+    "message": "Pridėkite kontaktus rankiniu būdu arba įkelkite juos naudodami Excel arba CSV failą."
+  },
+  "faq5Step3": {
+    "message": "Sukurkite pranešimą ir naudokite personalizavimo laukus (pvz., vardą, el. paštą arba numerį)."
+  },
+  "faq5Step4": {
+    "message": "Pridėkite failus, jei reikia (vaizdus, PDF, vaizdo įrašus ir kt.)."
+  },
+  "faq5Step5": {
+    "message": "Nustatykite delsimą tarp pranešimų, kad užtikrintumėte saugius pristatymo intervalus."
+  },
+  "faq5Step6": {
+    "message": "Spustelėkite \"Send\", kad paleistumėte kampaniją."
+  },
+  "faq5VideoLabel": {
+    "message": "Žiūrėkite visą žingsnis po žingsnio pamoką"
+  },
+  "faq6Question": {
+    "message": "Kaip versti pranešimus naudojant WhatsApp Web Translator?"
+  },
+  "faq6Intro": {
+    "message": "WhatsApp Web Translator leidžia akimirksniu versti pokalbius į daugiau nei 100 kalbų."
+  },
+  "faq6StepsTitle": {
+    "message": "Žingsnis po žingsnio instrukcijos:"
+  },
+  "faq6Step1": {
+    "message": "Įdiekite plėtinį: pridėkite jį prie Chrome ir prisekite prie įrankių juostos, kad būtų lengva pasiekti."
+  },
+  "faq6Step2": {
+    "message": "Vertimas vienu paspaudimu: atidarykite WhatsApp Web, pasirinkite bet kokį tekstą pokalbyje ir spustelėkite vertėjo piktogramą, kad pamatytumėte jį pasirinkta kalba."
+  },
+  "faq6Step3": {
+    "message": "Automatinis aptikimas: naudokite aptikimo funkciją, kad automatiškai identifikuotumėte nežinomas kalbas."
+  },
+  "faq6Step4": {
+    "message": "Atsakykite bet kuria kalba: įveskite atsakymą ir naudokite piktogramą, kad išverstumėte jį į gavėjo kalbą prieš siunčiant."
+  },
+  "faq6Step5": {
+    "message": "Auto-vertimas: įjunkite realaus laiko auto-vertimo funkciją, kad sklandžiai verstų fone, kol rašote."
+  },
+  "faq6VideoLabel": {
+    "message": "Žiūrėkite visą žingsnis po žingsnio pamoką"
+  },
+  "faq7Question": {
+    "message": "Kaip versti pranešimus naudojant Telegram Web Translator?"
+  },
+  "faq7Intro": {
+    "message": "Telegram Web Translator suteikia sklandų realaus laiko pranešimų vertimą tiesiogiai jūsų naršyklėje."
+  },
+  "faq7StepsTitle": {
+    "message": "Žingsnis po žingsnio instrukcijos:"
+  },
+  "faq7Step1": {
+    "message": "Įdiekite plėtinį: pridėkite Lang Translator for Telegram iš Chrome Web Store ir prisekite."
+  },
+  "faq7Step2": {
+    "message": "Versti gaunamus pranešimus: atidarykite Telegram Web, pasirinkite tikslinę kalbą plėtinyje ir spustelėkite piktogramą šalia bet kurio pranešimo, kad jį išverstumėte."
+  },
+  "faq7Step3": {
+    "message": "Identifikuokite kalbas: naudokite \"Detect Language\" įrankį, jei gaunate pranešimą nepažįstama kalba."
+  },
+  "faq7Step4": {
+    "message": "Versti atsakymus: parašykite pranešimą gimtąja kalba ir spustelėkite vertėjo piktogramą, kad jį konvertuotumėte į gavėjo kalbą."
+  },
+  "faq7Step5": {
+    "message": "Įjunkite Auto-vertimą: aktyvuokite jungiklį, kad pokalbiai būtų verčiami automatiškai realiu laiku."
+  },
+  "faq7VideoLabel": {
+    "message": "Žiūrėkite visą žingsnis po žingsnio pamoką"
+  },
+  "faq8Question": {
+    "message": "Kaip siųsti masinius pranešimus naudojant Telegram Bulk Sender?"
+  },
+  "faq8Intro": {
+    "message": "Telegram Bulk Sender leidžia saugiai ir efektyviai pasiekti didelę auditoriją."
+  },
+  "faq8StepsTitle": {
+    "message": "Žingsnis po žingsnio instrukcijos:"
+  },
+  "faq8Step1": {
+    "message": "Įdiekite plėtinį: pridėkite jį prie Chrome ir įjunkite jungiklį, kad automatiškai nukreiptų į Telegram Web."
+  },
+  "faq8Step2": {
+    "message": "Pridėkite kontaktus: rankiniu būdu įveskite numerius (su šalies kodais) arba įkelkite masinį sąrašą per Excel/CSV failą."
+  },
+  "faq8Step3": {
+    "message": "Sukurkite pranešimą: parašykite tekstą pranešimų srityje. Taip pat galite juos išsaugoti kaip šablonus būsimam naudojimui."
+  },
+  "faq8Step4": {
+    "message": "Pridėkite mediją: pridėkite iki 7 priedų, įskaitant vaizdus, vaizdo įrašus arba dokumentus."
+  },
+  "faq8Step5": {
+    "message": "Nustatykite laiko intervalą: sukonfigūruokite delsimą (rekomenduojama 15–20 sekundžių) tarp pranešimų, kad užtikrintumėte saugų pristatymą."
+  },
+  "faq8Step6": {
+    "message": "Stebėkite rezultatus: po siuntimo naudokite skirtuką \"Reports\", kad peržiūrėtumėte pristatymo sėkmės rodiklius ir atsisiųstumėte duomenis."
+  },
+  "faq8VideoLabel": {
+    "message": "Žiūrėkite visą žingsnis po žingsnio pamoką"
+  },
+  "faq9Question": {
+    "message": "Kaip atsisiųsti vaizdo įrašus naudojant Telegram Video Downloader?"
+  },
+  "faq9Intro": {
+    "message": "Telegram Video Downloader leidžia vienu paspaudimu išsaugoti mediją iš pokalbių jūsų vietiniame įrenginyje."
+  },
+  "faq9StepsTitle": {
+    "message": "Žingsnis po žingsnio instrukcijos:"
+  },
+  "faq9Step1": {
+    "message": "Įdiekite plėtinį: pridėkite įrankį prie naršyklės ir įsitikinkite, kad jis prisegtas prie įrankių juostos."
+  },
+  "faq9Step2": {
+    "message": "Skenuokite vaizdo įrašus: atidarykite Telegram Web ir spustelėkite plėtinio piktogramą, kad pamatytumėte visų galimų vaizdo įrašų sąrašą dabartiniame puslapyje."
+  },
+  "faq9Step3": {
+    "message": "Tiesioginis atsisiuntimas: alternatyviai ieškokite žalios \"Download\" mygtuko, kuris rodomas tiesiai virš vaizdų ir vaizdo įrašų pokalbių juostoje."
+  },
+  "faq9Step4": {
+    "message": "Masinis vaizdų atsisiuntimas: perjunkite į skirtuką \"Images\" plėtinyje, kad peržiūrėtumėte ir atsisiųstumėte visas nuotraukas iš pokalbio vienu metu."
+  },
+  "faq9Step5": {
+    "message": "Stebėkite pažangą: naudokite skirtuką \"Downloads\", kad stebėtumėte tiesioginę pažangą, ir atnaujinkite puslapį, kad iš naujo nustatytumėte skaitytuvą."
+  },
+  "faq9VideoLabel": {
+    "message": "Žiūrėkite visą žingsnis po žingsnio pamoką"
+  },
+  "faq10Question": {
+    "message": "Kaip versti pranešimus naudojant Discord Web Translator?"
+  },
+  "faq10Intro": {
+    "message": "Discord Web Translator padeda įveikti kalbos barjerus serveriuose ir DM. Atlikite šiuos veiksmus:"
+  },
+  "faq10StepsTitle": {
+    "message": "Žingsnis po žingsnio instrukcijos:"
+  },
+  "faq10Step1": {
+    "message": "Įdiekite plėtinį: atsisiųskite ir prisekite Discord Translator plėtinį prie Chrome naršyklės."
+  },
+  "faq10Step2": {
+    "message": "Momentinis vertimas: atidarykite Discord Web ir spustelėkite vertėjo piktogramą prie bet kurio pranešimo, kad iš karto pamatytumėte išverstą versiją."
+  },
+  "faq10Step3": {
+    "message": "Kalbos identifikavimas: įklijuokite bet kokį tekstą į įrankį, kad automatiškai aptiktumėte šaltinio kalbą."
+  },
+  "faq10Step4": {
+    "message": "Siųsti išverstus pranešimus: įveskite atsakymą, pasirinkite tikslinę kalbą, ir įrankis išvers jūsų tekstą pokalbiui."
+  },
+  "faq10Step5": {
+    "message": "Fono auto-vertimas: įjunkite auto-vertimo funkciją, kad gaunami ir siunčiami pranešimai būtų tvarkomi automatiškai."
+  },
+  "faq10VideoLabel": {
+    "message": "Žiūrėkite visą žingsnis po žingsnio pamoką"
+  },
+  "faq11Question": {
+    "message": "Kaip sukurti WhatsApp pokalbių atsarginę kopiją naudojant WA Chat Backup?"
+  },
+  "faq11Intro": {
+    "message": "WA Chat Backup leidžia lengvai eksportuoti ir išsaugoti WhatsApp Web pokalbius pagal žinučių skaičių arba datų intervalą ir palaiko kelis failų formatus."
+  },
+  "faq11StepsTitle": {
+    "message": "Žingsnis po žingsnio instrukcijos:"
+  },
+  "faq11Step1": {
+    "message": "Įdiekite plėtinį WA Chat Backup ir atidarykite WhatsApp Web."
+  },
+  "faq11Step2": {
+    "message": "Spustelėkite plėtinio piktogramą ir išskleidžiamajame sąraše pasirinkite „Backup based on“."
+  },
+  "faq11Step3": {
+    "message": "Atsarginei kopijai pasirinkite Count of messages arba Date range."
+  },
+  "faq11Step4": {
+    "message": "Pradėkite atsarginį kopijavimą ir palaukite, kol pokalbiai bus eksportuoti."
+  },
+  "faq11Step5": {
+    "message": "Spustelėkite „Download Chats“, kad išsaugotumėte eksportuotus pokalbius."
+  },
+  "faq11Step6": {
+    "message": "Pasirinkite pageidaujamą formatą, pvz., HTML, Excel, CSV arba JSON, kad peržiūrėtumėte ir saugotumėte pokalbius."
+  },
+  "faq11VideoLabel": {
+    "message": "Žiūrėkite visą žingsnis po žingsnio pamoką"
+  },
+  "toggleAllPrivacy": {
+    "message": "Perjungti Visas Privatumo Funkcijas"
+  },
+  "blurIntensity": {
+    "message": "Blur Intensyvumas"
+  },
+  "blurMessages": {
+    "message": "Blur Žinutes"
+  },
+  "blurLastMessagePreview": {
+    "message": "Blur Paskutinės Žinutės Peržiūrą"
+  },
+  "blurUserGroupNames": {
+    "message": "Blur Vartotojo/Grupės Vardus"
+  },
+  "blurProfilePictures": {
+    "message": "Blur Profilio Nuotraukas"
+  },
+  "blurImages": {
+    "message": "Blur Paveikslėlius"
+  },
+  "blurMediaGallery": {
+    "message": "Blur Medijos Galeriją"
+  },
+  "blurEntireWhatsapp": {
+    "message": "Blur Visą WhatsApp"
+  },
+  "review": {
+    "message": "Peržiūra"
+  },
+  "extPremiumSender": {
+    "message": "Premium Siuntėjas"
+  },
+  "extWADownloader": {
+    "message": "WhatsApp Grupės Atsisiuntėjas"
+  },
+  "extWAFilter": {
+    "message": "WhatsApp Numerių Filtras"
+  },
+  "extTGBulkSender": {
+    "message": "Telegram Masinių Žinučių Siuntėjas"
+  },
+  "extWABackup": {
+    "message": "WhatsApp pokalbių atsarginė kopija"
+  },
+  "extWAStatusDownloader": {
+    "message": "WhatsApp būsenų atsisiuntimas"
+  },
+  "extDCTranslator": {
+    "message": "Discord Web vertėjas"
+  },
+  "extTGDownloader": {
+    "message": "Telegram Medijos Atsisiuntėjas"
+  },
+  "extTGTranslator": {
+    "message": "Telegram Web vertėjas"
+  },
+  "extWATranslator": {
+    "message": "WhatsApp Web vertėjas"
+  },
+  "extTGPrivacy": {
+    "message": "Telegram Privatumas"
+  },
+  "howToUse": {
+    "message": "Kaip naudoti?"
+  },
+  "support": {
+    "message": "Palaikymas"
+  },
+  "growOnWA": {
+    "message": "Augti WA"
+  },
+  "version": {
+    "message": "Versija"
+  }
+} 

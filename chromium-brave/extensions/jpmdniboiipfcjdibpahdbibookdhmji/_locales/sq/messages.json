@@ -1,0 +1,398 @@
+{
+  "extName": {
+    "message": "Zgjerim privatësie për WhatsApp™ Web"
+  },
+  "extDescription": {
+    "message": "Privatësi për WhatsApp™ Web. Fsheh mesazhet, mediat dhe fotot deri në kalimin e miut. Kontrolloni privatësinë dhe mbroni të dhënat."
+  },
+  "extTitle": {
+    "message": "Zgjerim privatësie për WhatsApp Web"
+  },
+  "settings": {
+    "message": "Cilësimet"
+  },
+  "moreTools": {
+    "message": "Më shumë mjete"
+  },
+  "faqs": {
+    "message": "Pyetje të shpeshta"
+  },
+  "faqsTitle": {
+    "message": "Pyetje të shpeshta"
+  },
+  "faqsSubtitle": {
+    "message": "Përgjigje për pyetjet më të shpeshta."
+  },
+  "faqDeepDive": {
+    "message": "Analizë e thelluar:"
+  },
+  "faqVideoGuide": {
+    "message": "Udhëzues video:"
+  },
+  "faq0Question": {
+    "message": "Si e mban të sigurt llogarinë dhe të dhënat e mia mjeti i privatësisë për WhatsApp Web?"
+  },
+  "faq0Answer": {
+    "message": "Mjeti është ndërtuar duke e vënë privatësinë në radhë të parë. Ai funksionon vetëm në anën e klientit (shfletuesi juaj) për të fshehur mesazhet në ekran dhe emrat e kontakteve nga personat që shikojnë mbi supe, duke garantuar që asnjë e dhënë private e bisedave të mos dalë kurrë nga kompjuteri juaj."
+  },
+  "faq1Question": {
+    "message": "A duhet të paguaj për të përdorur zgjerimin e privatësisë për WhatsApp Web?"
+  },
+  "faq1Answer": {
+    "message": "Jo, është plotësisht falas. Mund të mbroni hapësirën e punës ose ekranin publik duke turbulluar mesazhet, mediat dhe të dhënat e kontakteve, pa nevojë për një përmirësim me pagesë apo regjistrim llogarie."
+  },
+  "faq2Question": {
+    "message": "Si të gjeni dhe të bashkoheni me grupet e WhatsApp?"
+  },
+  "faq2Intro": {
+    "message": "Veçoria WA Contact Extractor – Group & Link Finder ju ndihmon të zbuloni shpejt grupe aktive të WhatsApp. Në vend që të kaloni orë të tëra duke kërkuar lidhje, ky mjet ju lejon të gjeni, të dalloni dhe të bashkoheni me grupet përkatëse të WhatsApp me vetëm disa klikime."
+  },
+  "faq2StepsTitle": {
+    "message": "Si funksionon (hapa të thjeshtë):"
+  },
+  "faq2Step1": {
+    "message": "Instaloni dhe fiksoni WA Contact Extractor në Chrome."
+  },
+  "faq2Step2": {
+    "message": "Hapni çdo faqe uebi që përmban lidhje të grupeve të WhatsApp (p.sh., bloge ose rezultate të kërkimit në Google)."
+  },
+  "faq2Step3": {
+    "message": "Nisni zgjerimin dhe hapni Link Finder."
+  },
+  "faq2Step4": {
+    "message": "Klikoni \"Gjej URL-të\" për të dalluar të gjitha lidhjet e grupeve në faqe."
+  },
+  "faq2Step5": {
+    "message": "Përdorni \"Bashkohu me grupet\" për t'u bashkuar menjëherë ose \"Kopjo të gjitha\" për t'i ruajtur lidhjet."
+  },
+  "faq2Link1Label": {
+    "message": "Udhëzues i plotë: Si të përdorni gjetësin e grupeve dhe të lidhjeve të WhatsApp"
+  },
+  "faq2Link2Label": {
+    "message": "Shfletoni lidhje aktive të grupeve të WhatsApp sipas kategorisë"
+  },
+  "faq2VideoLabel": {
+    "message": "Shikoni videoudhëzuesin"
+  },
+  "faq3Question": {
+    "message": "Si të eksportoni kontaktet duke përdorur WA Contact Extractor?"
+  },
+  "faq3Intro": {
+    "message": "Mund të eksportoni shpejt kontaktet e grupeve të WhatsApp dhe të ndërtoni lista të pastra kontaktesh duke përdorur WA Contact Extractor."
+  },
+  "faq3StepsTitle": {
+    "message": "Udhëzime hap pas hapi:"
+  },
+  "faq3Step1": {
+    "message": "Hapni WhatsApp Web dhe sigurohuni që WA Contact Extractor është instaluar dhe fiksuar."
+  },
+  "faq3Step2": {
+    "message": "Klikoni ikonën e zgjerimit dhe zgjidhni çfarë dëshironi të nxirrni (grupe, etiketa, biseda etj.)."
+  },
+  "faq3Step3": {
+    "message": "Klikoni \"Eksporto kontaktet\" për të filluar procesin e nxjerrjes."
+  },
+  "faq3Step4": {
+    "message": "Shkarkoni skedarin në formatin që preferoni (Excel ose CSV)."
+  },
+  "faq3VideoLabel": {
+    "message": "Shikoni videoudhëzuesin"
+  },
+  "faq4Question": {
+    "message": "Si të verifikoni numrat duke përdorur WA Filter?"
+  },
+  "faq4Intro": {
+    "message": "WA Filter ju ndihmon të identifikoni cilët numra telefoni janë aktivë në WhatsApp, në mënyrë që të filtroni kontaktet e pavlefshme dhe të përmirësoni rezultatet e fushatës suaj promovuese."
+  },
+  "faq4StepsTitle": {
+    "message": "Udhëzime hap pas hapi:"
+  },
+  "faq4Step1": {
+    "message": "Instaloni WA Filter nga Chrome Web Store dhe hapni WhatsApp Web."
+  },
+  "faq4Step2": {
+    "message": "Ngjitni numrat drejtpërdrejt në mjet ose ngarkoni një skedar CSV."
+  },
+  "faq4Step3": {
+    "message": "Klikoni \"Fillo filtrimin\" për të nisur procesin e verifikimit."
+  },
+  "faq4Step4": {
+    "message": "Shkarkoni raportin që tregon ndarjen e numrave të vlefshëm dhe të pavlefshëm."
+  },
+  "faq4VideoLabel": {
+    "message": "Shikoni udhëzuesin e plotë video"
+  },
+  "faq5Question": {
+    "message": "Si të dërgoni mesazhe në masë duke përdorur Premium Sender?"
+  },
+  "faq5Intro": {
+    "message": "Premium Sender ju lejon të dërgoni mesazhe të personalizuara në WhatsApp në shkallë të gjerë, duke ruajtur sjellje të sigurta dërgimi për të mbrojtur llogarinë tuaj."
+  },
+  "faq5StepsTitle": {
+    "message": "Udhëzime hap pas hapi:"
+  },
+  "faq5Step1": {
+    "message": "Instaloni zgjerimin Premium Sender."
+  },
+  "faq5Step2": {
+    "message": "Shtoni kontaktet manualisht ose ngarkojini duke përdorur një skedar Excel ose CSV."
+  },
+  "faq5Step3": {
+    "message": "Hartoni mesazhin tuaj dhe përdorni fushat e personalizimit (si emri, posta elektronike ose numri)."
+  },
+  "faq5Step4": {
+    "message": "Bashkëngjitni skedarë nëse është e nevojshme (imazhe, PDF, video etj.)."
+  },
+  "faq5Step5": {
+    "message": "Vendosni një vonesë midis mesazheve për të siguruar intervale të sigurta dërgimi."
+  },
+  "faq5Step6": {
+    "message": "Klikoni \"Dërgo\" për të nisur fushatën tuaj."
+  },
+  "faq5VideoLabel": {
+    "message": "Shikoni udhëzuesin e plotë hap pas hapi"
+  },
+  "faq6Question": {
+    "message": "Si të përktheni mesazhet duke përdorur përkthyesin e WhatsApp Web?"
+  },
+  "faq6Intro": {
+    "message": "Përkthyesi i WhatsApp Web ju lejon t'i përktheni bisedat menjëherë në mbi 100 gjuhë."
+  },
+  "faq6StepsTitle": {
+    "message": "Udhëzime hap pas hapi:"
+  },
+  "faq6Step1": {
+    "message": "Instaloni zgjerimin: Shtojeni në Chrome dhe fiksojeni në shiritin e veglave për qasje të lehtë."
+  },
+  "faq6Step2": {
+    "message": "Përkthim me një klikim: Hapni WhatsApp Web, zgjidhni çdo tekst në një bisedë dhe klikoni ikonën e përkthyesit për ta parë në gjuhën që keni zgjedhur."
+  },
+  "faq6Step3": {
+    "message": "Zbulim automatik: Përdorni veçorinë e zbulimit për të identifikuar automatikisht gjuhët e panjohura."
+  },
+  "faq6Step4": {
+    "message": "Përgjigjuni në çdo gjuhë: Shkruani përgjigjen tuaj dhe përdorni ikonën për ta përkthyer në gjuhën e marrësit para se ta dërgoni."
+  },
+  "faq6Step5": {
+    "message": "Përkthim automatik: Aktivizoni veçorinë e përkthimit automatik në kohë reale, që përkthimet në sfond të kryhen pa ndërprerje ndërsa shkruani."
+  },
+  "faq6VideoLabel": {
+    "message": "Shikoni udhëzuesin e plotë hap pas hapi"
+  },
+  "faq7Question": {
+    "message": "Si të përktheni mesazhet duke përdorur përkthyesin e Telegram Web?"
+  },
+  "faq7Intro": {
+    "message": "Përkthyesi i Telegram Web ofron përkthim të pandërprerë të mesazheve në kohë reale, drejtpërdrejt në shfletuesin tuaj."
+  },
+  "faq7StepsTitle": {
+    "message": "Udhëzime hap pas hapi:"
+  },
+  "faq7Step1": {
+    "message": "Instaloni zgjerimin: Shtoni përkthyesin e gjuhëve për Telegram nga Chrome Web Store dhe fiksojeni."
+  },
+  "faq7Step2": {
+    "message": "Përktheni mesazhet hyrëse: Hapni Telegram Web, zgjidhni gjuhën e synuar në zgjerim dhe klikoni ikonën pranë çdo mesazhi për ta përkthyer."
+  },
+  "faq7Step3": {
+    "message": "Identifikoni gjuhët: Përdorni mjetin \"Zbulo gjuhën\" nëse merrni një mesazh në një gjuhë të panjohur."
+  },
+  "faq7Step4": {
+    "message": "Përktheni përgjigjet: Shkruani mesazhin në gjuhën tuaj amtare dhe klikoni ikonën e përkthyesit për ta kthyer në gjuhën e marrësit."
+  },
+  "faq7Step5": {
+    "message": "Aktivizoni përkthimin automatik: Aktivizoni çelësin që bisedat të përkthehen automatikisht në kohë reale."
+  },
+  "faq7VideoLabel": {
+    "message": "Shikoni udhëzuesin e plotë hap pas hapi"
+  },
+  "faq8Question": {
+    "message": "Si të dërgoni mesazhe në masë duke përdorur dërguesin masiv për Telegram?"
+  },
+  "faq8Intro": {
+    "message": "Dërguesi masiv për Telegram ju lejon të arrini një audiencë të gjerë në mënyrë të sigurt dhe efikase."
+  },
+  "faq8StepsTitle": {
+    "message": "Udhëzime hap pas hapi:"
+  },
+  "faq8Step1": {
+    "message": "Instaloni zgjerimin: Shtojeni në Chrome dhe aktivizojeni që të ridrejtojë automatikisht te Telegram Web."
+  },
+  "faq8Step2": {
+    "message": "Shtoni kontaktet: Shkruani numrat manualisht (me kodet e shteteve) ose ngarkoni një listë në masë përmes një skedari Excel/CSV."
+  },
+  "faq8Step3": {
+    "message": "Hartoni mesazhin tuaj: Shkruani tekstin në zonën e mesazhit. Mund t'i ruani edhe si shabllone për përdorim të mëvonshëm."
+  },
+  "faq8Step4": {
+    "message": "Bashkëngjitni media: Shtoni deri në 7 bashkëngjitje, duke përfshirë imazhe, video ose dokumente."
+  },
+  "faq8Step5": {
+    "message": "Vendosni një interval kohor: Konfiguroni një vonesë (rekomandohen 15–20 sekonda) midis mesazheve për të siguruar dërgim të sigurt."
+  },
+  "faq8Step6": {
+    "message": "Ndiqni performancën: Pas dërgimit, përdorni skedën \"Raporte\" për të parë përqindjet e suksesit të dërgimit dhe për të shkarkuar të dhënat tuaja."
+  },
+  "faq8VideoLabel": {
+    "message": "Shikoni udhëzuesin e plotë hap pas hapi"
+  },
+  "faq9Question": {
+    "message": "Si të shkarkoni video duke përdorur shkarkuesin e videove për Telegram?"
+  },
+  "faq9Intro": {
+    "message": "Shkarkuesi i videove për Telegram ju lejon të ruani mediat nga bisedat në pajisjen tuaj lokale me vetëm një klikim."
+  },
+  "faq9StepsTitle": {
+    "message": "Udhëzime hap pas hapi:"
+  },
+  "faq9Step1": {
+    "message": "Instaloni zgjerimin: Shtoni mjetin në shfletues dhe sigurohuni që është fiksuar në shiritin e veglave."
+  },
+  "faq9Step2": {
+    "message": "Skanoni për video: Hapni Telegram Web dhe klikoni ikonën e zgjerimit për të parë një listë të të gjitha videove të disponueshme në faqen aktuale."
+  },
+  "faq9Step3": {
+    "message": "Shkarkim i drejtpërdrejtë: Përndryshe, kërkoni butonin e gjelbër \"Shkarko\" që shfaqet drejtpërdrejt mbi imazhet dhe videot në shiritin e bisedës."
+  },
+  "faq9Step4": {
+    "message": "Imazhe në masë: Kaloni te skeda \"Imazhe\" në zgjerim për të parë paraprakisht dhe për të shkarkuar të gjitha fotografitë e një bisede njëherësh."
+  },
+  "faq9Step5": {
+    "message": "Ndiqni përparimin: Përdorni skedën \"Shkarkimet\" për të ndjekur përparimin në kohë reale dhe rifreskoni faqen për të rivendosur skanerin."
+  },
+  "faq9VideoLabel": {
+    "message": "Shikoni udhëzuesin e plotë hap pas hapi"
+  },
+  "faq10Question": {
+    "message": "Si të përktheni mesazhet duke përdorur përkthyesin e Discord Web?"
+  },
+  "faq10Intro": {
+    "message": "Përkthyesi i Discord Web ju ndihmon të kapërceni barrierat gjuhësore në serverë dhe në mesazhet direkte. Ndiqni këto hapa:"
+  },
+  "faq10StepsTitle": {
+    "message": "Udhëzime hap pas hapi:"
+  },
+  "faq10Step1": {
+    "message": "Instaloni zgjerimin: Shkarkoni dhe fiksoni zgjerimin e përkthyesit të Discord në shfletuesin tuaj Chrome."
+  },
+  "faq10Step2": {
+    "message": "Përkthim i menjëhershëm: Hapni Discord Web dhe klikoni ikonën e përkthyesit te çdo mesazh për të parë menjëherë versionin e përkthyer."
+  },
+  "faq10Step3": {
+    "message": "Identifikimi i gjuhës: Ngjitni çdo tekst në mjet për të zbuluar automatikisht gjuhën burimore."
+  },
+  "faq10Step4": {
+    "message": "Dërgoni mesazhe të përkthyera: Shkruani përgjigjen tuaj, zgjidhni gjuhën e synuar dhe mjeti do ta përkthejë tekstin tuaj për bisedën."
+  },
+  "faq10Step5": {
+    "message": "Përkthim automatik në sfond: Aktivizoni veçorinë e përkthimit automatik që mesazhet hyrëse dhe dalëse të trajtohen automatikisht."
+  },
+  "faq10VideoLabel": {
+    "message": "Shikoni udhëzuesin e plotë hap pas hapi"
+  },
+  "faq11Question": {
+    "message": "Si të bëni kopje rezervë të bisedave të WhatsApp duke përdorur WA Chat Backup?"
+  },
+  "faq11Intro": {
+    "message": "WA Chat Backup ju lejon të eksportoni dhe të ruani lehtësisht bisedat tuaja të WhatsApp Web sipas numrit të mesazheve ose intervalit të datave, me mbështetje për disa formate skedarësh."
+  },
+  "faq11StepsTitle": {
+    "message": "Udhëzime hap pas hapi:"
+  },
+  "faq11Step1": {
+    "message": "Instaloni zgjerimin WA Chat Backup dhe hapni WhatsApp Web."
+  },
+  "faq11Step2": {
+    "message": "Klikoni ikonën e zgjerimit dhe zgjidhni \"Kopje rezervë sipas\" nga menuja rënëse."
+  },
+  "faq11Step3": {
+    "message": "Zgjidhni ose numrin e mesazheve, ose intervalin e datave për kopjen tuaj rezervë."
+  },
+  "faq11Step4": {
+    "message": "Filloni kopjen rezervë dhe prisni që bisedat tuaja të eksportohen."
+  },
+  "faq11Step5": {
+    "message": "Klikoni \"Shkarko bisedat\" për të ruajtur bisedat e eksportuara."
+  },
+  "faq11Step6": {
+    "message": "Zgjidhni formatin që preferoni, si HTML, Excel, CSV ose JSON, për të parë dhe ruajtur bisedat tuaja."
+  },
+  "faq11VideoLabel": {
+    "message": "Shikoni këtu udhëzuesin e plotë hap pas hapi"
+  },
+  "toggleAllPrivacy": {
+    "message": "Ndërro gjithë privatësinë"
+  },
+  "blurIntensity": {
+    "message": "Intensiteti i turbullimit"
+  },
+  "blurMessages": {
+    "message": "Turbullo mesazhet"
+  },
+  "blurLastMessagePreview": {
+    "message": "Turbullo pamjen paraprake të mesazhit të fundit"
+  },
+  "blurUserGroupNames": {
+    "message": "Turbullo emrat e përdoruesve/grupeve"
+  },
+  "blurProfilePictures": {
+    "message": "Turbullo fotot e profilit"
+  },
+  "blurImages": {
+    "message": "Turbullo imazhet"
+  },
+  "blurMediaGallery": {
+    "message": "Turbullo galerinë e mediave"
+  },
+  "blurEntireWhatsapp": {
+    "message": "Turbullo tërë WhatsApp"
+  },
+  "review": {
+    "message": "Vlerësim"
+  },
+  "extPremiumSender": {
+    "message": "Premium Sender për WhatsApp"
+  },
+  "extWADownloader": {
+    "message": "Shkarkues mediash për WhatsApp"
+  },
+  "extWAFilter": {
+    "message": "Filtër për WhatsApp"
+  },
+  "extTGBulkSender": {
+    "message": "Dërgues masiv për Telegram"
+  },
+  "extWABackup": {
+    "message": "Kopje rezervë e bisedave të WhatsApp"
+  },
+  "extWAStatusDownloader": {
+    "message": "Shkarkues statusesh për WhatsApp"
+  },
+  "extDCTranslator": {
+    "message": "Përkthyes i Discord Web"
+  },
+  "extTGDownloader": {
+    "message": "Shkarkues mediash për Telegram"
+  },
+  "extTGTranslator": {
+    "message": "Përkthyes i Telegram Web"
+  },
+  "extWATranslator": {
+    "message": "Përkthyes i WhatsApp Web"
+  },
+  "extTGPrivacy": {
+    "message": "Zgjerim privatësie për Telegram"
+  },
+  "howToUse": {
+    "message": "Si të përdoret?"
+  },
+  "support": {
+    "message": "Mbështetje"
+  },
+  "growOnWA": {
+    "message": "Rrituni në WA"
+  },
+  "version": {
+    "message": "Versioni"
+  }
+}

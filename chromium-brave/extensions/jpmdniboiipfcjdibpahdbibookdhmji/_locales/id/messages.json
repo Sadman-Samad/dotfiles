@@ -1,0 +1,398 @@
+{
+  "extName": {
+    "message": "Ekstensi Privasi untuk WhatsApp™ Web"
+  },
+  "extDescription": {
+    "message": "Ini adalah ekstensi privasi untuk WhatsApp™. Menyembunyikan pesan WhatsApp™ web Anda, media, foto profil, dll. sampai Anda mengarahkan kursor ke atasnya. Kendalikan pengaturan privasi Anda dan lindungi data Anda."
+  },
+  "extTitle": {
+    "message": "Ekstensi Privasi untuk WhatsApp Web"
+  },
+  "settings": {
+    "message": "Pengaturan"
+  },
+  "moreTools": {
+    "message": "Alat Lainnya"
+  },
+  "faqs": {
+    "message": "FAQ"
+  },
+  "faqsTitle": {
+    "message": "FAQ"
+  },
+  "faqsSubtitle": {
+    "message": "Jawaban untuk pertanyaan yang paling sering diajukan."
+  },
+  "faqDeepDive": {
+    "message": "Pembahasan Mendalam:"
+  },
+  "faqVideoGuide": {
+    "message": "Panduan Video:"
+  },
+  "faq0Question": {
+    "message": "Bagaimana alat Privasi WhatsApp Web menjaga akun dan data saya tetap aman?"
+  },
+  "faq0Answer": {
+    "message": "Alat ini dibangun dengan pendekatan yang mengutamakan privasi. Berjalan sepenuhnya di sisi klien (browser Anda) untuk menyembunyikan pesan di layar dan nama kontak dari pandangan orang lain, memastikan tidak ada data obrolan pribadi Anda yang pernah meninggalkan komputer."
+  },
+  "faq1Question": {
+    "message": "Apakah saya harus membayar untuk menggunakan ekstensi Privasi WhatsApp Web?"
+  },
+  "faq1Answer": {
+    "message": "Tidak, sepenuhnya gratis. Anda dapat melindungi ruang kerja atau layar publik dengan mengaburkan pesan, media, dan detail kontak tanpa perlu upgrade premium atau registrasi akun."
+  },
+  "faq2Question": {
+    "message": "Bagaimana Menemukan & Bergabung dengan Grup WhatsApp?"
+  },
+  "faq2Intro": {
+    "message": "Fitur WA Contact Extractor – Group & Link Finder membantu Anda menemukan grup WhatsApp aktif dengan cepat. Alih-alih menghabiskan berjam-jam mencari tautan, alat ini memungkinkan Anda menemukan, mendeteksi, dan bergabung dengan grup WhatsApp yang relevan hanya dalam beberapa klik."
+  },
+  "faq2StepsTitle": {
+    "message": "Cara Kerjanya (Langkah Sederhana):"
+  },
+  "faq2Step1": {
+    "message": "Instal dan sematkan WA Contact Extractor di Chrome."
+  },
+  "faq2Step2": {
+    "message": "Buka halaman web apa pun yang berisi tautan grup WhatsApp (mis. blog atau hasil pencarian Google)."
+  },
+  "faq2Step3": {
+    "message": "Jalankan ekstensi dan buka Link Finder."
+  },
+  "faq2Step4": {
+    "message": "Klik \"Find URLs\" untuk mendeteksi semua tautan grup di halaman."
+  },
+  "faq2Step5": {
+    "message": "Gunakan \"Join Groups\" untuk bergabung segera atau \"Copy All\" untuk menyimpan tautan."
+  },
+  "faq2Link1Label": {
+    "message": "Panduan lengkap: Cara menggunakan WhatsApp Groups and Links Finder"
+  },
+  "faq2Link2Label": {
+    "message": "Jelajahi tautan grup WhatsApp aktif berdasarkan kategori"
+  },
+  "faq2VideoLabel": {
+    "message": "Tonton tutorial video"
+  },
+  "faq3Question": {
+    "message": "Bagaimana Mengekspor Kontak Menggunakan WA Contact Extractor?"
+  },
+  "faq3Intro": {
+    "message": "Anda dapat dengan cepat mengekspor kontak grup WhatsApp dan membangun daftar kontak yang bersih menggunakan WA Contact Extractor."
+  },
+  "faq3StepsTitle": {
+    "message": "Instruksi Langkah demi Langkah:"
+  },
+  "faq3Step1": {
+    "message": "Buka WhatsApp Web dan pastikan WA Contact Extractor terinstal dan disematkan."
+  },
+  "faq3Step2": {
+    "message": "Klik ikon ekstensi dan pilih apa yang ingin Anda ekstrak (grup, label, obrolan, dll.)."
+  },
+  "faq3Step3": {
+    "message": "Klik \"Export Contacts\" untuk memulai proses ekstraksi."
+  },
+  "faq3Step4": {
+    "message": "Unduh file dalam format pilihan Anda (Excel atau CSV)."
+  },
+  "faq3VideoLabel": {
+    "message": "Tonton tutorial video"
+  },
+  "faq4Question": {
+    "message": "Bagaimana Memverifikasi Nomor Menggunakan WA Filter?"
+  },
+  "faq4Intro": {
+    "message": "WA Filter membantu Anda mengidentifikasi nomor telepon mana yang aktif di WhatsApp sehingga Anda dapat memfilter kontak yang tidak valid dan meningkatkan kinerja kampanye pemasaran."
+  },
+  "faq4StepsTitle": {
+    "message": "Instruksi Langkah demi Langkah:"
+  },
+  "faq4Step1": {
+    "message": "Instal WA Filter dari Chrome Web Store dan buka WhatsApp Web."
+  },
+  "faq4Step2": {
+    "message": "Tempel nomor langsung ke alat atau unggah file CSV."
+  },
+  "faq4Step3": {
+    "message": "Klik \"Start Filter\" untuk memulai proses verifikasi."
+  },
+  "faq4Step4": {
+    "message": "Unduh laporan yang menunjukkan rincian nomor valid dan tidak valid."
+  },
+  "faq4VideoLabel": {
+    "message": "Tonton panduan video lengkap"
+  },
+  "faq5Question": {
+    "message": "Bagaimana Mengirim Pesan Massal Menggunakan Premium Sender?"
+  },
+  "faq5Intro": {
+    "message": "Premium Sender memungkinkan Anda mengirim pesan WhatsApp yang dipersonalisasi dalam skala besar sambil mempertahankan perilaku pengiriman yang aman untuk melindungi akun Anda."
+  },
+  "faq5StepsTitle": {
+    "message": "Instruksi Langkah demi Langkah:"
+  },
+  "faq5Step1": {
+    "message": "Instal ekstensi Premium Sender."
+  },
+  "faq5Step2": {
+    "message": "Tambahkan kontak secara manual atau unggah menggunakan file Excel atau CSV."
+  },
+  "faq5Step3": {
+    "message": "Tulis pesan Anda dan gunakan kolom personalisasi (seperti nama, email, atau nomor)."
+  },
+  "faq5Step4": {
+    "message": "Lampirkan file jika diperlukan (gambar, PDF, video, dll.)."
+  },
+  "faq5Step5": {
+    "message": "Atur jeda antar pesan untuk memastikan interval pengiriman yang aman."
+  },
+  "faq5Step6": {
+    "message": "Klik \"Send\" untuk meluncurkan kampanye Anda."
+  },
+  "faq5VideoLabel": {
+    "message": "Tonton tutorial langkah demi langkah lengkap"
+  },
+  "faq6Question": {
+    "message": "Bagaimana Menerjemahkan Pesan Menggunakan WhatsApp Web Translator?"
+  },
+  "faq6Intro": {
+    "message": "WhatsApp Web Translator memungkinkan Anda menerjemahkan obrolan secara instan ke lebih dari 100 bahasa."
+  },
+  "faq6StepsTitle": {
+    "message": "Instruksi Langkah demi Langkah:"
+  },
+  "faq6Step1": {
+    "message": "Instal ekstensi: tambahkan ke Chrome dan sematkan ke toolbar untuk akses mudah."
+  },
+  "faq6Step2": {
+    "message": "Terjemahan satu klik: buka WhatsApp Web, pilih teks apa pun dalam obrolan, dan klik ikon penerjemah untuk melihatnya dalam bahasa pilihan Anda."
+  },
+  "faq6Step3": {
+    "message": "Deteksi Otomatis: gunakan fitur deteksi untuk secara otomatis mengidentifikasi bahasa yang tidak dikenal."
+  },
+  "faq6Step4": {
+    "message": "Balas dalam bahasa apa pun: ketik balasan Anda dan gunakan ikon untuk menerjemahkannya ke bahasa penerima sebelum mengirim."
+  },
+  "faq6Step5": {
+    "message": "Terjemahan Otomatis: aktifkan fitur terjemahan otomatis real-time untuk menangani terjemahan latar belakang dengan mulus saat Anda mengetik."
+  },
+  "faq6VideoLabel": {
+    "message": "Tonton tutorial langkah demi langkah lengkap"
+  },
+  "faq7Question": {
+    "message": "Bagaimana Menerjemahkan Pesan Menggunakan Telegram Web Translator?"
+  },
+  "faq7Intro": {
+    "message": "Telegram Web Translator menyediakan terjemahan pesan real-time yang mulus langsung di browser Anda."
+  },
+  "faq7StepsTitle": {
+    "message": "Instruksi Langkah demi Langkah:"
+  },
+  "faq7Step1": {
+    "message": "Instal ekstensi: tambahkan Lang Translator for Telegram dari Chrome Web Store dan sematkan."
+  },
+  "faq7Step2": {
+    "message": "Terjemahkan pesan masuk: buka Telegram Web, pilih bahasa target di ekstensi, dan klik ikon di samping pesan apa pun untuk menerjemahkannya."
+  },
+  "faq7Step3": {
+    "message": "Identifikasi bahasa: gunakan alat \"Detect Language\" jika Anda menerima pesan dalam bahasa yang tidak familiar."
+  },
+  "faq7Step4": {
+    "message": "Terjemahkan balasan: tulis pesan Anda dalam bahasa ibu dan klik ikon penerjemah untuk mengonversinya ke bahasa penerima."
+  },
+  "faq7Step5": {
+    "message": "Aktifkan Terjemahan Otomatis: aktifkan toggle agar obrolan Anda diterjemahkan secara otomatis secara real-time."
+  },
+  "faq7VideoLabel": {
+    "message": "Tonton tutorial langkah demi langkah lengkap"
+  },
+  "faq8Question": {
+    "message": "Bagaimana Mengirim Pesan Massal Menggunakan Telegram Bulk Sender?"
+  },
+  "faq8Intro": {
+    "message": "Telegram Bulk Sender memungkinkan Anda menjangkau audiens yang luas dengan aman dan efisien."
+  },
+  "faq8StepsTitle": {
+    "message": "Instruksi Langkah demi Langkah:"
+  },
+  "faq8Step1": {
+    "message": "Instal ekstensi: tambahkan ke Chrome dan aktifkan untuk secara otomatis mengarahkan ke Telegram Web."
+  },
+  "faq8Step2": {
+    "message": "Tambahkan kontak: ketik nomor secara manual (dengan kode negara) atau unggah daftar massal via file Excel/CSV."
+  },
+  "faq8Step3": {
+    "message": "Tulis pesan Anda: tulis teks di area pesan. Anda juga dapat menyimpannya sebagai template untuk penggunaan di masa depan."
+  },
+  "faq8Step4": {
+    "message": "Lampirkan media: tambahkan hingga 7 lampiran, termasuk gambar, video, atau dokumen."
+  },
+  "faq8Step5": {
+    "message": "Atur Jeda Waktu: konfigurasi jeda (disarankan 15–20 detik) antar pesan untuk memastikan pengiriman yang aman."
+  },
+  "faq8Step6": {
+    "message": "Lacak kinerja: setelah mengirim, gunakan tab \"Reports\" untuk melihat rasio keberhasilan pengiriman dan mengunduh data Anda."
+  },
+  "faq8VideoLabel": {
+    "message": "Tonton tutorial langkah demi langkah lengkap"
+  },
+  "faq9Question": {
+    "message": "Bagaimana Mengunduh Video Menggunakan Telegram Video Downloader?"
+  },
+  "faq9Intro": {
+    "message": "Telegram Video Downloader memungkinkan Anda menyimpan media dari obrolan ke perangkat lokal hanya dengan satu klik."
+  },
+  "faq9StepsTitle": {
+    "message": "Instruksi Langkah demi Langkah:"
+  },
+  "faq9Step1": {
+    "message": "Instal ekstensi: tambahkan alat ke browser Anda dan pastikan disematkan ke toolbar."
+  },
+  "faq9Step2": {
+    "message": "Pindai video: buka Telegram Web dan klik ikon ekstensi untuk melihat daftar semua video yang tersedia di halaman saat ini."
+  },
+  "faq9Step3": {
+    "message": "Unduh Langsung: cari tombol hijau \"Download\" yang muncul langsung di atas gambar dan video di bilah obrolan Anda."
+  },
+  "faq9Step4": {
+    "message": "Gambar Massal: beralih ke tab \"Images\" di ekstensi untuk pratinjau dan mengunduh semua gambar dari obrolan sekaligus."
+  },
+  "faq9Step5": {
+    "message": "Pantau Progres: gunakan tab \"Downloads\" untuk melacak progres langsung, dan segarkan halaman untuk mereset pemindai."
+  },
+  "faq9VideoLabel": {
+    "message": "Tonton tutorial langkah demi langkah lengkap"
+  },
+  "faq10Question": {
+    "message": "Bagaimana menerjemahkan pesan menggunakan Discord Web Translator?"
+  },
+  "faq10Intro": {
+    "message": "Discord Web Translator membantu Anda menembus hambatan bahasa di server dan DM. Ikuti langkah-langkah ini:"
+  },
+  "faq10StepsTitle": {
+    "message": "Instruksi Langkah demi Langkah:"
+  },
+  "faq10Step1": {
+    "message": "Instal ekstensi: unduh dan sematkan ekstensi Discord Translator ke browser Chrome Anda."
+  },
+  "faq10Step2": {
+    "message": "Terjemahan Instan: buka Discord Web dan klik ikon penerjemah pada pesan apa pun untuk segera melihat versi terjemahannya."
+  },
+  "faq10Step3": {
+    "message": "Identifikasi Bahasa: tempel teks apa pun ke alat untuk secara otomatis mendeteksi bahasa sumbernya."
+  },
+  "faq10Step4": {
+    "message": "Kirim pesan terjemahan: ketik balasan Anda, pilih bahasa target, dan alat akan menerjemahkan teks Anda untuk obrolan."
+  },
+  "faq10Step5": {
+    "message": "Terjemahan Otomatis Latar Belakang: aktifkan fitur terjemahan otomatis agar pesan masuk dan keluar ditangani secara otomatis."
+  },
+  "faq10VideoLabel": {
+    "message": "Tonton tutorial langkah demi langkah lengkap"
+  },
+  "faq11Question": {
+    "message": "Bagaimana cara mencadangkan chat WhatsApp menggunakan WA Chat Backup?"
+  },
+  "faq11Intro": {
+    "message": "WA Chat Backup memungkinkan Anda mengekspor dan menyimpan chat WhatsApp Web dengan mudah berdasarkan jumlah pesan atau rentang tanggal, dengan dukungan beberapa format file."
+  },
+  "faq11StepsTitle": {
+    "message": "Instruksi Langkah demi Langkah:"
+  },
+  "faq11Step1": {
+    "message": "Instal ekstensi WA Chat Backup dan buka WhatsApp Web."
+  },
+  "faq11Step2": {
+    "message": "Klik ikon ekstensi dan pilih \"Backup based on\" dari menu tarik-turun."
+  },
+  "faq11Step3": {
+    "message": "Pilih Count of messages atau Date range untuk cadangan Anda."
+  },
+  "faq11Step4": {
+    "message": "Mulai pencadangan dan tunggu hingga chat Anda selesai diekspor."
+  },
+  "faq11Step5": {
+    "message": "Klik \"Download Chats\" untuk menyimpan percakapan yang telah diekspor."
+  },
+  "faq11Step6": {
+    "message": "Pilih format yang Anda inginkan, seperti HTML, Excel, CSV, atau JSON, untuk melihat dan menyimpan chat Anda."
+  },
+  "faq11VideoLabel": {
+    "message": "Tonton tutorial langkah demi langkah lengkap"
+  },
+  "toggleAllPrivacy": {
+    "message": "Beralih Semua Fitur Privasi"
+  },
+  "blurIntensity": {
+    "message": "Intensitas Blur"
+  },
+  "blurMessages": {
+    "message": "Blur Pesan"
+  },
+  "blurLastMessagePreview": {
+    "message": "Blur Pratinjau Pesan Terakhir"
+  },
+  "blurUserGroupNames": {
+    "message": "Blur Nama Pengguna/Grup"
+  },
+  "blurProfilePictures": {
+    "message": "Blur Foto Profil"
+  },
+  "blurImages": {
+    "message": "Blur Gambar"
+  },
+  "blurMediaGallery": {
+    "message": "Blur Galeri Media"
+  },
+  "blurEntireWhatsapp": {
+    "message": "Blur Seluruh WhatsApp"
+  },
+  "review": {
+    "message": "Ulasan"
+  },
+  "extPremiumSender": {
+    "message": "Pengirim Premium"
+  },
+  "extWADownloader": {
+    "message": "Pengunduh Grup WhatsApp"
+  },
+  "extWAFilter": {
+    "message": "Filter Nomor WhatsApp"
+  },
+  "extTGBulkSender": {
+    "message": "Pengirim Pesan Massal Telegram"
+  },
+  "extWABackup": {
+    "message": "Cadangan Chat WhatsApp"
+  },
+  "extWAStatusDownloader": {
+    "message": "Pengunduh Status WhatsApp"
+  },
+  "extDCTranslator": {
+    "message": "Penerjemah Discord Web"
+  },
+  "extTGDownloader": {
+    "message": "Pengunduh Media Telegram"
+  },
+  "extTGTranslator": {
+    "message": "Penerjemah Telegram Web"
+  },
+  "extWATranslator": {
+    "message": "Penerjemah WhatsApp Web"
+  },
+  "extTGPrivacy": {
+    "message": "Privasi Telegram"
+  },
+  "howToUse": {
+    "message": "Cara Menggunakan?"
+  },
+  "support": {
+    "message": "Dukungan"
+  },
+  "growOnWA": {
+    "message": "Berkembang di WA"
+  },
+  "version": {
+    "message": "Versi"
+  }
+} 

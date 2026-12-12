@@ -1,0 +1,398 @@
+{
+  "extName": {
+    "message": "WhatsApp™ web üçün məxfilik genişlənməsi"
+  },
+  "extDescription": {
+    "message": "WhatsApp™ web üçün məxfilik. Mesaj, media və şəkilləri üzərinə gələnədək gizlədir. Ayarları idarə edin, məlumatı qoruyun."
+  },
+  "extTitle": {
+    "message": "WhatsApp web üçün məxfilik genişlənməsi"
+  },
+  "settings": {
+    "message": "Ayarlar"
+  },
+  "moreTools": {
+    "message": "Daha çox alət"
+  },
+  "faqs": {
+    "message": "Tez-tez verilən suallar"
+  },
+  "faqsTitle": {
+    "message": "Tez-tez verilən suallar"
+  },
+  "faqsSubtitle": {
+    "message": "Ən çox verilən sualların cavabları."
+  },
+  "faqDeepDive": {
+    "message": "Ətraflı:"
+  },
+  "faqVideoGuide": {
+    "message": "Video bələdçi:"
+  },
+  "faq0Question": {
+    "message": "WhatsApp Web məxfilik aləti hesabımı və məlumatlarımı necə qoruyur?"
+  },
+  "faq0Answer": {
+    "message": "Alət məxfiliyi ön planda tutaraq hazırlanıb. O, yalnız müştəri tərəfində (brauzerinizdə) işləyir və ekrandakı mesajlarınızı və əlaqə adlarınızı çiyin üstündən baxanlardan gizlədir. Şəxsi söhbət məlumatlarınız heç vaxt kompüterinizi tərk etmir."
+  },
+  "faq1Question": {
+    "message": "WhatsApp Web məxfilik genişlənməsindən istifadə etmək üçün ödəniş etməliyəmmi?"
+  },
+  "faq1Answer": {
+    "message": "Xeyr, o, tamamilə pulsuzdur. Ödənişli yeniləmə və ya hesab qeydiyyatı olmadan mesajları, medianı və əlaqə məlumatlarını bulanıqlaşdıraraq iş sahənizi və ya ictimai ekranınızı qoruya bilərsiniz."
+  },
+  "faq2Question": {
+    "message": "WhatsApp qruplarını necə tapmaq və onlara qoşulmaq olar?"
+  },
+  "faq2Intro": {
+    "message": "WA Contact Extractor – Group & Link Finder funksiyası aktiv WhatsApp qruplarını tez tapmağa kömək edir. Keçidləri saatlarla axtarmaq əvəzinə, bu alət bir neçə kliklə uyğun WhatsApp qruplarını tapmağa, aşkar etməyə və onlara qoşulmağa imkan verir."
+  },
+  "faq2StepsTitle": {
+    "message": "Necə işləyir (sadə addımlar):"
+  },
+  "faq2Step1": {
+    "message": "WA Contact Extractor-u Chrome-da quraşdırın və sancın."
+  },
+  "faq2Step2": {
+    "message": "WhatsApp qrup keçidləri olan istənilən veb səhifəni açın (məsələn, bloqlar və ya Google axtarış nəticələri)."
+  },
+  "faq2Step3": {
+    "message": "Genişlənməni işə salın və Link Finder-i açın."
+  },
+  "faq2Step4": {
+    "message": "Səhifədəki bütün qrup keçidlərini aşkar etmək üçün \"Keçidləri tap\" düyməsini basın."
+  },
+  "faq2Step5": {
+    "message": "Dərhal qoşulmaq üçün \"Qruplara qoşul\" və ya keçidləri saxlamaq üçün \"Hamısını kopyala\" düyməsindən istifadə edin."
+  },
+  "faq2Link1Label": {
+    "message": "Tam bələdçi: WhatsApp Groups and Links Finder-dən necə istifadə etməli"
+  },
+  "faq2Link2Label": {
+    "message": "Aktiv WhatsApp qrup keçidlərinə kateqoriyalar üzrə baxın"
+  },
+  "faq2VideoLabel": {
+    "message": "Video dərsliyə baxın"
+  },
+  "faq3Question": {
+    "message": "WA Contact Extractor ilə əlaqələri necə ixrac etmək olar?"
+  },
+  "faq3Intro": {
+    "message": "WA Contact Extractor ilə WhatsApp qrup əlaqələrini tez ixrac edə və səliqəli əlaqə siyahıları yarada bilərsiniz."
+  },
+  "faq3StepsTitle": {
+    "message": "Addım-addım təlimatlar:"
+  },
+  "faq3Step1": {
+    "message": "WhatsApp Web-i açın və WA Contact Extractor-un quraşdırıldığına və sancıldığına əmin olun."
+  },
+  "faq3Step2": {
+    "message": "Genişlənmə işarəsinə basın və nəyi çıxarmaq istədiyinizi seçin (qruplar, etiketlər, söhbətlər və s.)."
+  },
+  "faq3Step3": {
+    "message": "Çıxarılmanı başlatmaq üçün \"Əlaqələri ixrac et\" düyməsini basın."
+  },
+  "faq3Step4": {
+    "message": "Faylı istədiyiniz formatda endirin (Excel və ya CSV)."
+  },
+  "faq3VideoLabel": {
+    "message": "Video dərsliyə baxın"
+  },
+  "faq4Question": {
+    "message": "WA Filter ilə nömrələri necə doğrulamaq olar?"
+  },
+  "faq4Intro": {
+    "message": "WA Filter hansı telefon nömrələrinin WhatsApp-da aktiv olduğunu müəyyən etməyə kömək edir, beləliklə etibarsız əlaqələri ayırıb reklam kampaniyanızın nəticələrini yaxşılaşdıra bilərsiniz."
+  },
+  "faq4StepsTitle": {
+    "message": "Addım-addım təlimatlar:"
+  },
+  "faq4Step1": {
+    "message": "WA Filter-i Chrome Web Store-dan quraşdırın və WhatsApp Web-i açın."
+  },
+  "faq4Step2": {
+    "message": "Nömrələri birbaşa alətə yapışdırın və ya CSV faylı yükləyin."
+  },
+  "faq4Step3": {
+    "message": "Doğrulamanı başlatmaq üçün \"Filtri başlat\" düyməsini basın."
+  },
+  "faq4Step4": {
+    "message": "Etibarlı və etibarsız nömrələrin bölgüsünü göstərən hesabatı endirin."
+  },
+  "faq4VideoLabel": {
+    "message": "Tam video bələdçiyə baxın"
+  },
+  "faq5Question": {
+    "message": "Premium Sender ilə kütləvi mesajları necə göndərmək olar?"
+  },
+  "faq5Intro": {
+    "message": "Premium Sender hesabınızı qorumaq üçün təhlükəsiz göndərmə qaydasına əməl edərək fərdiləşdirilmiş WhatsApp mesajlarını geniş miqyasda göndərməyə imkan verir."
+  },
+  "faq5StepsTitle": {
+    "message": "Addım-addım təlimatlar:"
+  },
+  "faq5Step1": {
+    "message": "Premium Sender genişlənməsini quraşdırın."
+  },
+  "faq5Step2": {
+    "message": "Əlaqələri əl ilə əlavə edin və ya Excel və ya CSV faylı ilə yükləyin."
+  },
+  "faq5Step3": {
+    "message": "Mesajınızı yazın və fərdiləşdirmə sahələrindən istifadə edin (ad, e-poçt və ya nömrə kimi)."
+  },
+  "faq5Step4": {
+    "message": "Lazım olsa, fayllar əlavə edin (şəkillər, PDF, videolar və s.)."
+  },
+  "faq5Step5": {
+    "message": "Təhlükəsiz çatdırılma aralığını təmin etmək üçün mesajlar arasında gecikmə təyin edin."
+  },
+  "faq5Step6": {
+    "message": "Kampaniyanızı başlatmaq üçün \"Göndər\" düyməsini basın."
+  },
+  "faq5VideoLabel": {
+    "message": "Tam addım-addım dərsliyə baxın"
+  },
+  "faq6Question": {
+    "message": "WhatsApp Web Translator ilə mesajları necə tərcümə etmək olar?"
+  },
+  "faq6Intro": {
+    "message": "WhatsApp Web Translator söhbətlərinizi 100-dən çox dilə anında tərcümə etməyə imkan verir."
+  },
+  "faq6StepsTitle": {
+    "message": "Addım-addım təlimatlar:"
+  },
+  "faq6Step1": {
+    "message": "Genişlənməni quraşdırın: onu Chrome-a əlavə edin və asan giriş üçün alətlər panelinə sancın."
+  },
+  "faq6Step2": {
+    "message": "Bir kliklə tərcümə: WhatsApp Web-i açın, söhbətdəki istənilən mətni seçin və seçdiyiniz dildə görmək üçün tərcüməçi işarəsinə basın."
+  },
+  "faq6Step3": {
+    "message": "Avtomatik aşkarlama: naməlum dilləri avtomatik müəyyən etmək üçün aşkarlama funksiyasından istifadə edin."
+  },
+  "faq6Step4": {
+    "message": "İstənilən dildə cavab verin: cavabınızı yazın və göndərməzdən əvvəl onu alıcının dilinə tərcümə etmək üçün işarədən istifadə edin."
+  },
+  "faq6Step5": {
+    "message": "Avtotərcümə: yazarkən fon tərcümələrinin rahat aparılması üçün həqiqi vaxtda avtotərcümə funksiyasını yandırın."
+  },
+  "faq6VideoLabel": {
+    "message": "Tam addım-addım dərsliyə baxın"
+  },
+  "faq7Question": {
+    "message": "Telegram Web Translator ilə mesajları necə tərcümə etmək olar?"
+  },
+  "faq7Intro": {
+    "message": "Telegram Web Translator birbaşa brauzerinizdə rahat, həqiqi vaxt rejimində mesaj tərcüməsi təqdim edir."
+  },
+  "faq7StepsTitle": {
+    "message": "Addım-addım təlimatlar:"
+  },
+  "faq7Step1": {
+    "message": "Genişlənməni quraşdırın: Lang Translator for Telegram-ı Chrome Web Store-dan əlavə edin və sancın."
+  },
+  "faq7Step2": {
+    "message": "Gələn mesajları tərcümə edin: Telegram Web-i açın, genişlənmədə hədəf dilini seçin və mesajı tərcümə etmək üçün onun yanındakı işarəyə basın."
+  },
+  "faq7Step3": {
+    "message": "Dilləri müəyyən edin: tanış olmayan dildə mesaj alsanız, \"Dili aşkar et\" alətindən istifadə edin."
+  },
+  "faq7Step4": {
+    "message": "Cavabları tərcümə edin: mesajınızı ana dilinizdə yazın və onu alıcının dilinə çevirmək üçün tərcüməçi işarəsinə basın."
+  },
+  "faq7Step5": {
+    "message": "Avtotərcüməni aktiv edin: söhbətlərinizin həqiqi vaxtda avtomatik tərcümə olunması üçün açarı yandırın."
+  },
+  "faq7VideoLabel": {
+    "message": "Tam addım-addım dərsliyə baxın"
+  },
+  "faq8Question": {
+    "message": "Telegram Bulk Sender ilə kütləvi mesajları necə göndərmək olar?"
+  },
+  "faq8Intro": {
+    "message": "Telegram Bulk Sender böyük auditoriyaya təhlükəsiz və səmərəli şəkildə çatmağa imkan verir."
+  },
+  "faq8StepsTitle": {
+    "message": "Addım-addım təlimatlar:"
+  },
+  "faq8Step1": {
+    "message": "Genişlənməni quraşdırın: onu Chrome-a əlavə edin və Telegram Web-ə avtomatik yönləndirmə üçün yandırın."
+  },
+  "faq8Step2": {
+    "message": "Əlaqə əlavə edin: nömrələri əl ilə yazın (ölkə kodları ilə) və ya Excel/CSV faylı ilə kütləvi siyahı yükləyin."
+  },
+  "faq8Step3": {
+    "message": "Mesajınızı yazın: mətni mesaj sahəsinə daxil edin. Onları gələcək istifadə üçün şablon kimi də saxlaya bilərsiniz."
+  },
+  "faq8Step4": {
+    "message": "Media əlavə edin: şəkillər, videolar və ya sənədlər daxil olmaqla 7-yə qədər əlavə qoşun."
+  },
+  "faq8Step5": {
+    "message": "Vaxt aralığı təyin edin: təhlükəsiz çatdırılma üçün mesajlar arasında gecikmə (tövsiyə olunan 15–20 saniyə) qurun."
+  },
+  "faq8Step6": {
+    "message": "Nəticələri izləyin: göndərdikdən sonra çatdırılma uğur nisbətlərinə baxmaq və məlumatlarınızı endirmək üçün \"Hesabatlar\" bölməsindən istifadə edin."
+  },
+  "faq8VideoLabel": {
+    "message": "Tam addım-addım dərsliyə baxın"
+  },
+  "faq9Question": {
+    "message": "Telegram Video Downloader ilə videoları necə endirmək olar?"
+  },
+  "faq9Intro": {
+    "message": "Telegram Video Downloader söhbətlərdən medianı bir kliklə cihazınıza saxlamağa imkan verir."
+  },
+  "faq9StepsTitle": {
+    "message": "Addım-addım təlimatlar:"
+  },
+  "faq9Step1": {
+    "message": "Genişlənməni quraşdırın: aləti brauzerinizə əlavə edin və onun alətlər panelinə sancıldığına əmin olun."
+  },
+  "faq9Step2": {
+    "message": "Videoları axtarın: Telegram Web-i açın və cari səhifədəki bütün videoların siyahısını görmək üçün genişlənmə işarəsinə basın."
+  },
+  "faq9Step3": {
+    "message": "Birbaşa endirmə: söhbət panelindəki şəkillərin və videoların üzərində görünən yaşıl \"Endir\" düyməsini axtarın."
+  },
+  "faq9Step4": {
+    "message": "Kütləvi şəkillər: söhbətdəki bütün şəkillərə baxmaq və onları bir dəfəyə endirmək üçün genişlənmədəki \"Şəkillər\" bölməsinə keçin."
+  },
+  "faq9Step5": {
+    "message": "İrəliləyişi izləyin: canlı irəliləyişi izləmək üçün \"Endirmələr\" bölməsindən istifadə edin və axtarışı sıfırlamaq üçün səhifəni yeniləyin."
+  },
+  "faq9VideoLabel": {
+    "message": "Tam addım-addım dərsliyə baxın"
+  },
+  "faq10Question": {
+    "message": "Discord Web Translator ilə mesajları necə tərcümə etmək olar?"
+  },
+  "faq10Intro": {
+    "message": "Discord Web Translator serverlərdə və şəxsi mesajlarda dil maneələrini aşmağa kömək edir. Bu addımları izləyin:"
+  },
+  "faq10StepsTitle": {
+    "message": "Addım-addım təlimatlar:"
+  },
+  "faq10Step1": {
+    "message": "Genişlənməni quraşdırın: Discord Translator genişlənməsini Chrome brauzerinizə endirin və sancın."
+  },
+  "faq10Step2": {
+    "message": "Ani tərcümə: Discord Web-i açın və tərcümə olunmuş versiyanı dərhal görmək üçün istənilən mesajdakı tərcüməçi işarəsinə basın."
+  },
+  "faq10Step3": {
+    "message": "Dilin müəyyən edilməsi: mənbə dilini avtomatik aşkar etmək üçün istənilən mətni alətə yapışdırın."
+  },
+  "faq10Step4": {
+    "message": "Tərcümə olunmuş mesaj göndərin: cavabınızı yazın, hədəf dilini seçin və alət mətninizi söhbət üçün tərcümə edəcək."
+  },
+  "faq10Step5": {
+    "message": "Fon avtotərcüməsi: gələn və gedən mesajların avtomatik işlənməsi üçün avtotərcümə funksiyasını aktiv edin."
+  },
+  "faq10VideoLabel": {
+    "message": "Tam addım-addım dərsliyə baxın"
+  },
+  "faq11Question": {
+    "message": "WA Chat Backup ilə WhatsApp söhbətlərinin ehtiyat nüsxəsini necə çıxarmaq olar?"
+  },
+  "faq11Intro": {
+    "message": "WA Chat Backup WhatsApp Web söhbətlərinizi mesaj sayına və ya tarix aralığına görə asanlıqla ixrac edib saxlamağa imkan verir və bir neçə fayl formatını dəstəkləyir."
+  },
+  "faq11StepsTitle": {
+    "message": "Addım-addım təlimatlar:"
+  },
+  "faq11Step1": {
+    "message": "WA Chat Backup genişlənməsini quraşdırın və WhatsApp Web-i açın."
+  },
+  "faq11Step2": {
+    "message": "Genişlənmə işarəsinə basın və açılan siyahıdan \"Ehtiyat nüsxənin əsası\" bəndini seçin."
+  },
+  "faq11Step3": {
+    "message": "Ehtiyat nüsxəniz üçün mesaj sayı və ya tarix aralığını seçin."
+  },
+  "faq11Step4": {
+    "message": "Ehtiyat nüsxəni başladın və söhbətlərinizin ixrac olunmasını gözləyin."
+  },
+  "faq11Step5": {
+    "message": "İxrac olunmuş söhbətlərinizi saxlamaq üçün \"Söhbətləri endir\" düyməsini basın."
+  },
+  "faq11Step6": {
+    "message": "Söhbətlərinizi görmək və saxlamaq üçün HTML, Excel, CSV və ya JSON kimi istədiyiniz formatı seçin."
+  },
+  "faq11VideoLabel": {
+    "message": "Tam addım-addım dərsliyə buradan baxın"
+  },
+  "toggleAllPrivacy": {
+    "message": "Bütün məxfiliyi dəyişdir"
+  },
+  "blurIntensity": {
+    "message": "Bulanıqlıq səviyyəsi"
+  },
+  "blurMessages": {
+    "message": "Mesajları bulanıqlaşdır"
+  },
+  "blurLastMessagePreview": {
+    "message": "Son mesaj önizləməsini bulanıqlaşdır"
+  },
+  "blurUserGroupNames": {
+    "message": "İstifadəçi/qrup adlarını bulanıqlaşdır"
+  },
+  "blurProfilePictures": {
+    "message": "Profil şəkillərini bulanıqlaşdır"
+  },
+  "blurImages": {
+    "message": "Şəkilləri bulanıqlaşdır"
+  },
+  "blurMediaGallery": {
+    "message": "Media qalereyasını bulanıqlaşdır"
+  },
+  "blurEntireWhatsapp": {
+    "message": "Bütün WhatsApp-ı bulanıqlaşdır"
+  },
+  "review": {
+    "message": "Rəy"
+  },
+  "extPremiumSender": {
+    "message": "WhatsApp üçün Premium Sender"
+  },
+  "extWADownloader": {
+    "message": "WhatsApp media endirici"
+  },
+  "extWAFilter": {
+    "message": "WhatsApp filtri"
+  },
+  "extTGBulkSender": {
+    "message": "Telegram kütləvi göndərici"
+  },
+  "extWABackup": {
+    "message": "WhatsApp söhbət ehtiyat nüsxəsi"
+  },
+  "extWAStatusDownloader": {
+    "message": "WhatsApp status endirici"
+  },
+  "extDCTranslator": {
+    "message": "Discord Web tərcüməçisi"
+  },
+  "extTGDownloader": {
+    "message": "Telegram media endirici"
+  },
+  "extTGTranslator": {
+    "message": "Telegram Web tərcüməçisi"
+  },
+  "extWATranslator": {
+    "message": "WhatsApp Web tərcüməçisi"
+  },
+  "extTGPrivacy": {
+    "message": "Telegram üçün məxfilik genişlənməsi"
+  },
+  "howToUse": {
+    "message": "Necə istifadə etməli?"
+  },
+  "support": {
+    "message": "Dəstək"
+  },
+  "growOnWA": {
+    "message": "WA-da böyüyün"
+  },
+  "version": {
+    "message": "Versiya"
+  }
+}

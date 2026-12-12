@@ -1,0 +1,398 @@
+{
+  "extName": {
+    "message": "Integritetstillägg för WhatsApp™ Web"
+  },
+  "extDescription": {
+    "message": "Detta är ett integritetstillägg för WhatsApp™. Döljer WhatsApp™ web-meddelanden, media, profilbilder etc. tills du hovrar över dem. Kontrollera dina integritetsinställningar och skydda dina data."
+  },
+  "extTitle": {
+    "message": "Integritetstillägg för WhatsApp Web"
+  },
+  "settings": {
+    "message": "Inställningar"
+  },
+  "moreTools": {
+    "message": "Fler verktyg"
+  },
+  "faqs": {
+    "message": "Vanliga frågor"
+  },
+  "faqsTitle": {
+    "message": "Vanliga frågor"
+  },
+  "faqsSubtitle": {
+    "message": "Svar på de vanligaste frågorna."
+  },
+  "faqDeepDive": {
+    "message": "Djupdykning:"
+  },
+  "faqVideoGuide": {
+    "message": "Videoguide:"
+  },
+  "faq0Question": {
+    "message": "Hur håller WhatsApp Web Privacy-verktyget mitt konto och mina data säkra?"
+  },
+  "faq0Answer": {
+    "message": "Verktyget är byggt med integritet i fokus. Det körs helt på klientsidan (i din webbläsare) för att dölja meddelanden på skärmen och kontaktnamn från nyfikna, och säkerställer att ingen av dina privata chattdata lämnar din dator."
+  },
+  "faq1Question": {
+    "message": "Måste jag betala för att använda WhatsApp Web Privacy-tillägget?"
+  },
+  "faq1Answer": {
+    "message": "Nej, det är helt gratis. Du kan skydda din arbetsyta eller offentliga skärm genom att sudda ut meddelanden, media och kontaktuppgifter utan premiumuppgradering eller kontoregistrering."
+  },
+  "faq2Question": {
+    "message": "Hur hittar och går man med i WhatsApp-grupper?"
+  },
+  "faq2Intro": {
+    "message": "Funktionen WA Contact Extractor – Group & Link Finder hjälper dig snabbt att upptäcka aktiva WhatsApp-grupper. Istället för att spendera timmar på att söka efter länkar låter detta verktyg dig hitta, upptäcka och gå med i relevanta WhatsApp-grupper med bara några klick."
+  },
+  "faq2StepsTitle": {
+    "message": "Så fungerar det (enkla steg):"
+  },
+  "faq2Step1": {
+    "message": "Installera och fäst WA Contact Extractor i Chrome."
+  },
+  "faq2Step2": {
+    "message": "Öppna valfri webbsida med WhatsApp-grupplänkar (t.ex. bloggar eller Google-sökresultat)."
+  },
+  "faq2Step3": {
+    "message": "Starta tillägget och öppna Link Finder."
+  },
+  "faq2Step4": {
+    "message": "Klicka på \"Find URLs\" för att upptäcka alla grupplänkar på sidan."
+  },
+  "faq2Step5": {
+    "message": "Använd \"Join Groups\" för att gå med direkt eller \"Copy All\" för att spara länkarna."
+  },
+  "faq2Link1Label": {
+    "message": "Komplett guide: Hur man använder WhatsApp Groups and Links Finder"
+  },
+  "faq2Link2Label": {
+    "message": "Bläddra bland aktiva WhatsApp-grupplänkar efter kategori"
+  },
+  "faq2VideoLabel": {
+    "message": "Titta på videohandledningen"
+  },
+  "faq3Question": {
+    "message": "Hur exporterar man kontakter med WA Contact Extractor?"
+  },
+  "faq3Intro": {
+    "message": "Du kan snabbt exportera WhatsApp-gruppkontakter och bygga rena kontaktlistor med WA Contact Extractor."
+  },
+  "faq3StepsTitle": {
+    "message": "Steg-för-steg-instruktioner:"
+  },
+  "faq3Step1": {
+    "message": "Öppna WhatsApp Web och se till att WA Contact Extractor är installerat och fäst."
+  },
+  "faq3Step2": {
+    "message": "Klicka på tilläggsikonen och välj vad du vill extrahera (grupper, etiketter, chattar etc.)."
+  },
+  "faq3Step3": {
+    "message": "Klicka på \"Export Contacts\" för att starta extraheringsprocessen."
+  },
+  "faq3Step4": {
+    "message": "Ladda ner filen i önskat format (Excel eller CSV)."
+  },
+  "faq3VideoLabel": {
+    "message": "Titta på videohandledningen"
+  },
+  "faq4Question": {
+    "message": "Hur verifierar man nummer med WA Filter?"
+  },
+  "faq4Intro": {
+    "message": "WA Filter hjälper dig att identifiera vilka telefonnummer som är aktiva på WhatsApp så att du kan filtrera bort ogiltiga kontakter och förbättra dina marknadsföringskampanjer."
+  },
+  "faq4StepsTitle": {
+    "message": "Steg-för-steg-instruktioner:"
+  },
+  "faq4Step1": {
+    "message": "Installera WA Filter från Chrome Web Store och öppna WhatsApp Web."
+  },
+  "faq4Step2": {
+    "message": "Klistra in nummer direkt i verktyget eller ladda upp en CSV-fil."
+  },
+  "faq4Step3": {
+    "message": "Klicka på \"Start Filter\" för att starta verifieringsprocessen."
+  },
+  "faq4Step4": {
+    "message": "Ladda ner rapporten som visar fördelningen av giltiga och ogiltiga nummer."
+  },
+  "faq4VideoLabel": {
+    "message": "Titta på den fullständiga videoguiden"
+  },
+  "faq5Question": {
+    "message": "Hur skickar man massmeddelanden med Premium Sender?"
+  },
+  "faq5Intro": {
+    "message": "Premium Sender låter dig skicka personaliserade WhatsApp-meddelanden i stor skala samtidigt som du upprätthåller säkert skickandebeteende för att skydda ditt konto."
+  },
+  "faq5StepsTitle": {
+    "message": "Steg-för-steg-instruktioner:"
+  },
+  "faq5Step1": {
+    "message": "Installera Premium Sender-tillägget."
+  },
+  "faq5Step2": {
+    "message": "Lägg till kontakter manuellt eller ladda upp dem med en Excel- eller CSV-fil."
+  },
+  "faq5Step3": {
+    "message": "Skriv ditt meddelande och använd personaliseringsfält (som namn, e-post eller nummer)."
+  },
+  "faq5Step4": {
+    "message": "Bifoga filer om det behövs (bilder, PDF-filer, videor etc.)."
+  },
+  "faq5Step5": {
+    "message": "Ställ in en fördröjning mellan meddelanden för säkra leveransintervall."
+  },
+  "faq5Step6": {
+    "message": "Klicka på \"Send\" för att starta din kampanj."
+  },
+  "faq5VideoLabel": {
+    "message": "Titta på den fullständiga steg-för-steg-handledningen"
+  },
+  "faq6Question": {
+    "message": "Hur översätter man meddelanden med WhatsApp Web Translator?"
+  },
+  "faq6Intro": {
+    "message": "WhatsApp Web Translator låter dig översätta dina chattar direkt till över 100 språk."
+  },
+  "faq6StepsTitle": {
+    "message": "Steg-för-steg-instruktioner:"
+  },
+  "faq6Step1": {
+    "message": "Installera tillägget: lägg till det i Chrome och fäst det i verktygsfältet för enkel åtkomst."
+  },
+  "faq6Step2": {
+    "message": "Översättning med ett klick: öppna WhatsApp Web, markera text i en chatt och klicka på översättarikonen."
+  },
+  "faq6Step3": {
+    "message": "Automatisk identifiering: använd identifieringsfunktionen för att automatiskt känna igen okända språk."
+  },
+  "faq6Step4": {
+    "message": "Svara på vilket språk som helst: skriv ditt svar och använd ikonen för att översätta det till mottagarens språk innan du skickar."
+  },
+  "faq6Step5": {
+    "message": "Automatisk översättning: aktivera realtidsöversättning för sömlösa bakgrundsöversättningar medan du skriver."
+  },
+  "faq6VideoLabel": {
+    "message": "Titta på den fullständiga steg-för-steg-handledningen"
+  },
+  "faq7Question": {
+    "message": "Hur översätter man meddelanden med Telegram Web Translator?"
+  },
+  "faq7Intro": {
+    "message": "Telegram Web Translator erbjuder sömlös realtidsöversättning direkt i webbläsaren."
+  },
+  "faq7StepsTitle": {
+    "message": "Steg-för-steg-instruktioner:"
+  },
+  "faq7Step1": {
+    "message": "Installera tillägget: lägg till Lang Translator for Telegram från Chrome Web Store och fäst det."
+  },
+  "faq7Step2": {
+    "message": "Översätt inkommande meddelanden: öppna Telegram Web, välj målspråk i tillägget och klicka på ikonen bredvid meddelandet."
+  },
+  "faq7Step3": {
+    "message": "Identifiera språk: använd verktyget \"Detect Language\" om du får ett meddelande på ett okänt språk."
+  },
+  "faq7Step4": {
+    "message": "Översätt svar: skriv ditt meddelande på ditt modersmål och klicka på översättarikonen för att konvertera det till mottagarens språk."
+  },
+  "faq7Step5": {
+    "message": "Aktivera automatisk översättning: slå på växlingsknappen för automatisk realtidsöversättning av chattar."
+  },
+  "faq7VideoLabel": {
+    "message": "Titta på den fullständiga steg-för-steg-handledningen"
+  },
+  "faq8Question": {
+    "message": "Hur skickar man massmeddelanden med Telegram Bulk Sender?"
+  },
+  "faq8Intro": {
+    "message": "Telegram Bulk Sender låter dig nå en stor publik säkert och effektivt."
+  },
+  "faq8StepsTitle": {
+    "message": "Steg-för-steg-instruktioner:"
+  },
+  "faq8Step1": {
+    "message": "Installera tillägget: lägg till det i Chrome och aktivera det för automatisk omdirigering till Telegram Web."
+  },
+  "faq8Step2": {
+    "message": "Lägg till kontakter: skriv nummer manuellt (med landskoder) eller ladda upp en bulklista via Excel/CSV-fil."
+  },
+  "faq8Step3": {
+    "message": "Skriv ditt meddelande: skriv text i meddelandeområdet. Du kan också spara dem som mallar."
+  },
+  "faq8Step4": {
+    "message": "Bifoga media: lägg till upp till 7 bilagor, inklusive bilder, videor eller dokument."
+  },
+  "faq8Step5": {
+    "message": "Ställ in tidsintervall: konfigurera en fördröjning (rekommenderat 15–20 sekunder) mellan meddelanden för säker leverans."
+  },
+  "faq8Step6": {
+    "message": "Spåra prestanda: efter sändning, använd fliken \"Reports\" för leveransstatistik och nedladdning av data."
+  },
+  "faq8VideoLabel": {
+    "message": "Titta på den fullständiga steg-för-steg-handledningen"
+  },
+  "faq9Question": {
+    "message": "Hur laddar man ner videor med Telegram Video Downloader?"
+  },
+  "faq9Intro": {
+    "message": "Telegram Video Downloader låter dig spara media från chattar till din lokala enhet med ett klick."
+  },
+  "faq9StepsTitle": {
+    "message": "Steg-för-steg-instruktioner:"
+  },
+  "faq9Step1": {
+    "message": "Installera tillägget: lägg till verktyget i webbläsaren och fäst det i verktygsfältet."
+  },
+  "faq9Step2": {
+    "message": "Skanna efter videor: öppna Telegram Web och klicka på tilläggsikonen för en lista över alla tillgängliga videor."
+  },
+  "faq9Step3": {
+    "message": "Direkt nedladdning: leta efter den gröna \"Download\"-knappen ovanför bilder och videor i chattfältet."
+  },
+  "faq9Step4": {
+    "message": "Massbilder: byt till fliken \"Images\" i tillägget för att förhandsgranska och ladda ner alla bilder från en chatt."
+  },
+  "faq9Step5": {
+    "message": "Övervaka förlopp: använd fliken \"Downloads\" för liveförlopp och uppdatera sidan för att återställa skannern."
+  },
+  "faq9VideoLabel": {
+    "message": "Titta på den fullständiga steg-för-steg-handledningen"
+  },
+  "faq10Question": {
+    "message": "Hur översätter man meddelanden med Discord Web Translator?"
+  },
+  "faq10Intro": {
+    "message": "Discord Web Translator hjälper dig att bryta språkbarriärer på servrar och i DM. Följ dessa steg:"
+  },
+  "faq10StepsTitle": {
+    "message": "Steg-för-steg-instruktioner:"
+  },
+  "faq10Step1": {
+    "message": "Installera tillägget: ladda ner och fäst Discord Translator-tillägget i Chrome."
+  },
+  "faq10Step2": {
+    "message": "Omedelbar översättning: öppna Discord Web och klicka på översättarikonen på valfritt meddelande."
+  },
+  "faq10Step3": {
+    "message": "Språkidentifiering: klistra in text i verktyget för automatisk identifiering av källspråk."
+  },
+  "faq10Step4": {
+    "message": "Skicka översatta meddelanden: skriv ditt svar, välj målspråk och verktyget översätter texten för chatten."
+  },
+  "faq10Step5": {
+    "message": "Automatisk bakgrundsöversättning: aktivera auto-translate för automatisk hantering av inkommande och utgående meddelanden."
+  },
+  "faq10VideoLabel": {
+    "message": "Titta på den fullständiga steg-för-steg-handledningen"
+  },
+  "faq11Question": {
+    "message": "Hur säkerhetskopierar jag WhatsApp-chattar med WA Chat Backup?"
+  },
+  "faq11Intro": {
+    "message": "WA Chat Backup låter dig enkelt exportera och spara dina WhatsApp Web-chattar efter antal meddelanden eller datumintervall, med stöd för flera filformat."
+  },
+  "faq11StepsTitle": {
+    "message": "Steg-för-steg-instruktioner:"
+  },
+  "faq11Step1": {
+    "message": "Installera tillägget WA Chat Backup och öppna WhatsApp Web."
+  },
+  "faq11Step2": {
+    "message": "Klicka på tilläggsikonen och välj \"Backup based on\" i rullgardinsmenyn."
+  },
+  "faq11Step3": {
+    "message": "Välj Count of messages eller Date range för din säkerhetskopia."
+  },
+  "faq11Step4": {
+    "message": "Starta säkerhetskopieringen och vänta tills dina chattar har exporterats."
+  },
+  "faq11Step5": {
+    "message": "Klicka på \"Download Chats\" för att spara dina exporterade konversationer."
+  },
+  "faq11Step6": {
+    "message": "Välj önskat format, till exempel HTML, Excel, CSV eller JSON, för att visa och lagra dina chattar."
+  },
+  "faq11VideoLabel": {
+    "message": "Titta på den fullständiga steg-för-steg-handledningen"
+  },
+  "toggleAllPrivacy": {
+    "message": "Växla alla integritetsfunktioner"
+  },
+  "blurIntensity": {
+    "message": "Oskärpans intensitet"
+  },
+  "blurMessages": {
+    "message": "Oskärpa meddelanden"
+  },
+  "blurLastMessagePreview": {
+    "message": "Oskärpa förhandsvisning av sista meddelandet"
+  },
+  "blurUserGroupNames": {
+    "message": "Oskärpa användar-/gruppnamn"
+  },
+  "blurProfilePictures": {
+    "message": "Oskärpa profilbilder"
+  },
+  "blurImages": {
+    "message": "Oskärpa bilder"
+  },
+  "blurMediaGallery": {
+    "message": "Oskärpa mediegalleri"
+  },
+  "blurEntireWhatsapp": {
+    "message": "Oskärpa hela WhatsApp"
+  },
+  "review": {
+    "message": "Recension"
+  },
+  "extPremiumSender": {
+    "message": "Premium avsändare"
+  },
+  "extWADownloader": {
+    "message": "WhatsApp gruppnedladdare"
+  },
+  "extWAFilter": {
+    "message": "WhatsApp nummerfilter"
+  },
+  "extTGBulkSender": {
+    "message": "Telegram massmeddelandeavsändare"
+  },
+  "extWABackup": {
+    "message": "WhatsApp chatt-säkerhetskopia"
+  },
+  "extWAStatusDownloader": {
+    "message": "WhatsApp statusnedladdare"
+  },
+  "extDCTranslator": {
+    "message": "Discord Web översättare"
+  },
+  "extTGDownloader": {
+    "message": "Telegram medianedladdare"
+  },
+  "extTGTranslator": {
+    "message": "Telegram Web översättare"
+  },
+  "extWATranslator": {
+    "message": "WhatsApp Web översättare"
+  },
+  "extTGPrivacy": {
+    "message": "Telegram integritet"
+  },
+  "howToUse": {
+    "message": "Hur använder man?"
+  },
+  "support": {
+    "message": "Support"
+  },
+  "growOnWA": {
+    "message": "Väx på WA"
+  },
+  "version": {
+    "message": "Version"
+  }
+} 

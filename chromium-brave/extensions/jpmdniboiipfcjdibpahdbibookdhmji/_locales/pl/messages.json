@@ -1,0 +1,398 @@
+{
+  "extName": {
+    "message": "Rozszerzenie prywatności dla WhatsApp™ Web"
+  },
+  "extDescription": {
+    "message": "To jest rozszerzenie prywatności dla WhatsApp™. Ukrywa wiadomości WhatsApp™ web, media, zdjęcia profilowe itp. do momentu najechania na nie myszką. Kontroluj swoje ustawienia prywatności i chroń swoje dane."
+  },
+  "extTitle": {
+    "message": "Rozszerzenie prywatności dla WhatsApp Web"
+  },
+  "settings": {
+    "message": "Ustawienia"
+  },
+  "moreTools": {
+    "message": "Więcej narzędzi"
+  },
+  "faqs": {
+    "message": "FAQ"
+  },
+  "faqsTitle": {
+    "message": "FAQ"
+  },
+  "faqsSubtitle": {
+    "message": "Odpowiedzi na najczęściej zadawane pytania."
+  },
+  "faqDeepDive": {
+    "message": "Szczegółowy przewodnik:"
+  },
+  "faqVideoGuide": {
+    "message": "Przewodnik wideo:"
+  },
+  "faq0Question": {
+    "message": "Jak narzędzie WhatsApp Web Privacy chroni moje konto i dane?"
+  },
+  "faq0Answer": {
+    "message": "Narzędzie zostało zaprojektowane z priorytetem prywatności. Działa wyłącznie po stronie klienta (w przeglądarce), ukrywając wiadomości i nazwy kontaktów na ekranie przed ciekawskimi, zapewniając, że żadne prywatne dane czatu nie opuszczają komputera."
+  },
+  "faq1Question": {
+    "message": "Czy muszę płacić za korzystanie z rozszerzenia WhatsApp Web Privacy?"
+  },
+  "faq1Answer": {
+    "message": "Nie, jest całkowicie darmowe. Możesz chronić swoją przestrzeń roboczą lub publiczny ekran, rozmywając wiadomości, media i dane kontaktowe bez konieczności aktualizacji premium lub rejestracji konta."
+  },
+  "faq2Question": {
+    "message": "Jak znaleźć i dołączyć do grup WhatsApp?"
+  },
+  "faq2Intro": {
+    "message": "Funkcja WA Contact Extractor – Group & Link Finder pomaga szybko odkrywać aktywne grupy WhatsApp. Zamiast spędzać godziny na wyszukiwaniu linków, to narzędzie pozwala znaleźć, wykryć i dołączyć do odpowiednich grup WhatsApp w zaledwie kilka kliknięć."
+  },
+  "faq2StepsTitle": {
+    "message": "Jak to działa (proste kroki):"
+  },
+  "faq2Step1": {
+    "message": "Zainstaluj i przypnij WA Contact Extractor w Chrome."
+  },
+  "faq2Step2": {
+    "message": "Otwórz dowolną stronę zawierającą linki do grup WhatsApp (np. blogi lub wyniki wyszukiwania Google)."
+  },
+  "faq2Step3": {
+    "message": "Uruchom rozszerzenie i otwórz Link Finder."
+  },
+  "faq2Step4": {
+    "message": "Kliknij \"Find URLs\", aby wykryć wszystkie linki do grup na stronie."
+  },
+  "faq2Step5": {
+    "message": "Użyj \"Join Groups\", aby dołączyć natychmiast, lub \"Copy All\", aby zapisać linki."
+  },
+  "faq2Link1Label": {
+    "message": "Pełny przewodnik: Jak korzystać z WhatsApp Groups and Links Finder"
+  },
+  "faq2Link2Label": {
+    "message": "Przeglądaj aktywne linki do grup WhatsApp według kategorii"
+  },
+  "faq2VideoLabel": {
+    "message": "Obejrzyj samouczek wideo"
+  },
+  "faq3Question": {
+    "message": "Jak eksportować kontakty za pomocą WA Contact Extractor?"
+  },
+  "faq3Intro": {
+    "message": "Możesz szybko eksportować kontakty z grup WhatsApp i tworzyć czyste listy kontaktów za pomocą WA Contact Extractor."
+  },
+  "faq3StepsTitle": {
+    "message": "Instrukcje krok po kroku:"
+  },
+  "faq3Step1": {
+    "message": "Otwórz WhatsApp Web i upewnij się, że WA Contact Extractor jest zainstalowany i przypięty."
+  },
+  "faq3Step2": {
+    "message": "Kliknij ikonę rozszerzenia i wybierz, co chcesz wyodrębnić (grupy, etykiety, czaty itp.)."
+  },
+  "faq3Step3": {
+    "message": "Kliknij \"Export Contacts\", aby rozpocząć proces ekstrakcji."
+  },
+  "faq3Step4": {
+    "message": "Pobierz plik w preferowanym formacie (Excel lub CSV)."
+  },
+  "faq3VideoLabel": {
+    "message": "Obejrzyj samouczek wideo"
+  },
+  "faq4Question": {
+    "message": "Jak weryfikować numery za pomocą WA Filter?"
+  },
+  "faq4Intro": {
+    "message": "WA Filter pomaga zidentyfikować, które numery telefonów są aktywne na WhatsApp, dzięki czemu możesz odfiltrować nieprawidłowe kontakty i poprawić wyniki kampanii marketingowej."
+  },
+  "faq4StepsTitle": {
+    "message": "Instrukcje krok po kroku:"
+  },
+  "faq4Step1": {
+    "message": "Zainstaluj WA Filter ze sklepu Chrome Web Store i otwórz WhatsApp Web."
+  },
+  "faq4Step2": {
+    "message": "Wklej numery bezpośrednio do narzędzia lub prześlij plik CSV."
+  },
+  "faq4Step3": {
+    "message": "Kliknij \"Start Filter\", aby rozpocząć proces weryfikacji."
+  },
+  "faq4Step4": {
+    "message": "Pobierz raport pokazujący podział prawidłowych i nieprawidłowych numerów."
+  },
+  "faq4VideoLabel": {
+    "message": "Obejrzyj pełny przewodnik wideo"
+  },
+  "faq5Question": {
+    "message": "Jak wysyłać wiadomości masowe za pomocą Premium Sender?"
+  },
+  "faq5Intro": {
+    "message": "Premium Sender pozwala wysyłać spersonalizowane wiadomości WhatsApp na dużą skalę, zachowując bezpieczne zachowania wysyłania w celu ochrony konta."
+  },
+  "faq5StepsTitle": {
+    "message": "Instrukcje krok po kroku:"
+  },
+  "faq5Step1": {
+    "message": "Zainstaluj rozszerzenie Premium Sender."
+  },
+  "faq5Step2": {
+    "message": "Dodaj kontakty ręcznie lub prześlij je za pomocą pliku Excel lub CSV."
+  },
+  "faq5Step3": {
+    "message": "Napisz wiadomość i użyj pól personalizacji (takich jak imię, e-mail lub numer)."
+  },
+  "faq5Step4": {
+    "message": "Dołącz pliki, jeśli wymagane (obrazy, PDF, filmy itp.)."
+  },
+  "faq5Step5": {
+    "message": "Ustaw opóźnienie między wiadomościami, aby zapewnić bezpieczne interwały dostarczania."
+  },
+  "faq5Step6": {
+    "message": "Kliknij \"Send\", aby uruchomić kampanię."
+  },
+  "faq5VideoLabel": {
+    "message": "Obejrzyj pełny samouczek krok po kroku"
+  },
+  "faq6Question": {
+    "message": "Jak tłumaczyć wiadomości za pomocą WhatsApp Web Translator?"
+  },
+  "faq6Intro": {
+    "message": "WhatsApp Web Translator pozwala natychmiast tłumaczyć czaty na ponad 100 języków."
+  },
+  "faq6StepsTitle": {
+    "message": "Instrukcje krok po kroku:"
+  },
+  "faq6Step1": {
+    "message": "Zainstaluj rozszerzenie: dodaj je do Chrome i przypnij do paska narzędzi dla łatwego dostępu."
+  },
+  "faq6Step2": {
+    "message": "Tłumaczenie jednym kliknięciem: otwórz WhatsApp Web, zaznacz dowolny tekst w czacie i kliknij ikonę tłumacza, aby zobaczyć go w wybranym języku."
+  },
+  "faq6Step3": {
+    "message": "Automatyczne wykrywanie: użyj funkcji wykrywania, aby automatycznie identyfikować nieznane języki."
+  },
+  "faq6Step4": {
+    "message": "Odpowiadaj w dowolnym języku: wpisz odpowiedź i użyj ikony, aby przetłumaczyć ją na język odbiorcy przed wysłaniem."
+  },
+  "faq6Step5": {
+    "message": "Auto-tłumaczenie: włącz funkcję automatycznego tłumaczenia w czasie rzeczywistym, aby płynnie tłumaczyć w tle podczas pisania."
+  },
+  "faq6VideoLabel": {
+    "message": "Obejrzyj pełny samouczek krok po kroku"
+  },
+  "faq7Question": {
+    "message": "Jak tłumaczyć wiadomości za pomocą Telegram Web Translator?"
+  },
+  "faq7Intro": {
+    "message": "Telegram Web Translator zapewnia płynne tłumaczenie wiadomości w czasie rzeczywistym bezpośrednio w przeglądarce."
+  },
+  "faq7StepsTitle": {
+    "message": "Instrukcje krok po kroku:"
+  },
+  "faq7Step1": {
+    "message": "Zainstaluj rozszerzenie: dodaj Lang Translator for Telegram ze sklepu Chrome Web Store i przypnij."
+  },
+  "faq7Step2": {
+    "message": "Tłumacz wiadomości przychodzące: otwórz Telegram Web, wybierz język docelowy w rozszerzeniu i kliknij ikonę obok wiadomości, aby ją przetłumaczyć."
+  },
+  "faq7Step3": {
+    "message": "Identyfikuj języki: użyj narzędzia \"Detect Language\", jeśli otrzymasz wiadomość w nieznanym języku."
+  },
+  "faq7Step4": {
+    "message": "Tłumacz odpowiedzi: napisz wiadomość w swoim języku ojczystym i kliknij ikonę tłumacza, aby przekonwertować ją na język odbiorcy."
+  },
+  "faq7Step5": {
+    "message": "Włącz Auto-tłumaczenie: aktywuj przełącznik, aby czaty były tłumaczone automatycznie w czasie rzeczywistym."
+  },
+  "faq7VideoLabel": {
+    "message": "Obejrzyj pełny samouczek krok po kroku"
+  },
+  "faq8Question": {
+    "message": "Jak wysyłać wiadomości masowe za pomocą Telegram Bulk Sender?"
+  },
+  "faq8Intro": {
+    "message": "Telegram Bulk Sender pozwala bezpiecznie i efektywnie dotrzeć do dużej publiczności."
+  },
+  "faq8StepsTitle": {
+    "message": "Instrukcje krok po kroku:"
+  },
+  "faq8Step1": {
+    "message": "Zainstaluj rozszerzenie: dodaj je do Chrome i włącz przełącznik, aby automatycznie przekierować do Telegram Web."
+  },
+  "faq8Step2": {
+    "message": "Dodaj kontakty: wpisz numery ręcznie (z kodami krajów) lub prześlij listę masową za pomocą pliku Excel/CSV."
+  },
+  "faq8Step3": {
+    "message": "Napisz wiadomość: wpisz tekst w obszarze wiadomości. Możesz je również zapisać jako szablony do przyszłego użytku."
+  },
+  "faq8Step4": {
+    "message": "Dołącz media: dodaj do 7 załączników, w tym obrazy, filmy lub dokumenty."
+  },
+  "faq8Step5": {
+    "message": "Ustaw przerwę czasową: skonfiguruj opóźnienie (zalecane 15–20 sekund) między wiadomościami, aby zapewnić bezpieczne dostarczanie."
+  },
+  "faq8Step6": {
+    "message": "Śledź wyniki: po wysłaniu użyj karty \"Reports\", aby zobaczyć współczynniki sukcesu dostarczania i pobrać dane."
+  },
+  "faq8VideoLabel": {
+    "message": "Obejrzyj pełny samouczek krok po kroku"
+  },
+  "faq9Question": {
+    "message": "Jak pobierać filmy za pomocą Telegram Video Downloader?"
+  },
+  "faq9Intro": {
+    "message": "Telegram Video Downloader pozwala zapisać media z czatów na lokalnym urządzeniu jednym kliknięciem."
+  },
+  "faq9StepsTitle": {
+    "message": "Instrukcje krok po kroku:"
+  },
+  "faq9Step1": {
+    "message": "Zainstaluj rozszerzenie: dodaj narzędzie do przeglądarki i upewnij się, że jest przypięte do paska narzędzi."
+  },
+  "faq9Step2": {
+    "message": "Skanuj filmy: otwórz Telegram Web i kliknij ikonę rozszerzenia, aby zobaczyć listę wszystkich dostępnych filmów na bieżącej stronie."
+  },
+  "faq9Step3": {
+    "message": "Bezpośrednie pobieranie: alternatywnie szukaj zielonego przycisku \"Download\", który pojawia się bezpośrednio nad obrazami i filmami na pasku czatu."
+  },
+  "faq9Step4": {
+    "message": "Masowe obrazy: przełącz się na kartę \"Images\" w rozszerzeniu, aby wyświetlić podgląd i pobrać wszystkie zdjęcia z czatu naraz."
+  },
+  "faq9Step5": {
+    "message": "Monitoruj postęp: użyj karty \"Downloads\", aby śledzić postęp na żywo, i odśwież stronę, aby zresetować skaner."
+  },
+  "faq9VideoLabel": {
+    "message": "Obejrzyj pełny samouczek krok po kroku"
+  },
+  "faq10Question": {
+    "message": "Jak tłumaczyć wiadomości za pomocą Discord Web Translator?"
+  },
+  "faq10Intro": {
+    "message": "Discord Web Translator pomaga przełamać bariery językowe na serwerach i w DM. Postępuj zgodnie z tymi krokami:"
+  },
+  "faq10StepsTitle": {
+    "message": "Instrukcje krok po kroku:"
+  },
+  "faq10Step1": {
+    "message": "Zainstaluj rozszerzenie: pobierz i przypnij rozszerzenie Discord Translator do przeglądarki Chrome."
+  },
+  "faq10Step2": {
+    "message": "Natychmiastowe tłumaczenie: otwórz Discord Web i kliknij ikonę tłumacza przy dowolnej wiadomości, aby natychmiast zobaczyć przetłumaczoną wersję."
+  },
+  "faq10Step3": {
+    "message": "Identyfikacja języka: wklej dowolny tekst do narzędzia, aby automatycznie wykryć język źródłowy."
+  },
+  "faq10Step4": {
+    "message": "Wysyłaj przetłumaczone wiadomości: wpisz odpowiedź, wybierz język docelowy, a narzędzie przetłumaczy tekst dla czatu."
+  },
+  "faq10Step5": {
+    "message": "Automatyczne tłumaczenie w tle: włącz funkcję auto-tłumaczenia, aby wiadomości przychodzące i wychodzące były obsługiwane automatycznie."
+  },
+  "faq10VideoLabel": {
+    "message": "Obejrzyj pełny samouczek krok po kroku"
+  },
+  "faq11Question": {
+    "message": "Jak utworzyć kopię zapasową czatów WhatsApp za pomocą WA Chat Backup?"
+  },
+  "faq11Intro": {
+    "message": "WA Chat Backup pozwala łatwo eksportować i zapisywać czaty WhatsApp Web według liczby wiadomości lub zakresu dat, z obsługą wielu formatów plików."
+  },
+  "faq11StepsTitle": {
+    "message": "Instrukcje krok po kroku:"
+  },
+  "faq11Step1": {
+    "message": "Zainstaluj rozszerzenie WA Chat Backup i otwórz WhatsApp Web."
+  },
+  "faq11Step2": {
+    "message": "Kliknij ikonę rozszerzenia i wybierz „Backup based on” z listy rozwijanej."
+  },
+  "faq11Step3": {
+    "message": "Wybierz Count of messages lub Date range dla kopii zapasowej."
+  },
+  "faq11Step4": {
+    "message": "Uruchom kopię zapasową i poczekaj, aż czaty zostaną wyeksportowane."
+  },
+  "faq11Step5": {
+    "message": "Kliknij „Download Chats”, aby zapisać wyeksportowane rozmowy."
+  },
+  "faq11Step6": {
+    "message": "Wybierz preferowany format, na przykład HTML, Excel, CSV lub JSON, aby przeglądać i przechowywać czaty."
+  },
+  "faq11VideoLabel": {
+    "message": "Obejrzyj pełny samouczek krok po kroku"
+  },
+  "toggleAllPrivacy": {
+    "message": "Przełącz wszystkie funkcje prywatności"
+  },
+  "blurIntensity": {
+    "message": "Intensywność rozmycia"
+  },
+  "blurMessages": {
+    "message": "Rozmyj wiadomości"
+  },
+  "blurLastMessagePreview": {
+    "message": "Rozmyj podgląd ostatniej wiadomości"
+  },
+  "blurUserGroupNames": {
+    "message": "Rozmyj nazwy użytkowników/grup"
+  },
+  "blurProfilePictures": {
+    "message": "Rozmyj zdjęcia profilowe"
+  },
+  "blurImages": {
+    "message": "Rozmyj obrazy"
+  },
+  "blurMediaGallery": {
+    "message": "Rozmyj galerię multimediów"
+  },
+  "blurEntireWhatsapp": {
+    "message": "Rozmyj cały WhatsApp"
+  },
+  "review": {
+    "message": "Recenzja"
+  },
+  "extPremiumSender": {
+    "message": "Premium nadawca"
+  },
+  "extWADownloader": {
+    "message": "Pobieracz grup WhatsApp"
+  },
+  "extWAFilter": {
+    "message": "Filtr numerów WhatsApp"
+  },
+  "extTGBulkSender": {
+    "message": "Nadawca masowych wiadomości Telegram"
+  },
+  "extWABackup": {
+    "message": "Kopia zapasowa czatów WhatsApp"
+  },
+  "extWAStatusDownloader": {
+    "message": "Pobieracz statusów WhatsApp"
+  },
+  "extDCTranslator": {
+    "message": "Tłumacz Discord Web"
+  },
+  "extTGDownloader": {
+    "message": "Pobieracz multimediów Telegram"
+  },
+  "extTGTranslator": {
+    "message": "Tłumacz Telegram Web"
+  },
+  "extWATranslator": {
+    "message": "Tłumacz WhatsApp Web"
+  },
+  "extTGPrivacy": {
+    "message": "Prywatność Telegram"
+  },
+  "howToUse": {
+    "message": "Jak używać?"
+  },
+  "support": {
+    "message": "Wsparcie"
+  },
+  "growOnWA": {
+    "message": "Rozwijaj się na WA"
+  },
+  "version": {
+    "message": "Wersja"
+  }
+} 

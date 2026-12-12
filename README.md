@@ -11,6 +11,7 @@ aerospace/aerospace.toml   # AeroSpace tiling WM config
 ai-cli/                    # AI CLI configs, skills, commands, extensions (no secrets/DBs)
 alacritty/                 # Alacritty config (Catppuccin Mocha, 0.85 opacity)
 brew/Brewfile              # Minimal desktop-app bundle (aerospace, sketchybar, stats, ghostty, kitty, fonts)
+chromium-brave/            # Lian browser: installer, policy, icon, 11 unpacked extensions (load-all launcher)
 ghostty/config             # Ghostty terminal config (0.85 background opacity + blur)
 git/gitconfig              # Git config
 kitty/kitty.conf           # Kitty terminal config
@@ -38,6 +39,7 @@ ln -sf "$PWD/p10k/p10k.zsh"            ~/.p10k.zsh
 ln -sf "$PWD/ghostty/config"           "$HOME/Library/Application Support/com.mitchellh.ghostty/config"
 ln -sf "$PWD/kitty/kitty.conf"         ~/.config/kitty/kitty.conf
 ln -sfn "$PWD/alacritty/.config/alacritty" ~/.config/alacritty
+ln -sfn "$PWD/chromium-brave" ~/.config/chromium-brave  # then run ~/.config/chromium-brave/install.sh
 ln -sfn "$PWD/nvim/.config/nvim"       ~/.config/nvim
 
 # 4. Symlink AI CLI configs (secrets/auth tokens & chat DBs are intentionally excluded)

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd"?>
+<!--
+  User-level managed preferences for the Brave-styled Chromium.
+  Source of truth: ~/.config/chromium-brave/Chromium.managed.plist
+  Linked into: ~/Library/Managed Preferences/org.chromium.Chromium.plist
+-->
+<plist version="1.0">
+<dict>
+  <!-- Default search: Brave Search -->
+  <key>DefaultSearchProviderEnabled</key><true/>
+  <key>DefaultSearchProviderName</key><string>Brave</string>
+  <key>DefaultSearchProviderKeyword</key><string>search.brave.com</string>
+  <key>DefaultSearchProviderSearchURL</key><string>https://search.brave.com/search?q={searchTerms}</string>
+  <key>DefaultSearchProviderSuggestURL</key><string>https://search.brave.com/api/suggest?q={searchTerms}</string>
+  <key>DefaultSearchProviderIconURL</key><string>https://cdn.search.brave.com/serp/v3/_app/immutable/assets/favicon.acxxetWH.ico</string>
+
+  <!-- Extensions are loaded via --load-extension in the launch wrapper, not
+       via policy. ExtensionInstallForcelist on macOS is gated behind
+       MDM/Enterprise enrollment and silently ignored for user-managed prefs. -->
+
+  <!-- Privacy: block third-party cookies -->
+  <key>BlockThirdPartyCookies</key><true/>
+
+  <!-- No background process when last window closes -->
+  <key>BackgroundModeEnabled</key><false/>
+
+  <!-- No Google account signin / sync -->
+  <key>BrowserSignin</key><integer>0</integer>
+  <key>SyncDisabled</key><true/>
+
+  <!-- Telemetry off -->
+  <key>MetricsReportingEnabled</key><false/>
+  <key>SafeBrowsingExtendedReportingEnabled</key><false/>
+  <key>UrlKeyedAnonymizedDataCollectionEnabled</key><false/>
+
+  <!-- Reopen last session on startup -->
+  <key>RestoreOnStartup</key><integer>1</integer>
+</dict>
+</plist>

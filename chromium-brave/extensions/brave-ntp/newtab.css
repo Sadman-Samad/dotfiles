@@ -1,0 +1,143 @@
+:root {
+  /* Brave's actual palette */
+  --bg: #1b1e22;          /* dark slate */
+  --bg-elev: #23272c;     /* cards / tiles */
+  --fg: #e6eaf0;
+  --fg-muted: #8b95a3;
+  --accent: #fb542b;      /* Brave orange */
+  --accent-hover: #e04a24;
+  --border: #2d3239;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Clock top-right, like Brave */
+.clock {
+  position: fixed;
+  top: 24px;
+  right: 32px;
+  color: var(--fg);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  z-index: 10;
+}
+
+.wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 60px 20px;
+}
+
+/* Lion logo — Brave's signature */
+.logo-wrap {
+  margin-bottom: 36px;
+}
+
+.logo {
+  width: 96px;
+  height: 96px;
+  display: block;
+  filter: drop-shadow(0 4px 12px rgba(251, 84, 43, 0.35));
+}
+
+/* Search bar — pill, Brave-shaped */
+.search {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 600px;
+  margin-bottom: 56px;
+}
+
+.search-icon {
+  position: absolute;
+  left: 20px;
+  color: var(--fg-muted);
+  pointer-events: none;
+}
+
+.search input {
+  width: 100%;
+  height: 52px;
+  padding: 0 24px 0 52px;
+  border-radius: 26px;
+  border: 1px solid var(--border);
+  background: var(--bg-elev);
+  color: var(--fg);
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.search input::placeholder { color: var(--fg-muted); }
+.search input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(251, 84, 43, 0.18);
+}
+
+/* Shortcuts row — circular tiles with letters, like Brave */
+.shortcuts {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 84px);
+  gap: 24px 32px;
+  width: 100%;
+  max-width: 720px;
+  justify-content: center;
+}
+
+.shortcut {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--fg);
+  transition: transform 0.12s;
+}
+
+.shortcut:hover { transform: translateY(-2px); }
+
+.shortcut .icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--accent);
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.shortcut:hover .icon {
+  background: #2a2f35;
+  border-color: var(--accent);
+}
+
+.shortcut .label {
+  font-size: 12px;
+  color: var(--fg-muted);
+  max-width: 84px;
+  text-align: center;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

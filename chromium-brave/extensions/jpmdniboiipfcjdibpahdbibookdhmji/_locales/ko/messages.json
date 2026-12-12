@@ -1,0 +1,398 @@
+{
+  "extName": {
+    "message": "WhatsApp™ Web 개인정보 보호 확장 프로그램"
+  },
+  "extDescription": {
+    "message": "이것은 WhatsApp™용 개인정보 보호 확장 프로그램입니다. 마우스를 올릴 때까지 WhatsApp™ 웹 메시지, 미디어, 프로필 사진 등을 숨깁니다. 개인정보 설정을 관리하고 데이터를 보호하세요."
+  },
+  "extTitle": {
+    "message": "WhatsApp Web 개인정보 보호 확장 프로그램"
+  },
+  "settings": {
+    "message": "설정"
+  },
+  "moreTools": {
+    "message": "추가 도구"
+  },
+  "faqs": {
+    "message": "자주 묻는 질문"
+  },
+  "faqsTitle": {
+    "message": "자주 묻는 질문"
+  },
+  "faqsSubtitle": {
+    "message": "가장 자주 묻는 질문에 대한 답변입니다."
+  },
+  "faqDeepDive": {
+    "message": "자세히 알아보기:"
+  },
+  "faqVideoGuide": {
+    "message": "동영상 가이드:"
+  },
+  "faq0Question": {
+    "message": "WhatsApp Web 개인정보 보호 도구는 내 계정과 데이터를 어떻게 안전하게 보호하나요?"
+  },
+  "faq0Answer": {
+    "message": "이 도구는 개인정보 보호를 최우선으로 설계되었습니다. 클라이언트 측(브라우저)에서만 실행되어 화면의 메시지와 연락처 이름을 엿보는 사람으로부터 숨기며, 개인 채팅 데이터가 컴퓨터를 떠나지 않도록 보장합니다."
+  },
+  "faq1Question": {
+    "message": "WhatsApp Web 개인정보 보호 확장 프로그램을 사용하려면 비용을 지불해야 하나요?"
+  },
+  "faq1Answer": {
+    "message": "아니요, 완전히 무료입니다. 프리미엄 업그레이드나 계정 등록 없이 메시지, 미디어, 연락처 정보를 흐리게 처리하여 작업 공간이나 공개 화면을 보호할 수 있습니다."
+  },
+  "faq2Question": {
+    "message": "WhatsApp 그룹을 찾고 참여하는 방법은?"
+  },
+  "faq2Intro": {
+    "message": "WA Contact Extractor – 그룹 및 링크 찾기 기능은 활성 WhatsApp 그룹을 빠르게 찾는 데 도움이 됩니다. 링크를 몇 시간 동안 검색하는 대신, 몇 번의 클릭으로 관련 WhatsApp 그룹을 찾고, 감지하고, 참여할 수 있습니다."
+  },
+  "faq2StepsTitle": {
+    "message": "작동 방식(간단한 단계):"
+  },
+  "faq2Step1": {
+    "message": "Chrome에 WA Contact Extractor를 설치하고 고정합니다."
+  },
+  "faq2Step2": {
+    "message": "WhatsApp 그룹 링크가 포함된 웹페이지를 엽니다(예: 블로그 또는 Google 검색 결과)."
+  },
+  "faq2Step3": {
+    "message": "확장 프로그램을 실행하고 Link Finder를 엽니다."
+  },
+  "faq2Step4": {
+    "message": "\"Find URLs\"를 클릭하여 페이지의 모든 그룹 링크를 감지합니다."
+  },
+  "faq2Step5": {
+    "message": "\"Join Groups\"로 즉시 참여하거나 \"Copy All\"로 링크를 저장합니다."
+  },
+  "faq2Link1Label": {
+    "message": "완전 가이드: WhatsApp 그룹 및 링크 찾기 사용 방법"
+  },
+  "faq2Link2Label": {
+    "message": "카테고리별 활성 WhatsApp 그룹 링크 탐색"
+  },
+  "faq2VideoLabel": {
+    "message": "동영상 튜토리얼 보기"
+  },
+  "faq3Question": {
+    "message": "WA Contact Extractor로 연락처를 내보내는 방법은?"
+  },
+  "faq3Intro": {
+    "message": "WA Contact Extractor를 사용하여 WhatsApp 그룹 연락처를 빠르게 내보내고 깔끔한 연락처 목록을 만들 수 있습니다."
+  },
+  "faq3StepsTitle": {
+    "message": "단계별 안내:"
+  },
+  "faq3Step1": {
+    "message": "WhatsApp Web을 열고 WA Contact Extractor가 설치되어 고정되어 있는지 확인합니다."
+  },
+  "faq3Step2": {
+    "message": "확장 프로그램 아이콘을 클릭하고 추출할 항목(그룹, 라벨, 채팅 등)을 선택합니다."
+  },
+  "faq3Step3": {
+    "message": "\"Export Contacts\"를 클릭하여 추출 프로세스를 시작합니다."
+  },
+  "faq3Step4": {
+    "message": "원하는 형식(Excel 또는 CSV)으로 파일을 다운로드합니다."
+  },
+  "faq3VideoLabel": {
+    "message": "동영상 튜토리얼 보기"
+  },
+  "faq4Question": {
+    "message": "WA Filter로 번호를 확인하는 방법은?"
+  },
+  "faq4Intro": {
+    "message": "WA Filter는 WhatsApp에서 활성화된 전화번호를 식별하여 유효하지 않은 연락처를 필터링하고 마케팅 캠페인 성과를 개선하는 데 도움이 됩니다."
+  },
+  "faq4StepsTitle": {
+    "message": "단계별 안내:"
+  },
+  "faq4Step1": {
+    "message": "Chrome 웹 스토어에서 WA Filter를 설치하고 WhatsApp Web을 엽니다."
+  },
+  "faq4Step2": {
+    "message": "번호를 도구에 직접 붙여넣거나 CSV 파일을 업로드합니다."
+  },
+  "faq4Step3": {
+    "message": "\"Start Filter\"를 클릭하여 확인 프로세스를 시작합니다."
+  },
+  "faq4Step4": {
+    "message": "유효한 번호와 유효하지 않은 번호의 분석 결과가 포함된 보고서를 다운로드합니다."
+  },
+  "faq4VideoLabel": {
+    "message": "전체 동영상 가이드 보기"
+  },
+  "faq5Question": {
+    "message": "Premium Sender로 대량 메시지를 보내는 방법은?"
+  },
+  "faq5Intro": {
+    "message": "Premium Sender를 사용하면 계정을 보호하는 안전한 전송 방식을 유지하면서 개인화된 WhatsApp 메시지를 대규모로 보낼 수 있습니다."
+  },
+  "faq5StepsTitle": {
+    "message": "단계별 안내:"
+  },
+  "faq5Step1": {
+    "message": "Premium Sender 확장 프로그램을 설치합니다."
+  },
+  "faq5Step2": {
+    "message": "연락처를 수동으로 추가하거나 Excel 또는 CSV 파일을 사용하여 업로드합니다."
+  },
+  "faq5Step3": {
+    "message": "메시지를 작성하고 개인화 필드(이름, 이메일, 번호 등)를 사용합니다."
+  },
+  "faq5Step4": {
+    "message": "필요한 경우 파일을 첨부합니다(이미지, PDF, 동영상 등)."
+  },
+  "faq5Step5": {
+    "message": "안전한 전송 간격을 보장하기 위해 메시지 사이에 지연 시간을 설정합니다."
+  },
+  "faq5Step6": {
+    "message": "\"Send\"를 클릭하여 캠페인을 시작합니다."
+  },
+  "faq5VideoLabel": {
+    "message": "완전한 단계별 튜토리얼 보기"
+  },
+  "faq6Question": {
+    "message": "WhatsApp Web Translator로 메시지를 번역하는 방법은?"
+  },
+  "faq6Intro": {
+    "message": "WhatsApp Web Translator를 사용하면 채팅을 100개 이상의 언어로 즉시 번역할 수 있습니다."
+  },
+  "faq6StepsTitle": {
+    "message": "단계별 안내:"
+  },
+  "faq6Step1": {
+    "message": "확장 프로그램 설치: Chrome에 추가하고 쉽게 접근할 수 있도록 도구 모음에 고정합니다."
+  },
+  "faq6Step2": {
+    "message": "원클릭 번역: WhatsApp Web을 열고, 채팅에서 텍스트를 선택한 후 번역 아이콘을 클릭하여 선택한 언어로 확인합니다."
+  },
+  "faq6Step3": {
+    "message": "자동 감지: 감지 기능을 사용하여 알 수 없는 언어를 자동으로 식별합니다."
+  },
+  "faq6Step4": {
+    "message": "모든 언어로 답장: 답장을 입력하고 아이콘을 사용하여 전송 전에 수신자의 언어로 번역합니다."
+  },
+  "faq6Step5": {
+    "message": "자동 번역: 실시간 자동 번역 기능을 켜서 입력하는 동안 백그라운드에서 원활하게 번역합니다."
+  },
+  "faq6VideoLabel": {
+    "message": "완전한 단계별 튜토리얼 보기"
+  },
+  "faq7Question": {
+    "message": "Telegram Web Translator로 메시지를 번역하는 방법은?"
+  },
+  "faq7Intro": {
+    "message": "Telegram Web Translator는 브라우저 내에서 원활한 실시간 메시지 번역을 제공합니다."
+  },
+  "faq7StepsTitle": {
+    "message": "단계별 안내:"
+  },
+  "faq7Step1": {
+    "message": "확장 프로그램 설치: Chrome 웹 스토어에서 Lang Translator for Telegram을 추가하고 고정합니다."
+  },
+  "faq7Step2": {
+    "message": "수신 메시지 번역: Telegram Web을 열고, 확장 프로그램에서 대상 언어를 선택한 후 메시지 옆의 아이콘을 클릭하여 번역합니다."
+  },
+  "faq7Step3": {
+    "message": "언어 식별: 익숙하지 않은 언어의 메시지를 받은 경우 \"Detect Language\" 도구를 사용합니다."
+  },
+  "faq7Step4": {
+    "message": "답장 번역: 모국어로 메시지를 작성하고 번역 아이콘을 클릭하여 수신자의 언어로 변환합니다."
+  },
+  "faq7Step5": {
+    "message": "자동 번역 활성화: 토글을 켜서 채팅을 실시간으로 자동 번역합니다."
+  },
+  "faq7VideoLabel": {
+    "message": "완전한 단계별 튜토리얼 보기"
+  },
+  "faq8Question": {
+    "message": "Telegram Bulk Sender로 대량 메시지를 보내는 방법은?"
+  },
+  "faq8Intro": {
+    "message": "Telegram Bulk Sender를 사용하면 대규모 대상에게 안전하고 효율적으로 도달할 수 있습니다."
+  },
+  "faq8StepsTitle": {
+    "message": "단계별 안내:"
+  },
+  "faq8Step1": {
+    "message": "확장 프로그램 설치: Chrome에 추가하고 Telegram Web으로 자동 리디렉션하도록 토글합니다."
+  },
+  "faq8Step2": {
+    "message": "연락처 추가: 번호를 수동으로 입력(국가 코드 포함)하거나 Excel/CSV 파일로 대량 목록을 업로드합니다."
+  },
+  "faq8Step3": {
+    "message": "메시지 작성: 메시지 영역에 텍스트를 입력합니다. 나중에 사용할 수 있도록 템플릿으로 저장할 수도 있습니다."
+  },
+  "faq8Step4": {
+    "message": "미디어 첨부: 이미지, 동영상, 문서 등 최대 7개의 첨부 파일을 추가합니다."
+  },
+  "faq8Step5": {
+    "message": "시간 간격 설정: 안전한 전송을 위해 메시지 사이에 지연 시간(권장 15–20초)을 설정합니다."
+  },
+  "faq8Step6": {
+    "message": "성과 추적: 전송 후 \"Reports\" 탭을 사용하여 전송 성공률을 확인하고 데이터를 다운로드합니다."
+  },
+  "faq8VideoLabel": {
+    "message": "완전한 단계별 튜토리얼 보기"
+  },
+  "faq9Question": {
+    "message": "Telegram Video Downloader로 동영상을 다운로드하는 방법은?"
+  },
+  "faq9Intro": {
+    "message": "Telegram Video Downloader를 사용하면 한 번의 클릭으로 채팅에서 미디어를 로컬 기기에 저장할 수 있습니다."
+  },
+  "faq9StepsTitle": {
+    "message": "단계별 안내:"
+  },
+  "faq9Step1": {
+    "message": "확장 프로그램 설치: 도구를 브라우저에 추가하고 도구 모음에 고정되어 있는지 확인합니다."
+  },
+  "faq9Step2": {
+    "message": "동영상 스캔: Telegram Web을 열고 확장 프로그램 아이콘을 클릭하여 현재 페이지에서 사용 가능한 모든 동영상 목록을 확인합니다."
+  },
+  "faq9Step3": {
+    "message": "직접 다운로드: 또는 채팅 바의 이미지와 동영상 위에 직접 표시되는 녹색 \"Download\" 버튼을 찾습니다."
+  },
+  "faq9Step4": {
+    "message": "대량 이미지: 확장 프로그램의 \"Images\" 탭으로 전환하여 채팅의 모든 사진을 한 번에 미리보기하고 다운로드합니다."
+  },
+  "faq9Step5": {
+    "message": "진행 상황 모니터링: \"Downloads\" 탭을 사용하여 실시간 진행 상황을 추적하고 페이지를 새로고침하여 스캐너를 재설정합니다."
+  },
+  "faq9VideoLabel": {
+    "message": "완전한 단계별 튜토리얼 보기"
+  },
+  "faq10Question": {
+    "message": "Discord Web Translator로 메시지를 번역하는 방법은?"
+  },
+  "faq10Intro": {
+    "message": "Discord Web Translator는 서버와 DM에서 언어 장벽을 허무는 데 도움이 됩니다. 다음 단계를 따르세요:"
+  },
+  "faq10StepsTitle": {
+    "message": "단계별 안내:"
+  },
+  "faq10Step1": {
+    "message": "확장 프로그램 설치: Discord Translator 확장 프로그램을 다운로드하고 Chrome 브라우저에 고정합니다."
+  },
+  "faq10Step2": {
+    "message": "즉시 번역: Discord Web을 열고 메시지의 번역 아이콘을 클릭하여 번역된 버전을 즉시 확인합니다."
+  },
+  "faq10Step3": {
+    "message": "언어 식별: 텍스트를 도구에 붙여넣어 원본 언어를 자동으로 감지합니다."
+  },
+  "faq10Step4": {
+    "message": "번역된 메시지 보내기: 답장을 입력하고 대상 언어를 선택하면 도구가 채팅용 텍스트를 번역합니다."
+  },
+  "faq10Step5": {
+    "message": "백그라운드 자동 번역: 자동 번역 기능을 활성화하여 수신 및 발신 메시지를 자동으로 처리합니다."
+  },
+  "faq10VideoLabel": {
+    "message": "완전한 단계별 튜토리얼 보기"
+  },
+  "faq11Question": {
+    "message": "WA Chat Backup으로 WhatsApp 채팅을 백업하는 방법은?"
+  },
+  "faq11Intro": {
+    "message": "WA Chat Backup을 사용하면 WhatsApp Web 채팅을 메시지 수 또는 날짜 범위로 쉽게 내보내고 저장할 수 있으며, 여러 파일 형식을 지원합니다."
+  },
+  "faq11StepsTitle": {
+    "message": "단계별 안내:"
+  },
+  "faq11Step1": {
+    "message": "WA Chat Backup 확장 프로그램을 설치하고 WhatsApp Web을 엽니다."
+  },
+  "faq11Step2": {
+    "message": "확장 프로그램 아이콘을 클릭하고 드롭다운에서 \"Backup based on\"을 선택합니다."
+  },
+  "faq11Step3": {
+    "message": "백업 기준으로 Count of messages 또는 Date range를 선택합니다."
+  },
+  "faq11Step4": {
+    "message": "백업을 시작하고 채팅이 내보내질 때까지 기다립니다."
+  },
+  "faq11Step5": {
+    "message": "\"Download Chats\"를 클릭하여 내보낸 대화를 저장합니다."
+  },
+  "faq11Step6": {
+    "message": "HTML, Excel, CSV, JSON 등 원하는 형식을 선택해 채팅을 보고 보관합니다."
+  },
+  "faq11VideoLabel": {
+    "message": "완전한 단계별 튜토리얼 보기"
+  },
+  "toggleAllPrivacy": {
+    "message": "모든 개인정보 보호 기능 전환"
+  },
+  "blurIntensity": {
+    "message": "흐림 강도"
+  },
+  "blurMessages": {
+    "message": "메시지 흐리게"
+  },
+  "blurLastMessagePreview": {
+    "message": "마지막 메시지 미리보기 흐리게"
+  },
+  "blurUserGroupNames": {
+    "message": "사용자/그룹 이름 흐리게"
+  },
+  "blurProfilePictures": {
+    "message": "프로필 사진 흐리게"
+  },
+  "blurImages": {
+    "message": "이미지 흐리게"
+  },
+  "blurMediaGallery": {
+    "message": "미디어 갤러리 흐리게"
+  },
+  "blurEntireWhatsapp": {
+    "message": "전체 WhatsApp 흐리게"
+  },
+  "review": {
+    "message": "리뷰"
+  },
+  "extPremiumSender": {
+    "message": "프리미엄 발신자"
+  },
+  "extWADownloader": {
+    "message": "WhatsApp 그룹 다운로더"
+  },
+  "extWAFilter": {
+    "message": "WhatsApp 번호 필터"
+  },
+  "extTGBulkSender": {
+    "message": "Telegram 대량 메시지 발신자"
+  },
+  "extWABackup": {
+    "message": "WhatsApp 채팅 백업"
+  },
+  "extWAStatusDownloader": {
+    "message": "WhatsApp 상태 다운로더"
+  },
+  "extDCTranslator": {
+    "message": "Discord Web 번역기"
+  },
+  "extTGDownloader": {
+    "message": "Telegram 미디어 다운로더"
+  },
+  "extTGTranslator": {
+    "message": "Telegram Web 번역기"
+  },
+  "extWATranslator": {
+    "message": "WhatsApp Web 번역기"
+  },
+  "extTGPrivacy": {
+    "message": "Telegram 개인정보 보호"
+  },
+  "howToUse": {
+    "message": "사용 방법?"
+  },
+  "support": {
+    "message": "지원"
+  },
+  "growOnWA": {
+    "message": "WA에서 성장"
+  },
+  "version": {
+    "message": "버전"
+  }
+} 

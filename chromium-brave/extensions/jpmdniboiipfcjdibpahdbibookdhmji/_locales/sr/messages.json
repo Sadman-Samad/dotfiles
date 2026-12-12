@@ -1,0 +1,398 @@
+{
+  "extName": {
+    "message": "Проширење приватности за WhatsApp™ Web"
+  },
+  "extDescription": {
+    "message": "Ово је проширење приватности за WhatsApp™. Сакрива ваше WhatsApp™ веб поруке, медије, слику профила итд. док не пређете мишем преко њих. Контролишите своје поставке приватности и заштитите своје податке."
+  },
+  "extTitle": {
+    "message": "Проширење приватности за WhatsApp Web"
+  },
+  "settings": {
+    "message": "Подешавања"
+  },
+  "moreTools": {
+    "message": "Више алата"
+  },
+  "faqs": {
+    "message": "Честа питања"
+  },
+  "faqsTitle": {
+    "message": "Честа питања"
+  },
+  "faqsSubtitle": {
+    "message": "Одговори на најчешћа питања."
+  },
+  "faqDeepDive": {
+    "message": "Детаљније:"
+  },
+  "faqVideoGuide": {
+    "message": "Видео водич:"
+  },
+  "faq0Question": {
+    "message": "Како алат WhatsApp Web Privacy чува мој налог и податке?"
+  },
+  "faq0Answer": {
+    "message": "Алат је направљен са приоритетом приватности. Ради искључиво на страни клијента (у вашем претраживачу) да сакрије поруке на екрану и имена контаката од радозналих, обезбеђујући да ваши приватни подаци ћаскања никada не напусте рачунар."
+  },
+  "faq1Question": {
+    "message": "Да ли морам да плаћам за коришћење проширења WhatsApp Web Privacy?"
+  },
+  "faq1Answer": {
+    "message": "Не, потpuno је бесплатно. Можете заштитити радни простор или јавни екран замагљивањем порука, медија и података контаката без premium надоградње или регистрације налога."
+  },
+  "faq2Question": {
+    "message": "Како пронаћи и придружити се WhatsApp групама?"
+  },
+  "faq2Intro": {
+    "message": "Funkcija WA Contact Extractor – Group & Link Finder pomaže vam da brzo otkrijete aktivne WhatsApp grupe. Umesto sati traženja linkova, ovaj alat vam omogućava da pronađete, otkrijete i pridružite se relevantnim WhatsApp grupama u samo nekoliko klikova."
+  },
+  "faq2StepsTitle": {
+    "message": "Kako funkcioniše (jednostavni koraci):"
+  },
+  "faq2Step1": {
+    "message": "Instalirajte i zakačite WA Contact Extractor u Chrome."
+  },
+  "faq2Step2": {
+    "message": "Otvorite bilo koju veb stranicu koja sadrži WhatsApp group linkove (npr. blogove ili Google rezultate pretrage)."
+  },
+  "faq2Step3": {
+    "message": "Pokrenite proširenje i otvorite Link Finder."
+  },
+  "faq2Step4": {
+    "message": "Kliknite \"Find URLs\" da otkrijete sve group linkove na stranici."
+  },
+  "faq2Step5": {
+    "message": "Koristite \"Join Groups\" za trenutno pridruživanje ili \"Copy All\" da sačuvate linkove."
+  },
+  "faq2Link1Label": {
+    "message": "Kompletan vodič: Kako koristiti WhatsApp Groups and Links Finder"
+  },
+  "faq2Link2Label": {
+    "message": "Pregledajte aktivne WhatsApp group linkove po kategorijama"
+  },
+  "faq2VideoLabel": {
+    "message": "Pogledajte video tutorijal"
+  },
+  "faq3Question": {
+    "message": "Kako izvesti kontakte pomoću WA Contact Extractor?"
+  },
+  "faq3Intro": {
+    "message": "Možete brzo izvesti WhatsApp group kontakte i napraviti čiste liste kontakata pomoću WA Contact Extractor."
+  },
+  "faq3StepsTitle": {
+    "message": "Uputstva korak po korak:"
+  },
+  "faq3Step1": {
+    "message": "Otvorite WhatsApp Web i proverite da je WA Contact Extractor instaliran i zakačen."
+  },
+  "faq3Step2": {
+    "message": "Kliknite na ikonu proširenja i izaberite šta želite da izvučete (grupe, labele, chatove itd.)."
+  },
+  "faq3Step3": {
+    "message": "Kliknite \"Export Contacts\" da započnete proces izvlačenja."
+  },
+  "faq3Step4": {
+    "message": "Preuzmite fajl u željenom formatu (Excel ili CSV)."
+  },
+  "faq3VideoLabel": {
+    "message": "Pogledajte video tutorijal"
+  },
+  "faq4Question": {
+    "message": "Kako verifikovati brojeve pomoću WA Filter?"
+  },
+  "faq4Intro": {
+    "message": "WA Filter vam pomaže da identifikujete koji telefonski brojevi su aktivni na WhatsApp-u, tako da možete filtrirati nevažeće kontakte i poboljšati performanse marketinških kampanja."
+  },
+  "faq4StepsTitle": {
+    "message": "Uputstva korak po korak:"
+  },
+  "faq4Step1": {
+    "message": "Instalirajte WA Filter iz Chrome Web Store i otvorite WhatsApp Web."
+  },
+  "faq4Step2": {
+    "message": "Nalepite brojeve direktno u alat ili otpremite CSV fajl."
+  },
+  "faq4Step3": {
+    "message": "Kliknite \"Start Filter\" da započnete proces verifikacije."
+  },
+  "faq4Step4": {
+    "message": "Preuzmite izveštaj sa pregledom važećih i nevažećih brojeva."
+  },
+  "faq4VideoLabel": {
+    "message": "Pogledajte kompletan video vodič"
+  },
+  "faq5Question": {
+    "message": "Kako slati masovne poruke pomoću Premium Sender?"
+  },
+  "faq5Intro": {
+    "message": "Premium Sender vam omogućava slanje personalizovanih WhatsApp poruka u velikom obimu uz održavanje sigurnog ponašanja slanja radi zaštite vašeg naloga."
+  },
+  "faq5StepsTitle": {
+    "message": "Uputstva korak po korak:"
+  },
+  "faq5Step1": {
+    "message": "Instalirajte Premium Sender proširenje."
+  },
+  "faq5Step2": {
+    "message": "Dodajte kontakte ručno ili ih otpremite pomoću Excel ili CSV fajla."
+  },
+  "faq5Step3": {
+    "message": "Sastavite poruku i koristite polja za personalizaciju (kao što su ime, email ili broj)."
+  },
+  "faq5Step4": {
+    "message": "Priložite fajlove ako je potrebno (slike, PDF-ovi, video snimci itd.)."
+  },
+  "faq5Step5": {
+    "message": "Podesite kašnjenje između poruka za sigurne intervale isporuke."
+  },
+  "faq5Step6": {
+    "message": "Kliknite \"Send\" da pokrenete kampanju."
+  },
+  "faq5VideoLabel": {
+    "message": "Pogledajte kompletan tutorijal korak po korak"
+  },
+  "faq6Question": {
+    "message": "Kako prevoditi poruke pomoću WhatsApp Web Translator?"
+  },
+  "faq6Intro": {
+    "message": "WhatsApp Web Translator vam omogućava da trenutno prevodite chatove na više od 100 jezika."
+  },
+  "faq6StepsTitle": {
+    "message": "Uputstva korak po korak:"
+  },
+  "faq6Step1": {
+    "message": "Instalirajte proširenje: dodajte ga u Chrome i zakačite na traku alata za lak pristup."
+  },
+  "faq6Step2": {
+    "message": "Prevod jednim klikom: otvorite WhatsApp Web, izaberite tekst u chatu i kliknite ikonu prevodioca."
+  },
+  "faq6Step3": {
+    "message": "Automatsko prepoznavanje: koristite funkciju detekcije za automatsko prepoznavanje nepoznatih jezika."
+  },
+  "faq6Step4": {
+    "message": "Odgovorite na bilo kom jeziku: ukucajte odgovor i koristite ikonu da ga prevedete na jezik primaoca pre slanja."
+  },
+  "faq6Step5": {
+    "message": "Automatski prevod: uključite funkciju automatskog prevoda u realnom vremenu za prevode u pozadini dok kucate."
+  },
+  "faq6VideoLabel": {
+    "message": "Pogledajte kompletan tutorijal korak po korak"
+  },
+  "faq7Question": {
+    "message": "Kako prevoditi poruke pomoću Telegram Web Translator?"
+  },
+  "faq7Intro": {
+    "message": "Telegram Web Translator pruža besprekorno prevodenje poruka u realnom vremenu direktno u vašem pregledaču."
+  },
+  "faq7StepsTitle": {
+    "message": "Uputstva korak po korak:"
+  },
+  "faq7Step1": {
+    "message": "Instalirajte proširenje: dodajte Lang Translator for Telegram iz Chrome Web Store i zakačite ga."
+  },
+  "faq7Step2": {
+    "message": "Prevod dolaznih poruka: otvorite Telegram Web, izaberite ciljni jezik u proširenju i kliknite ikonu pored poruke."
+  },
+  "faq7Step3": {
+    "message": "Identifikacija jezika: koristite alat \"Detect Language\" ako primite poruku na nepoznatom jeziku."
+  },
+  "faq7Step4": {
+    "message": "Prevod odgovora: napišite poruku na maternjem jeziku i kliknite ikonu prevodioca da je pretvorite na jezik primaoca."
+  },
+  "faq7Step5": {
+    "message": "Omogućite automatski prevod: aktivirajte prekidač za automatsko prevodenje chatova u realnom vremenu."
+  },
+  "faq7VideoLabel": {
+    "message": "Pogledajte kompletan tutorijal korak po korak"
+  },
+  "faq8Question": {
+    "message": "Kako slati masovne poruke pomoću Telegram Bulk Sender?"
+  },
+  "faq8Intro": {
+    "message": "Telegram Bulk Sender vam omogućava da bezbedno i efikasno doprete do velike publike."
+  },
+  "faq8StepsTitle": {
+    "message": "Uputstva korak po korak:"
+  },
+  "faq8Step1": {
+    "message": "Instalirajte proširenje: dodajte ga u Chrome i uključite za automatsko preusmeravanje na Telegram Web."
+  },
+  "faq8Step2": {
+    "message": "Dodajte kontakte: ručno unesite brojeve (sa pozivnim brojevima) ili otpremite masovnu listu preko Excel/CSV fajla."
+  },
+  "faq8Step3": {
+    "message": "Sastavite poruku: napišite tekst u oblasti poruka. Možete ih sačuvati kao šablone za buduću upotrebu."
+  },
+  "faq8Step4": {
+    "message": "Priložite medije: dodajte do 7 priloga, uključujući slike, video snimke ili dokumente."
+  },
+  "faq8Step5": {
+    "message": "Podesite vremenski interval: konfigurišite kašnjenje (preporučeno 15–20 sekundi) između poruka za sigurnu isporuku."
+  },
+  "faq8Step6": {
+    "message": "Pratite performanse: nakon slanja koristite karticu \"Reports\" za pregled uspešnosti isporuke i preuzimanje podataka."
+  },
+  "faq8VideoLabel": {
+    "message": "Pogledajte kompletan tutorijal korak po korak"
+  },
+  "faq9Question": {
+    "message": "Kako preuzimati video snimke pomoću Telegram Video Downloader?"
+  },
+  "faq9Intro": {
+    "message": "Telegram Video Downloader vam omogućava da sačuvate medije iz chatova na lokalni uređaj jednim klikom."
+  },
+  "faq9StepsTitle": {
+    "message": "Uputstva korak po korak:"
+  },
+  "faq9Step1": {
+    "message": "Instalirajte proširenje: dodajte alat u pregledač i zakačite ga na traku alata."
+  },
+  "faq9Step2": {
+    "message": "Skenirajte video snimke: otvorite Telegram Web i kliknite ikonu proširenja za listu svih dostupnih video snimaka."
+  },
+  "faq9Step3": {
+    "message": "Direktno preuzimanje: potražite zeleno dugme \"Download\" iznad slika i video snimaka u traci chat-a."
+  },
+  "faq9Step4": {
+    "message": "Masovne slike: prebacite se na karticu \"Images\" u proširenju za pregled i preuzimanje svih slika iz chat-a."
+  },
+  "faq9Step5": {
+    "message": "Pratite napredak: koristite karticu \"Downloads\" za praćenje napretka u realnom vremenu i osvežite stranicu za reset skenera."
+  },
+  "faq9VideoLabel": {
+    "message": "Pogledajte kompletan tutorijal korak po korak"
+  },
+  "faq10Question": {
+    "message": "Kako prevoditi poruke pomoću Discord Web Translator?"
+  },
+  "faq10Intro": {
+    "message": "Discord Web Translator vam pomaže da prevaziđete jezičke barijere na serverima i u DM porukama. Pratite ove korake:"
+  },
+  "faq10StepsTitle": {
+    "message": "Uputstva korak po korak:"
+  },
+  "faq10Step1": {
+    "message": "Instalirajte proširenje: preuzmite i zakačite Discord Translator proširenje u Chrome pregledač."
+  },
+  "faq10Step2": {
+    "message": "Trenutni prevod: otvorite Discord Web i kliknite ikonu prevodioca na bilo kojoj poruci."
+  },
+  "faq10Step3": {
+    "message": "Identifikacija jezika: nalepite tekst u alat za automatsko prepoznavanje izvornog jezika."
+  },
+  "faq10Step4": {
+    "message": "Slanje prevedenih poruka: ukucajte odgovor, izaberite ciljni jezik i alat će prevesti tekst za chat."
+  },
+  "faq10Step5": {
+    "message": "Automatski prevod u pozadini: omogućite auto-translate funkciju za automatsku obradu dolaznih i odlaznih poruka."
+  },
+  "faq10VideoLabel": {
+    "message": "Pogledajte kompletan tutorijal korak po korak"
+  },
+  "faq11Question": {
+    "message": "Како да направим резервну копију WhatsApp ћаскања помоћу WA Chat Backup?"
+  },
+  "faq11Intro": {
+    "message": "WA Chat Backup вам омогућава да лако извезете и сачувате ћаскања са WhatsApp Web-а према броју порука или опсегу датума, уз подршку за више формата датотека."
+  },
+  "faq11StepsTitle": {
+    "message": "Uputstva korak po korak:"
+  },
+  "faq11Step1": {
+    "message": "Инсталирајте екстензију WA Chat Backup и отворите WhatsApp Web."
+  },
+  "faq11Step2": {
+    "message": "Кликните на икону екстензије и из падајућег менија изаберите „Backup based on“."
+  },
+  "faq11Step3": {
+    "message": "За резервну копију изаберите Count of messages или Date range."
+  },
+  "faq11Step4": {
+    "message": "Покрените резервно копирање и сачекајте да се ћаскања извезу."
+  },
+  "faq11Step5": {
+    "message": "Кликните на „Download Chats“ да сачувате извезене разговоре."
+  },
+  "faq11Step6": {
+    "message": "Изаберите жељени формат, као што су HTML, Excel, CSV или JSON, да бисте прегледали и чували ћаскања."
+  },
+  "faq11VideoLabel": {
+    "message": "Pogledajte kompletan tutorijal korak po korak"
+  },
+  "toggleAllPrivacy": {
+    "message": "Пребаци све функције приватности"
+  },
+  "blurIntensity": {
+    "message": "Интензитет замагљивања"
+  },
+  "blurMessages": {
+    "message": "Замагли поруке"
+  },
+  "blurLastMessagePreview": {
+    "message": "Замагли преглед последње поруке"
+  },
+  "blurUserGroupNames": {
+    "message": "Замагли имена корисника/група"
+  },
+  "blurProfilePictures": {
+    "message": "Замагли слике профила"
+  },
+  "blurImages": {
+    "message": "Замагли слике"
+  },
+  "blurMediaGallery": {
+    "message": "Замагли медија галерију"
+  },
+  "blurEntireWhatsapp": {
+    "message": "Замагли цео WhatsApp"
+  },
+  "review": {
+    "message": "Преглед"
+  },
+  "extPremiumSender": {
+    "message": "Премијум пошиљалац"
+  },
+  "extWADownloader": {
+    "message": "Преузимач WhatsApp група"
+  },
+  "extWAFilter": {
+    "message": "Филтер WhatsApp бројева"
+  },
+  "extTGBulkSender": {
+    "message": "Пошиљалац масовних порука Telegram-а"
+  },
+  "extWABackup": {
+    "message": "Резервна копија WhatsApp ћаскања"
+  },
+  "extWAStatusDownloader": {
+    "message": "Преузимач WhatsApp статуса"
+  },
+  "extDCTranslator": {
+    "message": "Discord Web преводилац"
+  },
+  "extTGDownloader": {
+    "message": "Преузимач Telegram медија"
+  },
+  "extTGTranslator": {
+    "message": "Telegram Web преводилац"
+  },
+  "extWATranslator": {
+    "message": "WhatsApp Web преводилац"
+  },
+  "extTGPrivacy": {
+    "message": "Приватност Telegram-а"
+  },
+  "howToUse": {
+    "message": "Kako koristiti?"
+  },
+  "support": {
+    "message": "Podrška"
+  },
+  "growOnWA": {
+    "message": "Rast na WA"
+  },
+  "version": {
+    "message": "Verzija"
+  }
+} 

@@ -1,0 +1,398 @@
+{
+  "extName": {
+    "message": "Adatvédelmi bővítmény a WhatsApp™ Webhez"
+  },
+  "extDescription": {
+    "message": "Ez egy adatvédelmi bővítmény a WhatsApp™-hoz. Elrejti a WhatsApp™ web üzeneteit, médiáját, profilképet stb., amíg az egeret föléjük nem viszi. Irányítsa adatvédelmi beállításait és védje adatait."
+  },
+  "extTitle": {
+    "message": "Adatvédelmi bővítmény a WhatsApp Webhez"
+  },
+  "settings": {
+    "message": "Beállítások"
+  },
+  "moreTools": {
+    "message": "További Eszközök"
+  },
+  "faqs": {
+    "message": "GYIK"
+  },
+  "faqsTitle": {
+    "message": "GYIK"
+  },
+  "faqsSubtitle": {
+    "message": "Válaszok a leggyakrabban feltett kérdésekre."
+  },
+  "faqDeepDive": {
+    "message": "Mélyreható elemzés:"
+  },
+  "faqVideoGuide": {
+    "message": "Videó útmutató:"
+  },
+  "faq0Question": {
+    "message": "Hogyan védi a WhatsApp Web adatvédelmi eszköz a fiókomat és az adataimat?"
+  },
+  "faq0Answer": {
+    "message": "Az eszköz adatvédelem-központú megközelítéssel készült. Tisztán kliensoldalon (a böngészőben) fut, hogy elrejtse a képernyőn megjelenő üzeneteit és a kapcsolatneveket a kíváncsi tekintetek elől, biztosítva, hogy privát csevegési adatai soha ne hagyják el a számítógépét."
+  },
+  "faq1Question": {
+    "message": "Fizetnem kell a WhatsApp Web adatvédelmi bővítmény használatáért?"
+  },
+  "faq1Answer": {
+    "message": "Nem, teljesen ingyenes. Védheti munkaterületét vagy nyilvános képernyőjét az üzenetek, média és kapcsolati adatok elmosásával prémium frissítés vagy regisztráció nélkül."
+  },
+  "faq2Question": {
+    "message": "Hogyan találhatok meg és csatlakozhatok WhatsApp csoportokhoz?"
+  },
+  "faq2Intro": {
+    "message": "A WA Contact Extractor – Group & Link Finder funkció segít gyorsan felfedezni aktív WhatsApp csoportokat. Linkek keresésével töltött órák helyett ez az eszköz lehetővé teszi releváns WhatsApp csoportok megtalálását, felismerését és csatlakozását néhány kattintással."
+  },
+  "faq2StepsTitle": {
+    "message": "Hogyan működik (egyszerű lépések):"
+  },
+  "faq2Step1": {
+    "message": "Telepítse és rögzítse a WA Contact Extractort a Chrome-ban."
+  },
+  "faq2Step2": {
+    "message": "Nyisson meg bármilyen weboldalt, amely WhatsApp csoportlinkeket tartalmaz (pl. blogok vagy Google keresési eredmények)."
+  },
+  "faq2Step3": {
+    "message": "Indítsa el a bővítményt és nyissa meg a Link Findert."
+  },
+  "faq2Step4": {
+    "message": "Kattintson a \"Find URLs\" gombra az oldalon található összes csoportlink felismeréséhez."
+  },
+  "faq2Step5": {
+    "message": "Használja a \"Join Groups\" gombot az azonnali csatlakozáshoz vagy a \"Copy All\" gombot a linkek mentéséhez."
+  },
+  "faq2Link1Label": {
+    "message": "Teljes útmutató: A WhatsApp Groups and Links Finder használata"
+  },
+  "faq2Link2Label": {
+    "message": "Aktív WhatsApp csoportlinkek böngészése kategóriák szerint"
+  },
+  "faq2VideoLabel": {
+    "message": "Nézze meg a videó oktatóanyagot"
+  },
+  "faq3Question": {
+    "message": "Hogyan exportálhatok kapcsolatokat a WA Contact Extractorral?"
+  },
+  "faq3Intro": {
+    "message": "Gyorsan exportálhat WhatsApp csoportkapcsolatokat és készíthet tiszta kapcsolatlistákat a WA Contact Extractorral."
+  },
+  "faq3StepsTitle": {
+    "message": "Lépésről lépésre útmutató:"
+  },
+  "faq3Step1": {
+    "message": "Nyissa meg a WhatsApp Webet és győződjön meg róla, hogy a WA Contact Extractor telepítve és rögzítve van."
+  },
+  "faq3Step2": {
+    "message": "Kattintson a bővítmény ikonjára és válassza ki, mit szeretne kinyerni (csoportok, címkék, csevegések stb.)."
+  },
+  "faq3Step3": {
+    "message": "Kattintson az \"Export Contacts\" gombra a kinyerési folyamat elindításához."
+  },
+  "faq3Step4": {
+    "message": "Töltse le a fájlt a preferált formátumban (Excel vagy CSV)."
+  },
+  "faq3VideoLabel": {
+    "message": "Nézze meg a videó oktatóanyagot"
+  },
+  "faq4Question": {
+    "message": "Hogyan ellenőrizhetek számokat a WA Filterrel?"
+  },
+  "faq4Intro": {
+    "message": "A WA Filter segít azonosítani, mely telefonszámok aktívak a WhatsAppon, így kiszűrheti az érvénytelen kapcsolatokat és javíthatja marketingkampányai teljesítményét."
+  },
+  "faq4StepsTitle": {
+    "message": "Lépésről lépésre útmutató:"
+  },
+  "faq4Step1": {
+    "message": "Telepítse a WA Filtert a Chrome Web Store-ból és nyissa meg a WhatsApp Webet."
+  },
+  "faq4Step2": {
+    "message": "Illessze be a számokat közvetlenül az eszközbe vagy töltsön fel egy CSV fájlt."
+  },
+  "faq4Step3": {
+    "message": "Kattintson a \"Start Filter\" gombra az ellenőrzési folyamat elindításához."
+  },
+  "faq4Step4": {
+    "message": "Töltse le a jelentést, amely az érvényes és érvénytelen számok bontását mutatja."
+  },
+  "faq4VideoLabel": {
+    "message": "Nézze meg a teljes videó útmutatót"
+  },
+  "faq5Question": {
+    "message": "Hogyan küldhetek tömeges üzeneteket a Premium Senderrel?"
+  },
+  "faq5Intro": {
+    "message": "A Premium Sender lehetővé teszi személyre szabott WhatsApp üzenetek nagy léptékű küldését, miközben biztonságos küldési viselkedést tart fenn fiókja védelme érdekében."
+  },
+  "faq5StepsTitle": {
+    "message": "Lépésről lépésre útmutató:"
+  },
+  "faq5Step1": {
+    "message": "Telepítse a Premium Sender bővítményt."
+  },
+  "faq5Step2": {
+    "message": "Adjon hozzá kapcsolatokat manuálisan vagy töltse fel őket Excel vagy CSV fájllal."
+  },
+  "faq5Step3": {
+    "message": "Írja meg üzenetét és használja a személyre szabási mezőket (például név, e-mail vagy szám)."
+  },
+  "faq5Step4": {
+    "message": "Csatoljon fájlokat, ha szükséges (képek, PDF-ek, videók stb.)."
+  },
+  "faq5Step5": {
+    "message": "Állítson be késleltetést az üzenetek között a biztonságos kézbesítési időközök biztosításához."
+  },
+  "faq5Step6": {
+    "message": "Kattintson a \"Send\" gombra kampánya elindításához."
+  },
+  "faq5VideoLabel": {
+    "message": "Nézze meg a teljes lépésről lépésre oktatóanyagot"
+  },
+  "faq6Question": {
+    "message": "Hogyan fordíthatok üzeneteket a WhatsApp Web Translatorral?"
+  },
+  "faq6Intro": {
+    "message": "A WhatsApp Web Translator lehetővé teszi csevegései azonnali fordítását több mint 100 nyelvre."
+  },
+  "faq6StepsTitle": {
+    "message": "Lépésről lépésre útmutató:"
+  },
+  "faq6Step1": {
+    "message": "Telepítse a bővítményt: adja hozzá a Chrome-hoz és rögzítse az eszköztárba a könnyű hozzáférés érdekében."
+  },
+  "faq6Step2": {
+    "message": "Egykattintásos fordítás: nyissa meg a WhatsApp Webet, jelöljön ki bármilyen szöveget egy csevegésben és kattintson a fordító ikonra, hogy a választott nyelven lássa."
+  },
+  "faq6Step3": {
+    "message": "Automatikus felismerés: használja a felismerési funkciót az ismeretlen nyelvek automatikus azonosításához."
+  },
+  "faq6Step4": {
+    "message": "Válaszoljon bármilyen nyelven: írja be válaszát és használja az ikont, hogy lefordítsa a címzett nyelvére küldés előtt."
+  },
+  "faq6Step5": {
+    "message": "Automatikus fordítás: kapcsolja be a valós idejű automatikus fordítást a háttérben történő fordítások zökkenőmentes kezeléséhez gépelés közben."
+  },
+  "faq6VideoLabel": {
+    "message": "Nézze meg a teljes lépésről lépésre oktatóanyagot"
+  },
+  "faq7Question": {
+    "message": "Hogyan fordíthatok üzeneteket a Telegram Web Translatorral?"
+  },
+  "faq7Intro": {
+    "message": "A Telegram Web Translator zökkenőmentes, valós idejű üzenetfordítást biztosít közvetlenül a böngészőben."
+  },
+  "faq7StepsTitle": {
+    "message": "Lépésről lépésre útmutató:"
+  },
+  "faq7Step1": {
+    "message": "Telepítse a bővítményt: adja hozzá a Lang Translator for Telegramot a Chrome Web Store-ból és rögzítse."
+  },
+  "faq7Step2": {
+    "message": "Fordítsa le a bejövő üzeneteket: nyissa meg a Telegram Webet, válassza ki a célnyelvet a bővítményben és kattintson bármely üzenet melletti ikonra a fordításhoz."
+  },
+  "faq7Step3": {
+    "message": "Azonosítsa a nyelveket: használja a \"Detect Language\" eszközt, ha ismeretlen nyelvű üzenetet kap."
+  },
+  "faq7Step4": {
+    "message": "Fordítsa le a válaszokat: írja meg üzenetét anyanyelvén és kattintson a fordító ikonra, hogy a címzett nyelvére alakítsa."
+  },
+  "faq7Step5": {
+    "message": "Engedélyezze az automatikus fordítást: aktiválja a kapcsolót, hogy csevegései automatikusan le legyenek fordítva valós időben."
+  },
+  "faq7VideoLabel": {
+    "message": "Nézze meg a teljes lépésről lépésre oktatóanyagot"
+  },
+  "faq8Question": {
+    "message": "Hogyan küldhetek tömeges üzeneteket a Telegram Bulk Senderrel?"
+  },
+  "faq8Intro": {
+    "message": "A Telegram Bulk Sender lehetővé teszi nagy közönség biztonságos és hatékony elérését."
+  },
+  "faq8StepsTitle": {
+    "message": "Lépésről lépésre útmutató:"
+  },
+  "faq8Step1": {
+    "message": "Telepítse a bővítményt: adja hozzá a Chrome-hoz és kapcsolja be, hogy automatikusan a Telegram Webre irányítson."
+  },
+  "faq8Step2": {
+    "message": "Adjon hozzá kapcsolatokat: írja be manuálisan a számokat (országkódokkal) vagy töltsön fel tömeges listát Excel/CSV fájllal."
+  },
+  "faq8Step3": {
+    "message": "Írja meg üzenetét: írja be szövegét az üzenetmezőbe. Ezeket sablonként is elmentheti későbbi használatra."
+  },
+  "faq8Step4": {
+    "message": "Csatoljon médiát: adjon hozzá akár 7 mellékletet, beleértve képeket, videókat vagy dokumentumokat."
+  },
+  "faq8Step5": {
+    "message": "Állítson be időközt: konfiguráljon késleltetést (ajánlott 15–20 másodperc) az üzenetek között a biztonságos kézbesítés érdekében."
+  },
+  "faq8Step6": {
+    "message": "Kövesse nyomon a teljesítményt: küldés után használja a \"Reports\" fület a kézbesítési arányok megtekintéséhez és adatai letöltéséhez."
+  },
+  "faq8VideoLabel": {
+    "message": "Nézze meg a teljes lépésről lépésre oktatóanyagot"
+  },
+  "faq9Question": {
+    "message": "Hogyan tölthetek le videókat a Telegram Video Downloaderrel?"
+  },
+  "faq9Intro": {
+    "message": "A Telegram Video Downloader lehetővé teszi a csevegések médiájának mentését a helyi eszközre egyetlen kattintással."
+  },
+  "faq9StepsTitle": {
+    "message": "Lépésről lépésre útmutató:"
+  },
+  "faq9Step1": {
+    "message": "Telepítse a bővítményt: adja hozzá az eszközt a böngészőhöz és győződjön meg róla, hogy rögzítve van az eszköztárhoz."
+  },
+  "faq9Step2": {
+    "message": "Videók szkennelése: nyissa meg a Telegram Webet és kattintson a bővítmény ikonjára az aktuális oldalon elérhető összes videó listájának megtekintéséhez."
+  },
+  "faq9Step3": {
+    "message": "Közvetlen letöltés: keresse a zöld \"Download\" gombot, amely közvetlenül a képek és videók felett jelenik meg a csevegősávon."
+  },
+  "faq9Step4": {
+    "message": "Tömeges képek: váltson a bővítmény \"Images\" fülére az összes kép előnézetéhez és letöltéséhez egy csevegésből egyszerre."
+  },
+  "faq9Step5": {
+    "message": "Kövesse nyomon az előrehaladást: használja a \"Downloads\" fület az élő előrehaladás követéséhez és frissítse az oldalt a szkenner visszaállításához."
+  },
+  "faq9VideoLabel": {
+    "message": "Nézze meg a teljes lépésről lépésre oktatóanyagot"
+  },
+  "faq10Question": {
+    "message": "Hogyan fordíthatok üzeneteket a Discord Web Translatorral?"
+  },
+  "faq10Intro": {
+    "message": "A Discord Web Translator segít leküzdeni a nyelvi akadályokat szervereken és privát üzenetekben. Kövesse ezeket a lépéseket:"
+  },
+  "faq10StepsTitle": {
+    "message": "Lépésről lépésre útmutató:"
+  },
+  "faq10Step1": {
+    "message": "Telepítse a bővítményt: töltse le és rögzítse a Discord Translator bővítményt Chrome böngészőjéhez."
+  },
+  "faq10Step2": {
+    "message": "Azonnali fordítás: nyissa meg a Discord Webet és kattintson bármely üzenet fordító ikonjára a lefordított verzió azonnali megtekintéséhez."
+  },
+  "faq10Step3": {
+    "message": "Nyelv azonosítás: illesszen be bármilyen szöveget az eszközbe a forrásnyelv automatikus felismeréséhez."
+  },
+  "faq10Step4": {
+    "message": "Küldjön lefordított üzeneteket: írja be válaszát, válassza ki a célnyelvet és az eszköz lefordítja szövegét a csevegéshez."
+  },
+  "faq10Step5": {
+    "message": "Háttérben automatikus fordítás: engedélyezze az automatikus fordítást a bejövő és kimenő üzenetek automatikus kezeléséhez."
+  },
+  "faq10VideoLabel": {
+    "message": "Nézze meg a teljes lépésről lépésre oktatóanyagot"
+  },
+  "faq11Question": {
+    "message": "Hogyan készíthetek biztonsági mentést a WhatsApp-csevegésekről a WA Chat Backup segítségével?"
+  },
+  "faq11Intro": {
+    "message": "A WA Chat Backup segítségével egyszerűen exportálhatja és mentheti WhatsApp Web-csevegéseit üzenetszám vagy dátumtartomány szerint, több fájlformátum támogatásával."
+  },
+  "faq11StepsTitle": {
+    "message": "Lépésről lépésre útmutató:"
+  },
+  "faq11Step1": {
+    "message": "Telepítse a WA Chat Backup bővítményt, és nyissa meg a WhatsApp Webet."
+  },
+  "faq11Step2": {
+    "message": "Kattintson a bővítmény ikonjára, és válassza a „Backup based on” lehetőséget a legördülő menüből."
+  },
+  "faq11Step3": {
+    "message": "Válassza a Count of messages vagy a Date range lehetőséget a mentéshez."
+  },
+  "faq11Step4": {
+    "message": "Indítsa el a mentést, és várja meg, amíg a csevegések exportálása befejeződik."
+  },
+  "faq11Step5": {
+    "message": "Kattintson a „Download Chats” gombra az exportált beszélgetések mentéséhez."
+  },
+  "faq11Step6": {
+    "message": "Válassza a kívánt formátumot, például HTML, Excel, CSV vagy JSON, a csevegések megtekintéséhez és tárolásához."
+  },
+  "faq11VideoLabel": {
+    "message": "Nézze meg a teljes lépésről lépésre oktatóanyagot"
+  },
+  "toggleAllPrivacy": {
+    "message": "Minden Adatvédelmi Funkció Kapcsolása"
+  },
+  "blurIntensity": {
+    "message": "Elmosás Intenzitása"
+  },
+  "blurMessages": {
+    "message": "Üzenetek Elmosása"
+  },
+  "blurLastMessagePreview": {
+    "message": "Utolsó Üzenet Előnézetének Elmosása"
+  },
+  "blurUserGroupNames": {
+    "message": "Felhasználó/Csoport Nevek Elmosása"
+  },
+  "blurProfilePictures": {
+    "message": "Profilképek Elmosása"
+  },
+  "blurImages": {
+    "message": "Képek Elmosása"
+  },
+  "blurMediaGallery": {
+    "message": "Médiagaléria Elmosása"
+  },
+  "blurEntireWhatsapp": {
+    "message": "Teljes WhatsApp Elmosása"
+  },
+  "review": {
+    "message": "Értékelés"
+  },
+  "extPremiumSender": {
+    "message": "Prémium Küldő"
+  },
+  "extWADownloader": {
+    "message": "WhatsApp Csoport Letöltő"
+  },
+  "extWAFilter": {
+    "message": "WhatsApp Szám Szűrő"
+  },
+  "extTGBulkSender": {
+    "message": "Telegram Tömeges Üzenet Küldő"
+  },
+  "extWABackup": {
+    "message": "WhatsApp csevegés biztonsági mentés"
+  },
+  "extWAStatusDownloader": {
+    "message": "WhatsApp státusz letöltő"
+  },
+  "extDCTranslator": {
+    "message": "Discord Web fordító"
+  },
+  "extTGDownloader": {
+    "message": "Telegram Média Letöltő"
+  },
+  "extTGTranslator": {
+    "message": "Telegram Web fordító"
+  },
+  "extWATranslator": {
+    "message": "WhatsApp Web fordító"
+  },
+  "extTGPrivacy": {
+    "message": "Telegram Adatvédelem"
+  },
+  "howToUse": {
+    "message": "Hogyan használjam?"
+  },
+  "support": {
+    "message": "Támogatás"
+  },
+  "growOnWA": {
+    "message": "Növekedés WA-n"
+  },
+  "version": {
+    "message": "Verzió"
+  }
+} 

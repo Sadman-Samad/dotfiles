@@ -1,0 +1,398 @@
+{
+  "extName": {
+    "message": "Rozšírenie ochrany súkromia pre WhatsApp™ Web"
+  },
+  "extDescription": {
+    "message": "Toto je rozšírenie súkromia pre WhatsApp™. Skrýva správy WhatsApp™ web, médiá, profilové obrázky atď. až kým na ne neprejdete myšou. Ovládajte svoje nastavenia súkromia a chráňte svoje dáta."
+  },
+  "extTitle": {
+    "message": "Rozšírenie ochrany súkromia pre WhatsApp Web"
+  },
+  "settings": {
+    "message": "Nastavenia"
+  },
+  "moreTools": {
+    "message": "Viac nástrojov"
+  },
+  "faqs": {
+    "message": "Často kladené otázky"
+  },
+  "faqsTitle": {
+    "message": "Často kladené otázky"
+  },
+  "faqsSubtitle": {
+    "message": "Odpovede na najčastejšie otázky."
+  },
+  "faqDeepDive": {
+    "message": "Podrobný prehľad:"
+  },
+  "faqVideoGuide": {
+    "message": "Video sprievodca:"
+  },
+  "faq0Question": {
+    "message": "Ako nástroj WhatsApp Web Privacy chráni môj účet a dáta?"
+  },
+  "faq0Answer": {
+    "message": "Nástroj je vytvorený s dôrazom na súkromie. Beží výhradne na strane klienta (vo vašom prehliadači), aby skryl správy na obrazovke a mená kontaktov pred zvedavými očami, pričom zabezpečí, že vaše súkromné chatové dáta nikdy neopustia váš počítač."
+  },
+  "faq1Question": {
+    "message": "Musím platiť za používanie rozšírenia WhatsApp Web Privacy?"
+  },
+  "faq1Answer": {
+    "message": "Nie, je úplne zadarmo. Môžete chrániť pracovný priestor alebo verejnú obrazovku rozmazaním správ, médií a kontaktných údajov bez prémiového upgradu alebo registrácie účtu."
+  },
+  "faq2Question": {
+    "message": "Ako nájsť a pripojiť sa k skupinám WhatsApp?"
+  },
+  "faq2Intro": {
+    "message": "Funkcia WA Contact Extractor – Group & Link Finder vám pomôže rýchlo objaviť aktívne skupiny WhatsApp. Namiesto hodín hľadania odkazov vám tento nástroj umožní nájsť, rozpoznať a pripojiť sa k relevantným skupinám WhatsApp len v niekoľkých kliknutiach."
+  },
+  "faq2StepsTitle": {
+    "message": "Ako to funguje (jednoduché kroky):"
+  },
+  "faq2Step1": {
+    "message": "Nainštalujte a pripnite WA Contact Extractor v Chrome."
+  },
+  "faq2Step2": {
+    "message": "Otvorte akúkoľvek webovú stránku obsahujúcu odkazy na skupiny WhatsApp (napr. blogy alebo výsledky vyhľadávania Google)."
+  },
+  "faq2Step3": {
+    "message": "Spustite rozšírenie a otvorte Link Finder."
+  },
+  "faq2Step4": {
+    "message": "Kliknite na \"Find URLs\" na detekciu všetkých odkazov na skupiny na stránke."
+  },
+  "faq2Step5": {
+    "message": "Použite \"Join Groups\" na okamžité pripojenie alebo \"Copy All\" na uloženie odkazov."
+  },
+  "faq2Link1Label": {
+    "message": "Kompletný sprievodca: Ako používať WhatsApp Groups and Links Finder"
+  },
+  "faq2Link2Label": {
+    "message": "Prehliadajte aktívne odkazy na skupiny WhatsApp podľa kategórií"
+  },
+  "faq2VideoLabel": {
+    "message": "Pozrite si video návod"
+  },
+  "faq3Question": {
+    "message": "Ako exportovať kontakty pomocou WA Contact Extractor?"
+  },
+  "faq3Intro": {
+    "message": "Pomocou WA Contact Extractor môžete rýchlo exportovať kontakty zo skupín WhatsApp a vytvárať čisté zoznamy kontaktov."
+  },
+  "faq3StepsTitle": {
+    "message": "Pokyny krok za krokom:"
+  },
+  "faq3Step1": {
+    "message": "Otvorte WhatsApp Web a uistite sa, že WA Contact Extractor je nainštalovaný a pripnutý."
+  },
+  "faq3Step2": {
+    "message": "Kliknite na ikonu rozšírenia a vyberte, čo chcete extrahovať (skupiny, štítky, chaty atď.)."
+  },
+  "faq3Step3": {
+    "message": "Kliknite na \"Export Contacts\" na spustenie procesu extrakcie."
+  },
+  "faq3Step4": {
+    "message": "Stiahnite súbor vo preferovanom formáte (Excel alebo CSV)."
+  },
+  "faq3VideoLabel": {
+    "message": "Pozrite si video návod"
+  },
+  "faq4Question": {
+    "message": "Ako overiť čísla pomocou WA Filter?"
+  },
+  "faq4Intro": {
+    "message": "WA Filter vám pomôže identifikovať, ktoré telefónne čísla sú aktívne na WhatsApp, aby ste mohli odfiltrovať neplatné kontakty a zlepšiť výkon marketingových kampaní."
+  },
+  "faq4StepsTitle": {
+    "message": "Pokyny krok za krokom:"
+  },
+  "faq4Step1": {
+    "message": "Nainštalujte WA Filter z Chrome Web Store a otvorte WhatsApp Web."
+  },
+  "faq4Step2": {
+    "message": "Vložte čísla priamo do nástroja alebo nahrajte CSV súbor."
+  },
+  "faq4Step3": {
+    "message": "Kliknite na \"Start Filter\" na spustenie procesu overovania."
+  },
+  "faq4Step4": {
+    "message": "Stiahnite správu zobrazujúcu rozpis platných a neplatných čísel."
+  },
+  "faq4VideoLabel": {
+    "message": "Pozrite si kompletný video sprievodca"
+  },
+  "faq5Question": {
+    "message": "Ako posielať hromadné správy pomocou Premium Sender?"
+  },
+  "faq5Intro": {
+    "message": "Premium Sender vám umožňuje posielať personalizované správy WhatsApp vo veľkom rozsahu pri zachovaní bezpečného správania pri odosielaní na ochranu vášho účtu."
+  },
+  "faq5StepsTitle": {
+    "message": "Pokyny krok za krokom:"
+  },
+  "faq5Step1": {
+    "message": "Nainštalujte rozšírenie Premium Sender."
+  },
+  "faq5Step2": {
+    "message": "Pridajte kontakty manuálne alebo ich nahrajte pomocou súboru Excel alebo CSV."
+  },
+  "faq5Step3": {
+    "message": "Napíšte správu a použite polia personalizácie (napríklad meno, e-mail alebo číslo)."
+  },
+  "faq5Step4": {
+    "message": "Pripojte súbory, ak je to potrebné (obrázky, PDF, videá atď.)."
+  },
+  "faq5Step5": {
+    "message": "Nastavte oneskorenie medzi správami pre bezpečné intervaly doručovania."
+  },
+  "faq5Step6": {
+    "message": "Kliknite na \"Send\" na spustenie kampane."
+  },
+  "faq5VideoLabel": {
+    "message": "Pozrite si kompletný návod krok za krokom"
+  },
+  "faq6Question": {
+    "message": "Ako prekladať správy pomocou WhatsApp Web Translator?"
+  },
+  "faq6Intro": {
+    "message": "WhatsApp Web Translator vám umožňuje okamžite prekladať vaše chaty do viac ako 100 jazykov."
+  },
+  "faq6StepsTitle": {
+    "message": "Pokyny krok za krokom:"
+  },
+  "faq6Step1": {
+    "message": "Nainštalujte rozšírenie: pridajte ho do Chrome a pripnite na panel nástrojov pre ľahký prístup."
+  },
+  "faq6Step2": {
+    "message": "Preklad jedným kliknutím: otvorte WhatsApp Web, vyberte akýkoľvek text v chate a kliknite na ikonu prekladača."
+  },
+  "faq6Step3": {
+    "message": "Automatická detekcia: použite funkciu detekcie na automatickú identifikáciu neznámych jazykov."
+  },
+  "faq6Step4": {
+    "message": "Odpovedzte v akomkoľvek jazyku: napíšte odpoveď a použite ikonu na preklad do jazyka príjemcu pred odoslaním."
+  },
+  "faq6Step5": {
+    "message": "Automatický preklad: zapnite funkciu automatického prekladu v reálnom čase pre bezproblémové preklady na pozadí."
+  },
+  "faq6VideoLabel": {
+    "message": "Pozrite si kompletný návod krok za krokom"
+  },
+  "faq7Question": {
+    "message": "Ako prekladať správy pomocou Telegram Web Translator?"
+  },
+  "faq7Intro": {
+    "message": "Telegram Web Translator poskytuje bezproblémový preklad správ v reálnom čase priamo vo vašom prehliadači."
+  },
+  "faq7StepsTitle": {
+    "message": "Pokyny krok za krokom:"
+  },
+  "faq7Step1": {
+    "message": "Nainštalujte rozšírenie: pridajte Lang Translator for Telegram z Chrome Web Store a pripnite ho."
+  },
+  "faq7Step2": {
+    "message": "Preklad prichádzajúcich správ: otvorte Telegram Web, vyberte cieľový jazyk v rozšírení a kliknite na ikonu vedľa správy."
+  },
+  "faq7Step3": {
+    "message": "Identifikácia jazykov: použite nástroj \"Detect Language\", ak dostanete správu v neznámom jazyku."
+  },
+  "faq7Step4": {
+    "message": "Preklad odpovedí: napíšte správu vo vašom rodnom jazyku a kliknite na ikonu prekladača na konverziu do jazyka príjemcu."
+  },
+  "faq7Step5": {
+    "message": "Povoliť automatický preklad: aktivujte prepínač pre automatický preklad chatov v reálnom čase."
+  },
+  "faq7VideoLabel": {
+    "message": "Pozrite si kompletný návod krok za krokom"
+  },
+  "faq8Question": {
+    "message": "Ako posielať hromadné správy pomocou Telegram Bulk Sender?"
+  },
+  "faq8Intro": {
+    "message": "Telegram Bulk Sender vám umožňuje bezpečne a efektívne osloviť veľké publikum."
+  },
+  "faq8StepsTitle": {
+    "message": "Pokyny krok za krokom:"
+  },
+  "faq8Step1": {
+    "message": "Nainštalujte rozšírenie: pridajte ho do Chrome a zapnite ho pre automatické presmerovanie na Telegram Web."
+  },
+  "faq8Step2": {
+    "message": "Pridajte kontakty: manuálne zadajte čísla (s predvoľbami krajín) alebo nahrajte hromadný zoznam cez Excel/CSV súbor."
+  },
+  "faq8Step3": {
+    "message": "Napíšte správu: napíšte text do oblasti správ. Môžete ich tiež uložiť ako šablóny na budúce použitie."
+  },
+  "faq8Step4": {
+    "message": "Pripojte médiá: pridajte až 7 príloh vrátane obrázkov, videí alebo dokumentov."
+  },
+  "faq8Step5": {
+    "message": "Nastavte časový interval: nakonfigurujte oneskorenie (odporúčané 15–20 sekúnd) medzi správami pre bezpečné doručenie."
+  },
+  "faq8Step6": {
+    "message": "Sledujte výkon: po odoslaní použite kartu \"Reports\" na zobrazenie pomerov úspešnosti doručenia a stiahnutie dát."
+  },
+  "faq8VideoLabel": {
+    "message": "Pozrite si kompletný návod krok za krokom"
+  },
+  "faq9Question": {
+    "message": "Ako sťahovať videá pomocou Telegram Video Downloader?"
+  },
+  "faq9Intro": {
+    "message": "Telegram Video Downloader vám umožňuje uložiť médiá z chatov na lokálne zariadenie jedným kliknutím."
+  },
+  "faq9StepsTitle": {
+    "message": "Pokyny krok za krokom:"
+  },
+  "faq9Step1": {
+    "message": "Nainštalujte rozšírenie: pridajte nástroj do prehliadača a uistite sa, že je pripnutý na paneli nástrojov."
+  },
+  "faq9Step2": {
+    "message": "Skenovanie videí: otvorte Telegram Web a kliknite na ikonu rozšírenia pre zoznam všetkých dostupných videí na aktuálnej stránke."
+  },
+  "faq9Step3": {
+    "message": "Priame stiahnutie: hľadajte zelené tlačidlo \"Download\" priamo nad obrázkami a videami v paneli chatu."
+  },
+  "faq9Step4": {
+    "message": "Hromadné obrázky: prepnite na kartu \"Images\" v rozšírení na náhľad a stiahnutie všetkých obrázkov z chatu naraz."
+  },
+  "faq9Step5": {
+    "message": "Sledovanie priebehu: použite kartu \"Downloads\" na sledovanie živého priebehu a obnovte stránku pre reset skenera."
+  },
+  "faq9VideoLabel": {
+    "message": "Pozrite si kompletný návod krok za krokom"
+  },
+  "faq10Question": {
+    "message": "Ako prekladať správy pomocou Discord Web Translator?"
+  },
+  "faq10Intro": {
+    "message": "Discord Web Translator vám pomôže prekonať jazykové bariéry na serveroch a v DM. Postupujte podľa týchto krokov:"
+  },
+  "faq10StepsTitle": {
+    "message": "Pokyny krok za krokom:"
+  },
+  "faq10Step1": {
+    "message": "Nainštalujte rozšírenie: stiahnite a pripnite rozšírenie Discord Translator do prehliadača Chrome."
+  },
+  "faq10Step2": {
+    "message": "Okamžitý preklad: otvorte Discord Web a kliknite na ikonu prekladača pri akejkoľvek správe pre okamžitý preklad."
+  },
+  "faq10Step3": {
+    "message": "Identifikácia jazyka: vložte akýkoľvek text do nástroja na automatickú detekciu zdrojového jazyka."
+  },
+  "faq10Step4": {
+    "message": "Odoslanie preložených správ: napíšte odpoveď, vyberte cieľový jazyk a nástroj preloží text pre chat."
+  },
+  "faq10Step5": {
+    "message": "Automatický preklad na pozadí: povolte funkciu auto-translate pre automatické spracovanie prichádzajúcich a odchádzajúcich správ."
+  },
+  "faq10VideoLabel": {
+    "message": "Pozrite si kompletný návod krok za krokom"
+  },
+  "faq11Question": {
+    "message": "Ako zálohovať chaty WhatsApp pomocou WA Chat Backup?"
+  },
+  "faq11Intro": {
+    "message": "WA Chat Backup umožňuje jednoducho exportovať a uložiť chaty WhatsApp Web podľa počtu správ alebo rozsahu dátumov a podporuje viacero formátov súborov."
+  },
+  "faq11StepsTitle": {
+    "message": "Pokyny krok za krokom:"
+  },
+  "faq11Step1": {
+    "message": "Nainštalujte rozšírenie WA Chat Backup a otvorte WhatsApp Web."
+  },
+  "faq11Step2": {
+    "message": "Kliknite na ikonu rozšírenia a z rozbaľovacej ponuky vyberte „Backup based on“."
+  },
+  "faq11Step3": {
+    "message": "Pre zálohu zvoľte Count of messages alebo Date range."
+  },
+  "faq11Step4": {
+    "message": "Spustite zálohovanie a počkajte, kým sa chaty exportujú."
+  },
+  "faq11Step5": {
+    "message": "Kliknite na „Download Chats“ a uložte exportované konverzácie."
+  },
+  "faq11Step6": {
+    "message": "Vyberte preferovaný formát, napríklad HTML, Excel, CSV alebo JSON, aby ste chaty zobrazili a uložili."
+  },
+  "faq11VideoLabel": {
+    "message": "Pozrite si kompletný návod krok za krokom"
+  },
+  "toggleAllPrivacy": {
+    "message": "Prepínať všetky funkcie súkromia"
+  },
+  "blurIntensity": {
+    "message": "Intenzita rozmazania"
+  },
+  "blurMessages": {
+    "message": "Rozmazať správy"
+  },
+  "blurLastMessagePreview": {
+    "message": "Rozmazať náhľad poslednej správy"
+  },
+  "blurUserGroupNames": {
+    "message": "Rozmazať mená používateľov/skupín"
+  },
+  "blurProfilePictures": {
+    "message": "Rozmazať profilové obrázky"
+  },
+  "blurImages": {
+    "message": "Rozmazať obrázky"
+  },
+  "blurMediaGallery": {
+    "message": "Rozmazať galériu médií"
+  },
+  "blurEntireWhatsapp": {
+    "message": "Rozmazať celý WhatsApp"
+  },
+  "review": {
+    "message": "Recenzia"
+  },
+  "extPremiumSender": {
+    "message": "Prémiový odosielateľ"
+  },
+  "extWADownloader": {
+    "message": "Sťahovač skupín WhatsApp"
+  },
+  "extWAFilter": {
+    "message": "Filter čísel WhatsApp"
+  },
+  "extTGBulkSender": {
+    "message": "Hromadný odosielateľ správ Telegram"
+  },
+  "extWABackup": {
+    "message": "Záloha WhatsApp chatov"
+  },
+  "extWAStatusDownloader": {
+    "message": "Sťahovač WhatsApp statusov"
+  },
+  "extDCTranslator": {
+    "message": "Discord Web prekladač"
+  },
+  "extTGDownloader": {
+    "message": "Sťahovač médií Telegram"
+  },
+  "extTGTranslator": {
+    "message": "Telegram Web prekladač"
+  },
+  "extWATranslator": {
+    "message": "WhatsApp Web prekladač"
+  },
+  "extTGPrivacy": {
+    "message": "Súkromie Telegram"
+  },
+  "howToUse": {
+    "message": "Ako používať?"
+  },
+  "support": {
+    "message": "Podpora"
+  },
+  "growOnWA": {
+    "message": "Rast na WA"
+  },
+  "version": {
+    "message": "Verzia"
+  }
+} 

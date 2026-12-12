@@ -1,0 +1,398 @@
+{
+  "extName": {
+    "message": "Kiongezeo cha Faragha kwa WhatsApp™ Web"
+  },
+  "extDescription": {
+    "message": "Hii ni ugani wa faragha kwa WhatsApp™. Inaficha ujumbe wako wa WhatsApp™ web, vyombo vya habari, picha ya wasifu, nk. hadi unapoweka panya juu yake. Dhibiti mipangilio yako ya faragha na ulinde data yako."
+  },
+  "extTitle": {
+    "message": "Kiongezeo cha Faragha kwa WhatsApp Web"
+  },
+  "settings": {
+    "message": "Mipangilio"
+  },
+  "moreTools": {
+    "message": "Zana zaidi"
+  },
+  "faqs": {
+    "message": "Maswali Yanayoulizwa Mara kwa Mara"
+  },
+  "faqsTitle": {
+    "message": "Maswali Yanayoulizwa Mara kwa Mara"
+  },
+  "faqsSubtitle": {
+    "message": "Majibu ya maswali yanayoulizwa mara nyingi."
+  },
+  "faqDeepDive": {
+    "message": "Uchambuzi wa Kina:"
+  },
+  "faqVideoGuide": {
+    "message": "Mwongozo wa Video:"
+  },
+  "faq0Question": {
+    "message": "Je, zana ya WhatsApp Web Privacy inawezaje kulinda akaunti na data yangu?"
+  },
+  "faq0Answer": {
+    "message": "Zana hii imejengwa kwa kipaumbele cha faragha. Inafanya kazi upande wa mteja pekee (kivinjari chako) ili kuficha ujumbe kwenye skrini na majina ya mawasiliano kutoka kwa watazamaji, kuhakikisha data yako ya faragha ya gumzo haiondoki kwenye kompyuta yako."
+  },
+  "faq1Question": {
+    "message": "Je, ninahitaji kulipa ili kutumia kiendelezi cha WhatsApp Web Privacy?"
+  },
+  "faq1Answer": {
+    "message": "Hapana, ni bure kabisa. Unaweza kulinda nafasi yako ya kazi au skrini ya umma kwa kuficha ujumbe, vyombo vya habari na maelezo ya mawasiliano bila uboreshaji wa premium au usajili wa akaunti."
+  },
+  "faq2Question": {
+    "message": "Jinsi ya Kupata na Kujiunga na Vikundi vya WhatsApp?"
+  },
+  "faq2Intro": {
+    "message": "Kipengele cha WA Contact Extractor – Group & Link Finder kinakusaidia kugundua haraka vikundi vinavyotumika vya WhatsApp. Badala ya kutumia masaa kutafuta viungo, zana hii inakuruhusu kupata, kugundua na kujiunga na vikundi muhimu vya WhatsApp kwa mibofyo michache tu."
+  },
+  "faq2StepsTitle": {
+    "message": "Jinsi Inavyofanya Kazi (Hatua Rahisi):"
+  },
+  "faq2Step1": {
+    "message": "Sakinisha na bandika WA Contact Extractor kwenye Chrome."
+  },
+  "faq2Step2": {
+    "message": "Fungua ukurasa wowote wa wavuti una viungo vya vikundi vya WhatsApp (k.m. blogu au matokeo ya utafutaji wa Google)."
+  },
+  "faq2Step3": {
+    "message": "Anzisha kiendelezi na ufungue Link Finder."
+  },
+  "faq2Step4": {
+    "message": "Bofya \"Find URLs\" ili kugundua viungo vyote vya vikundi kwenye ukurasa."
+  },
+  "faq2Step5": {
+    "message": "Tumia \"Join Groups\" kujiunga mara moja au \"Copy All\" kuhifadhi viungo."
+  },
+  "faq2Link1Label": {
+    "message": "Mwongozo kamili: Jinsi ya kutumia WhatsApp Groups and Links Finder"
+  },
+  "faq2Link2Label": {
+    "message": "Vinjari viungo hai vya vikundi vya WhatsApp kwa kategoria"
+  },
+  "faq2VideoLabel": {
+    "message": "Tazama mafunzo ya video"
+  },
+  "faq3Question": {
+    "message": "Jinsi ya Kuhamisha Anwani kwa WA Contact Extractor?"
+  },
+  "faq3Intro": {
+    "message": "Unaweza kuhamisha haraka anwani za vikundi vya WhatsApp na kuunda orodha safi za anwani kwa kutumia WA Contact Extractor."
+  },
+  "faq3StepsTitle": {
+    "message": "Maelekezo ya Hatua kwa Hatua:"
+  },
+  "faq3Step1": {
+    "message": "Fungua WhatsApp Web na hakikisha WA Contact Extractor imesakinishwa na kumebandikwa."
+  },
+  "faq3Step2": {
+    "message": "Bofya ikoni ya kiendelezi na uchague unachotaka kutoa (vikundi, lebo, gumzo, n.k.)."
+  },
+  "faq3Step3": {
+    "message": "Bofya \"Export Contacts\" kuanza mchakato wa kutoa."
+  },
+  "faq3Step4": {
+    "message": "Pakua faili katika umbizo unalopendelea (Excel au CSV)."
+  },
+  "faq3VideoLabel": {
+    "message": "Tazama mafunzo ya video"
+  },
+  "faq4Question": {
+    "message": "Jinsi ya Kuthibitisha Nambari kwa WA Filter?"
+  },
+  "faq4Intro": {
+    "message": "WA Filter inakusaidia kutambua nambari za simu zipi zinatumika kwenye WhatsApp ili uweze kuchuja anwani batili na kuboresha utendaji wa kampeni za uuzaji."
+  },
+  "faq4StepsTitle": {
+    "message": "Maelekezo ya Hatua kwa Hatua:"
+  },
+  "faq4Step1": {
+    "message": "Sakinisha WA Filter kutoka Chrome Web Store na ufungue WhatsApp Web."
+  },
+  "faq4Step2": {
+    "message": "Bandika nambari moja kwa moja kwenye zana au pakia faili ya CSV."
+  },
+  "faq4Step3": {
+    "message": "Bofya \"Start Filter\" kuanza mchakato wa uthibitishaji."
+  },
+  "faq4Step4": {
+    "message": "Pakua ripoti inayoonyesha mgawanyo wa nambari halali na batili."
+  },
+  "faq4VideoLabel": {
+    "message": "Tazama mwongozo kamili wa video"
+  },
+  "faq5Question": {
+    "message": "Jinsi ya Kutuma Ujumbe Wingi kwa Premium Sender?"
+  },
+  "faq5Intro": {
+    "message": "Premium Sender inakuruhusu kutuma ujumbe wa WhatsApp uliobinafsishwa kwa kiwango kikubwa huku ukidumisha tabia salama za kutuma ili kulinda akaunti yako."
+  },
+  "faq5StepsTitle": {
+    "message": "Maelekezo ya Hatua kwa Hatua:"
+  },
+  "faq5Step1": {
+    "message": "Sakinisha kiendelezi cha Premium Sender."
+  },
+  "faq5Step2": {
+    "message": "Ongeza anwani kwa mkono au zipakie kwa kutumia faili ya Excel au CSV."
+  },
+  "faq5Step3": {
+    "message": "Andika ujumbe wako na utumie sehemu za ubinafsishaji (kama jina, barua pepe au nambari)."
+  },
+  "faq5Step4": {
+    "message": "Ambatisha faili ikiwa inahitajika (picha, PDF, video, n.k.)."
+  },
+  "faq5Step5": {
+    "message": "Weka kuchelewa kati ya ujumbe ili kuhakikisha vipindi salama vya uwasilishaji."
+  },
+  "faq5Step6": {
+    "message": "Bofya \"Send\" kuanzisha kampeni yako."
+  },
+  "faq5VideoLabel": {
+    "message": "Tazama mafunzo kamili ya hatua kwa hatua"
+  },
+  "faq6Question": {
+    "message": "Jinsi ya Kutafsiri Ujumbe kwa WhatsApp Web Translator?"
+  },
+  "faq6Intro": {
+    "message": "WhatsApp Web Translator inakuruhusu kutafsiri gumzo zako mara moja kwa zaidi ya lugha 100."
+  },
+  "faq6StepsTitle": {
+    "message": "Maelekezo ya Hatua kwa Hatua:"
+  },
+  "faq6Step1": {
+    "message": "Sakinisha kiendelezi: ongeza kwenye Chrome na bandika kwenye upau wa zana kwa ufikiaji rahisi."
+  },
+  "faq6Step2": {
+    "message": "Tafsiri kwa mbofyo mmoja: fungua WhatsApp Web, chagua maandishi katika gumzo na ubofye ikoni ya mtafsiri."
+  },
+  "faq6Step3": {
+    "message": "Utambuzi wa Kiotomatiki: tumia kipengele cha utambuzi kutambua lugha zisizojulikana kiotomatiki."
+  },
+  "faq6Step4": {
+    "message": "Jibu kwa lugha yoyote: andika jibu lako na utumie ikoni kutafsiri kwa lugha ya mpokeaji kabla ya kutuma."
+  },
+  "faq6Step5": {
+    "message": "Tafsiri ya Kiotomatiki: washa kipengele cha tafsiri ya moja kwa moja kwa tafsiri za usuli unapoandika."
+  },
+  "faq6VideoLabel": {
+    "message": "Tazama mafunzo kamili ya hatua kwa hatua"
+  },
+  "faq7Question": {
+    "message": "Jinsi ya Kutafsiri Ujumbe kwa Telegram Web Translator?"
+  },
+  "faq7Intro": {
+    "message": "Telegram Web Translator hutoa tafsiri ya ujumbe kwa wakati halisi moja kwa moja kwenye kivinjari chako."
+  },
+  "faq7StepsTitle": {
+    "message": "Maelekezo ya Hatua kwa Hatua:"
+  },
+  "faq7Step1": {
+    "message": "Sakinisha kiendelezi: ongeza Lang Translator for Telegram kutoka Chrome Web Store na ubandike."
+  },
+  "faq7Step2": {
+    "message": "Tafsiri ujumbe unaokuja: fungua Telegram Web, chagua lugha lengwa kwenye kiendelezi na ubofye ikoni karibu na ujumbe."
+  },
+  "faq7Step3": {
+    "message": "Tambua lugha: tumia zana ya \"Detect Language\" ukipokea ujumbe kwa lugha usiyoijua."
+  },
+  "faq7Step4": {
+    "message": "Tafsiri majibu: andika ujumbe wako kwa lugha yako ya asili na ubofye ikoni ya mtafsiri."
+  },
+  "faq7Step5": {
+    "message": "Washa Tafsiri ya Kiotomatiki: washa swichi ili gumzo zako zitafsiriwe kiotomatiki kwa wakati halisi."
+  },
+  "faq7VideoLabel": {
+    "message": "Tazama mafunzo kamili ya hatua kwa hatua"
+  },
+  "faq8Question": {
+    "message": "Jinsi ya Kutuma Ujumbe Wingi kwa Telegram Bulk Sender?"
+  },
+  "faq8Intro": {
+    "message": "Telegram Bulk Sender inakuruhusu kufikia hadhira kubwa kwa usalama na ufanisi."
+  },
+  "faq8StepsTitle": {
+    "message": "Maelekezo ya Hatua kwa Hatua:"
+  },
+  "faq8Step1": {
+    "message": "Sakinisha kiendelezi: ongeza kwenye Chrome na uwashe ili kuelekeza kiotomatiki kwenye Telegram Web."
+  },
+  "faq8Step2": {
+    "message": "Ongeza anwani: andika nambari kwa mkono (na misimbo ya nchi) au pakia orodha kwa faili ya Excel/CSV."
+  },
+  "faq8Step3": {
+    "message": "Andika ujumbe wako: andika maandishi katika eneo la ujumbe. Unaweza pia kuyahifadhi kama violezo."
+  },
+  "faq8Step4": {
+    "message": "Ambatisha vyombo vya habari: ongeza hadi viambatisho 7, ikiwa ni pamoja na picha, video au hati."
+  },
+  "faq8Step5": {
+    "message": "Weka Muda wa Kusubiri: sanidi kuchelewa (inapendekezwa sekunde 15–20) kati ya ujumbe kwa uwasilishaji salama."
+  },
+  "faq8Step6": {
+    "message": "Fuatilia utendaji: baada ya kutuma, tumia kichupo cha \"Reports\" kuona viwango vya mafanikio na kupakua data."
+  },
+  "faq8VideoLabel": {
+    "message": "Tazama mafunzo kamili ya hatua kwa hatua"
+  },
+  "faq9Question": {
+    "message": "Jinsi ya Kupakua Video kwa Telegram Video Downloader?"
+  },
+  "faq9Intro": {
+    "message": "Telegram Video Downloader inakuruhusu kuhifadhi vyombo vya habari kutoka gumzo kwenye kifaa chako kwa mbofyo mmoja."
+  },
+  "faq9StepsTitle": {
+    "message": "Maelekezo ya Hatua kwa Hatua:"
+  },
+  "faq9Step1": {
+    "message": "Sakinisha kiendelezi: ongeza zana kwenye kivinjari na ubandike kwenye upau wa zana."
+  },
+  "faq9Step2": {
+    "message": "Changanua video: fungua Telegram Web na ubofye ikoni ya kiendelezi kuona orodha ya video zote."
+  },
+  "faq9Step3": {
+    "message": "Upakuaji wa Moja kwa Moja: tafuta kitufe cha kijani \"Download\" juu ya picha na video kwenye upau wa gumzo."
+  },
+  "faq9Step4": {
+    "message": "Picha Wingi: badilisha kwenye kichupo cha \"Images\" kwenye kiendelezi kuhakiki na kupakua picha zote kutoka gumzo."
+  },
+  "faq9Step5": {
+    "message": "Fuatilia Maendeleo: tumia kichupo cha \"Downloads\" kufuatilia maendeleo ya moja kwa moja na uonyeshe upya ukurasa."
+  },
+  "faq9VideoLabel": {
+    "message": "Tazama mafunzo kamili ya hatua kwa hatua"
+  },
+  "faq10Question": {
+    "message": "Jinsi ya kutafsiri ujumbe kwa Discord Web Translator?"
+  },
+  "faq10Intro": {
+    "message": "Discord Web Translator inakusaidia kuvunja vizuizi vya lugha kwenye seva na DM. Fuata hatua hizi:"
+  },
+  "faq10StepsTitle": {
+    "message": "Maelekezo ya Hatua kwa Hatua:"
+  },
+  "faq10Step1": {
+    "message": "Sakinisha kiendelezi: pakua na bandika kiendelezi cha Discord Translator kwenye Chrome."
+  },
+  "faq10Step2": {
+    "message": "Tafsiri ya Papo Hapo: fungua Discord Web na ubofye ikoni ya mtafsiri kwenye ujumbe wowote."
+  },
+  "faq10Step3": {
+    "message": "Utambuzi wa Lugha: bandika maandishi kwenye zana kutambua lugha ya chanzo kiotomatiki."
+  },
+  "faq10Step4": {
+    "message": "Tuma ujumbe uliotafsiriwa: andika jibu lako, chagua lugha lengwa na zana itatafsiri maandishi kwa gumzo."
+  },
+  "faq10Step5": {
+    "message": "Tafsiri ya Kiotomatiki ya Usuli: washa kipengele cha auto-translate kwa ujumbe unaokuja na unaotoka kiotomatiki."
+  },
+  "faq10VideoLabel": {
+    "message": "Tazama mafunzo kamili ya hatua kwa hatua"
+  },
+  "faq11Question": {
+    "message": "Jinsi ya kuhifadhi nakala za gumzo za WhatsApp kwa WA Chat Backup?"
+  },
+  "faq11Intro": {
+    "message": "WA Chat Backup hukuruhusu kuhamisha na kuhifadhi kwa urahisi gumzo za WhatsApp Web kulingana na idadi ya ujumbe au kipindi cha tarehe, kwa usaidizi wa miundo mingi ya faili."
+  },
+  "faq11StepsTitle": {
+    "message": "Maelekezo ya Hatua kwa Hatua:"
+  },
+  "faq11Step1": {
+    "message": "Sakinisha kiendelezi cha WA Chat Backup na ufungue WhatsApp Web."
+  },
+  "faq11Step2": {
+    "message": "Bofya ikoni ya kiendelezi na uchague \"Backup based on\" kutoka kwenye menyu kunjuzi."
+  },
+  "faq11Step3": {
+    "message": "Chagua Count of messages au Date range kwa nakala yako."
+  },
+  "faq11Step4": {
+    "message": "Anza kuhifadhi nakala na usubiri hadi gumzo zako zihamishwe."
+  },
+  "faq11Step5": {
+    "message": "Bofya \"Download Chats\" ili kuhifadhi mazungumzo yaliyohamishwa."
+  },
+  "faq11Step6": {
+    "message": "Chagua muundo unaopendelea, kama vile HTML, Excel, CSV au JSON, ili kutazama na kuhifadhi gumzo zako."
+  },
+  "faq11VideoLabel": {
+    "message": "Tazama mafunzo kamili ya hatua kwa hatua"
+  },
+  "toggleAllPrivacy": {
+    "message": "Badilisha Vipengele Vyote vya Faragha"
+  },
+  "blurIntensity": {
+    "message": "Kiwango cha Kufifisha"
+  },
+  "blurMessages": {
+    "message": "Fifisha Ujumbe"
+  },
+  "blurLastMessagePreview": {
+    "message": "Fifisha Onyesho la Ujumbe wa Mwisho"
+  },
+  "blurUserGroupNames": {
+    "message": "Fifisha Majina ya Watumiaji/Vikundi"
+  },
+  "blurProfilePictures": {
+    "message": "Fifisha Picha za Wasifu"
+  },
+  "blurImages": {
+    "message": "Fifisha Picha"
+  },
+  "blurMediaGallery": {
+    "message": "Fifisha Jumba la Picha la Vyombo vya Habari"
+  },
+  "blurEntireWhatsapp": {
+    "message": "Fifisha WhatsApp Yote"
+  },
+  "review": {
+    "message": "Tathmini"
+  },
+  "extPremiumSender": {
+    "message": "Mtumaji wa Premium"
+  },
+  "extWADownloader": {
+    "message": "Pakua Vikundi vya WhatsApp"
+  },
+  "extWAFilter": {
+    "message": "Kichujio cha Nambari za WhatsApp"
+  },
+  "extTGBulkSender": {
+    "message": "Mtumaji wa Ujumbe wa Wingi wa Telegram"
+  },
+  "extWABackup": {
+    "message": "Hifadhi Nakala ya Gumzo la WhatsApp"
+  },
+  "extWAStatusDownloader": {
+    "message": "Pakua Hali ya WhatsApp"
+  },
+  "extDCTranslator": {
+    "message": "Mtafsiri wa Discord Web"
+  },
+  "extTGDownloader": {
+    "message": "Pakua Vyombo vya Habari vya Telegram"
+  },
+  "extTGTranslator": {
+    "message": "Mtafsiri wa Telegram Web"
+  },
+  "extWATranslator": {
+    "message": "Mtafsiri wa WhatsApp Web"
+  },
+  "extTGPrivacy": {
+    "message": "Faragha ya Telegram"
+  },
+  "howToUse": {
+    "message": "Jinsi ya kutumia?"
+  },
+  "support": {
+    "message": "Msaada"
+  },
+  "growOnWA": {
+    "message": "Kua kwenye WA"
+  },
+  "version": {
+    "message": "Toleo"
+  }
+} 

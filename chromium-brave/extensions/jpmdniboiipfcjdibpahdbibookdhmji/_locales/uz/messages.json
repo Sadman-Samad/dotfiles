@@ -1,0 +1,398 @@
+{
+  "extName": {
+    "message": "WhatsApp™ web uchun maxfiylik kengaytmasi"
+  },
+  "extDescription": {
+    "message": "WhatsApp™ web maxfiyligi. Xabar, media va rasmlarni tegguncha yashiradi. Sozlamalarni boshqaring, maʼlumotni himoya qiling."
+  },
+  "extTitle": {
+    "message": "WhatsApp web uchun maxfiylik kengaytmasi"
+  },
+  "settings": {
+    "message": "Sozlamalar"
+  },
+  "moreTools": {
+    "message": "Koʻproq vositalar"
+  },
+  "faqs": {
+    "message": "Savol-javoblar"
+  },
+  "faqsTitle": {
+    "message": "Savol-javoblar"
+  },
+  "faqsSubtitle": {
+    "message": "Eng koʻp beriladigan savollarga javoblar."
+  },
+  "faqDeepDive": {
+    "message": "Batafsil:"
+  },
+  "faqVideoGuide": {
+    "message": "Video qoʻllanma:"
+  },
+  "faq0Question": {
+    "message": "WhatsApp Web maxfiylik vositasi hisobim va maʻlumotlarim xavfsizligini qanday taʻminlaydi?"
+  },
+  "faq0Answer": {
+    "message": "Vosita maxfiylikni birinchi oʻringa qoʻyib yaratilgan. U faqat mijoz tomonida (brauzeringizda) ishlaydi va ekrandagi xabarlaringiz hamda kontakt nomlaringizni yelka ustidan qarab turuvchilardan yashiradi. Shaxsiy suhbat maʻlumotlaringiz kompyuteringizdan hech qachon chiqmaydi."
+  },
+  "faq1Question": {
+    "message": "WhatsApp Web maxfiylik kengaytmasidan foydalanish uchun toʻlov qilishim kerakmi?"
+  },
+  "faq1Answer": {
+    "message": "Yoʻq, u butunlay bepul. Pullik yangilanish yoki hisob roʻyxatidan oʻtmasdan xabarlar, media va kontakt maʻlumotlarini xiralashtirish orqali ish joyingiz yoki ochiq ekraningizni himoya qilishingiz mumkin."
+  },
+  "faq2Question": {
+    "message": "WhatsApp guruhlarini qanday topish va ularga qoʻshilish mumkin?"
+  },
+  "faq2Intro": {
+    "message": "WA Contact Extractor – Group & Link Finder funksiyasi faol WhatsApp guruhlarini tez topishga yordam beradi. Havolalarni soatlab qidirish oʻrniga, bu vosita bir necha marta bosish orqali tegishli WhatsApp guruhlarini topish, aniqlash va ularga qoʻshilish imkonini beradi."
+  },
+  "faq2StepsTitle": {
+    "message": "Qanday ishlaydi (oddiy qadamlar):"
+  },
+  "faq2Step1": {
+    "message": "WA Contact Extractor ni Chrome ga oʻrnating va qadang."
+  },
+  "faq2Step2": {
+    "message": "WhatsApp guruh havolalari bor istalgan veb-sahifani oching (masalan, bloglar yoki Google qidiruv natijalari)."
+  },
+  "faq2Step3": {
+    "message": "Kengaytmani ishga tushiring va Link Finder ni oching."
+  },
+  "faq2Step4": {
+    "message": "Sahifadagi barcha guruh havolalarini aniqlash uchun \"Havolalarni topish\" tugmasini bosing."
+  },
+  "faq2Step5": {
+    "message": "Darhol qoʻshilish uchun \"Guruhlarga qoʻshilish\" yoki havolalarni saqlash uchun \"Hammasini nusxalash\" funksiyasidan foydalaning."
+  },
+  "faq2Link1Label": {
+    "message": "Toʻliq qoʻllanma: WhatsApp Groups and Links Finder dan qanday foydalanish"
+  },
+  "faq2Link2Label": {
+    "message": "Faol WhatsApp guruh havolalarini toifalar boʻyicha koʻrib chiqing"
+  },
+  "faq2VideoLabel": {
+    "message": "Video darslikni tomosha qiling"
+  },
+  "faq3Question": {
+    "message": "WA Contact Extractor yordamida kontaktlarni qanday eksport qilish mumkin?"
+  },
+  "faq3Intro": {
+    "message": "WA Contact Extractor yordamida WhatsApp guruh kontaktlarini tez eksport qilishingiz va tartibli kontakt roʻyxatlarini tuzishingiz mumkin."
+  },
+  "faq3StepsTitle": {
+    "message": "Bosqichma-bosqich koʻrsatmalar:"
+  },
+  "faq3Step1": {
+    "message": "WhatsApp Web ni oching va WA Contact Extractor oʻrnatilgan hamda qadalganligiga ishonch hosil qiling."
+  },
+  "faq3Step2": {
+    "message": "Kengaytma belgisini bosing va nimani ajratib olmoqchi ekanligingizni tanlang (guruhlar, yorliqlar, suhbatlar va boshqalar)."
+  },
+  "faq3Step3": {
+    "message": "Ajratib olishni boshlash uchun \"Kontaktlarni eksport qilish\" tugmasini bosing."
+  },
+  "faq3Step4": {
+    "message": "Faylni oʻzingizga qulay formatda yuklab oling (Excel yoki CSV)."
+  },
+  "faq3VideoLabel": {
+    "message": "Video darslikni tomosha qiling"
+  },
+  "faq4Question": {
+    "message": "WA Filter yordamida raqamlarni qanday tekshirish mumkin?"
+  },
+  "faq4Intro": {
+    "message": "WA Filter qaysi telefon raqamlari WhatsApp da faol ekanini aniqlashga yordam beradi, shunda yaroqsiz kontaktlarni saralab, reklama kampaniyangiz samaradorligini oshirishingiz mumkin."
+  },
+  "faq4StepsTitle": {
+    "message": "Bosqichma-bosqich koʻrsatmalar:"
+  },
+  "faq4Step1": {
+    "message": "WA Filter ni Chrome Web Store dan oʻrnating va WhatsApp Web ni oching."
+  },
+  "faq4Step2": {
+    "message": "Raqamlarni toʻgʻridan-toʻgʻri vositaga joylashtiring yoki CSV fayl yuklang."
+  },
+  "faq4Step3": {
+    "message": "Tekshirishni boshlash uchun \"Filtrlashni boshlash\" tugmasini bosing."
+  },
+  "faq4Step4": {
+    "message": "Yaroqli va yaroqsiz raqamlar taqsimotini koʻrsatadigan hisobotni yuklab oling."
+  },
+  "faq4VideoLabel": {
+    "message": "Toʻliq video qoʻllanmani tomosha qiling"
+  },
+  "faq5Question": {
+    "message": "Premium Sender yordamida ommaviy xabarlarni qanday yuborish mumkin?"
+  },
+  "faq5Intro": {
+    "message": "Premium Sender hisobingizni himoya qilish uchun xavfsiz yuborish qoidalariga amal qilgan holda shaxsiylashtirilgan WhatsApp xabarlarini keng miqyosda yuborish imkonini beradi."
+  },
+  "faq5StepsTitle": {
+    "message": "Bosqichma-bosqich koʻrsatmalar:"
+  },
+  "faq5Step1": {
+    "message": "Premium Sender kengaytmasini oʻrnating."
+  },
+  "faq5Step2": {
+    "message": "Kontaktlarni qoʻlda qoʻshing yoki Excel yoki CSV fayl orqali yuklang."
+  },
+  "faq5Step3": {
+    "message": "Xabaringizni yozing va shaxsiylashtirish maydonlaridan foydalaning (ism, elektron pochta yoki raqam kabi)."
+  },
+  "faq5Step4": {
+    "message": "Kerak boʻlsa, fayllarni biriktiring (rasmlar, PDF, videolar va boshqalar)."
+  },
+  "faq5Step5": {
+    "message": "Xavfsiz yetkazish oraligʻini taʻminlash uchun xabarlar orasiga kechikish qoʻying."
+  },
+  "faq5Step6": {
+    "message": "Kampaniyangizni ishga tushirish uchun \"Yuborish\" tugmasini bosing."
+  },
+  "faq5VideoLabel": {
+    "message": "Toʻliq bosqichma-bosqich darslikni tomosha qiling"
+  },
+  "faq6Question": {
+    "message": "WhatsApp Web Translator yordamida xabarlarni qanday tarjima qilish mumkin?"
+  },
+  "faq6Intro": {
+    "message": "WhatsApp Web Translator suhbatlaringizni 100 dan ortiq tilga bir zumda tarjima qilish imkonini beradi."
+  },
+  "faq6StepsTitle": {
+    "message": "Bosqichma-bosqich koʻrsatmalar:"
+  },
+  "faq6Step1": {
+    "message": "Kengaytmani oʻrnating: uni Chrome ga qoʻshing va oson kirish uchun asboblar paneliga qadang."
+  },
+  "faq6Step2": {
+    "message": "Bir bosishda tarjima: WhatsApp Web ni oching, suhbatdagi istalgan matnni tanlang va tanlangan tilingizda koʻrish uchun tarjimon belgisini bosing."
+  },
+  "faq6Step3": {
+    "message": "Avtomatik aniqlash: nomaʻlum tillarni avtomatik aniqlash uchun aniqlash funksiyasidan foydalaning."
+  },
+  "faq6Step4": {
+    "message": "Istalgan tilda javob bering: javobingizni yozing va yuborishdan oldin qabul qiluvchining tiliga tarjima qilish uchun belgidan foydalaning."
+  },
+  "faq6Step5": {
+    "message": "Avtotarjima: yozayotganingizda fon tarjimalari uzluksiz bajarilishi uchun haqiqiy vaqtdagi avtotarjima funksiyasini yoqing."
+  },
+  "faq6VideoLabel": {
+    "message": "Toʻliq bosqichma-bosqich darslikni tomosha qiling"
+  },
+  "faq7Question": {
+    "message": "Telegram Web Translator yordamida xabarlarni qanday tarjima qilish mumkin?"
+  },
+  "faq7Intro": {
+    "message": "Telegram Web Translator brauzeringiz ichida uzluksiz, haqiqiy vaqtdagi xabar tarjimasini taqdim etadi."
+  },
+  "faq7StepsTitle": {
+    "message": "Bosqichma-bosqich koʻrsatmalar:"
+  },
+  "faq7Step1": {
+    "message": "Kengaytmani oʻrnating: Lang Translator for Telegram ni Chrome Web Store dan qoʻshing va qadang."
+  },
+  "faq7Step2": {
+    "message": "Kiruvchi xabarlarni tarjima qiling: Telegram Web ni oching, kengaytmada maqsad tilingizni tanlang va xabarni tarjima qilish uchun uning yonidagi belgini bosing."
+  },
+  "faq7Step3": {
+    "message": "Tillarni aniqlang: notanish tilda xabar olsangiz, \"Tilni aniqlash\" vositasidan foydalaning."
+  },
+  "faq7Step4": {
+    "message": "Javoblarni tarjima qiling: xabaringizni ona tilingizda yozing va uni qabul qiluvchining tiliga oʻgirish uchun tarjimon belgisini bosing."
+  },
+  "faq7Step5": {
+    "message": "Avtotarjimani yoqing: suhbatlaringiz haqiqiy vaqtda avtomatik tarjima qilinishi uchun tugmani faollashtiring."
+  },
+  "faq7VideoLabel": {
+    "message": "Toʻliq bosqichma-bosqich darslikni tomosha qiling"
+  },
+  "faq8Question": {
+    "message": "Telegram Bulk Sender yordamida ommaviy xabarlarni qanday yuborish mumkin?"
+  },
+  "faq8Intro": {
+    "message": "Telegram Bulk Sender katta auditoriyaga xavfsiz va samarali yetib borish imkonini beradi."
+  },
+  "faq8StepsTitle": {
+    "message": "Bosqichma-bosqich koʻrsatmalar:"
+  },
+  "faq8Step1": {
+    "message": "Kengaytmani oʻrnating: uni Chrome ga qoʻshing va Telegram Web ga avtomatik yoʻnaltirish uchun yoqing."
+  },
+  "faq8Step2": {
+    "message": "Kontakt qoʻshing: raqamlarni qoʻlda kiriting (mamlakat kodlari bilan) yoki Excel/CSV fayl orqali ommaviy roʻyxat yuklang."
+  },
+  "faq8Step3": {
+    "message": "Xabaringizni yozing: matnni xabar maydoniga kiriting. Ularni keyinchalik foydalanish uchun andoza sifatida ham saqlashingiz mumkin."
+  },
+  "faq8Step4": {
+    "message": "Media biriktiring: rasmlar, videolar yoki hujjatlar bilan birga 7 tagacha biriktirma qoʻshing."
+  },
+  "faq8Step5": {
+    "message": "Vaqt oraligʻini belgilang: xavfsiz yetkazish uchun xabarlar orasiga kechikish (tavsiya etiladi: 15–20 soniya) sozlang."
+  },
+  "faq8Step6": {
+    "message": "Samaradorlikni kuzating: yuborgandan soʻng yetkazish muvaffaqiyati nisbatlarini koʻrish va maʻlumotlaringizni yuklab olish uchun \"Hisobotlar\" yorligʻidan foydalaning."
+  },
+  "faq8VideoLabel": {
+    "message": "Toʻliq bosqichma-bosqich darslikni tomosha qiling"
+  },
+  "faq9Question": {
+    "message": "Telegram Video Downloader yordamida videolarni qanday yuklab olish mumkin?"
+  },
+  "faq9Intro": {
+    "message": "Telegram Video Downloader suhbatlardagi mediani bir marta bosishda qurilmangizga saqlash imkonini beradi."
+  },
+  "faq9StepsTitle": {
+    "message": "Bosqichma-bosqich koʻrsatmalar:"
+  },
+  "faq9Step1": {
+    "message": "Kengaytmani oʻrnating: vositani brauzeringizga qoʻshing va u asboblar paneliga qadalganligiga ishonch hosil qiling."
+  },
+  "faq9Step2": {
+    "message": "Videolarni qidiring: Telegram Web ni oching va joriy sahifadagi barcha videolar roʻyxatini koʻrish uchun kengaytma belgisini bosing."
+  },
+  "faq9Step3": {
+    "message": "Toʻgʻridan-toʻgʻri yuklab olish: suhbat panelidagi rasmlar va videolar ustida chiqadigan yashil \"Yuklab olish\" tugmasini qidiring."
+  },
+  "faq9Step4": {
+    "message": "Ommaviy rasmlar: suhbatdagi barcha rasmlarni koʻrib chiqish va bir vaqtda yuklab olish uchun kengaytmadagi \"Rasmlar\" yorligʻiga oʻting."
+  },
+  "faq9Step5": {
+    "message": "Jarayonni kuzating: jonli jarayonni kuzatish uchun \"Yuklanmalar\" yorligʻidan foydalaning va qidiruvni qayta boshlash uchun sahifani yangilang."
+  },
+  "faq9VideoLabel": {
+    "message": "Toʻliq bosqichma-bosqich darslikni tomosha qiling"
+  },
+  "faq10Question": {
+    "message": "Discord Web Translator yordamida xabarlarni qanday tarjima qilish mumkin?"
+  },
+  "faq10Intro": {
+    "message": "Discord Web Translator serverlar va shaxsiy xabarlarda til toʻsiqlarini yengib oʻtishga yordam beradi. Quyidagi qadamlarni bajaring:"
+  },
+  "faq10StepsTitle": {
+    "message": "Bosqichma-bosqich koʻrsatmalar:"
+  },
+  "faq10Step1": {
+    "message": "Kengaytmani oʻrnating: Discord Translator kengaytmasini Chrome brauzeringizga yuklab oling va qadang."
+  },
+  "faq10Step2": {
+    "message": "Tezkor tarjima: Discord Web ni oching va tarjima qilingan variantni darhol koʻrish uchun istalgan xabardagi tarjimon belgisini bosing."
+  },
+  "faq10Step3": {
+    "message": "Tilni aniqlash: manba tilini avtomatik aniqlash uchun istalgan matnni vositaga joylashtiring."
+  },
+  "faq10Step4": {
+    "message": "Tarjima qilingan xabar yuboring: javobingizni yozing, maqsad tilini tanlang va vosita matningizni suhbat uchun tarjima qiladi."
+  },
+  "faq10Step5": {
+    "message": "Fondagi avtotarjima: kiruvchi va chiquvchi xabarlar avtomatik qayta ishlanishi uchun avtotarjima funksiyasini yoqing."
+  },
+  "faq10VideoLabel": {
+    "message": "Toʻliq bosqichma-bosqich darslikni tomosha qiling"
+  },
+  "faq11Question": {
+    "message": "WA Chat Backup yordamida WhatsApp suhbatlarini qanday zaxiralash mumkin?"
+  },
+  "faq11Intro": {
+    "message": "WA Chat Backup WhatsApp Web suhbatlaringizni xabarlar soni yoki sana oraligʻi boʻyicha oson eksport qilish va saqlash imkonini beradi hamda bir nechta fayl formatlarini qoʻllab-quvvatlaydi."
+  },
+  "faq11StepsTitle": {
+    "message": "Bosqichma-bosqich koʻrsatmalar:"
+  },
+  "faq11Step1": {
+    "message": "WA Chat Backup kengaytmasini oʻrnating va WhatsApp Web ni oching."
+  },
+  "faq11Step2": {
+    "message": "Kengaytma belgisini bosing va ochiladigan roʻyxatdan \"Zaxira asosi\" bandini tanlang."
+  },
+  "faq11Step3": {
+    "message": "Zaxira uchun xabarlar soni yoki sana oraligʻini tanlang."
+  },
+  "faq11Step4": {
+    "message": "Zaxirani boshlang va suhbatlaringiz eksport qilinishini kuting."
+  },
+  "faq11Step5": {
+    "message": "Eksport qilingan suhbatlaringizni saqlash uchun \"Suhbatlarni yuklab olish\" tugmasini bosing."
+  },
+  "faq11Step6": {
+    "message": "Suhbatlaringizni koʻrish va saqlash uchun HTML, Excel, CSV yoki JSON kabi oʻzingizga qulay formatni tanlang."
+  },
+  "faq11VideoLabel": {
+    "message": "Toʻliq bosqichma-bosqich darslikni shu yerda koʻring"
+  },
+  "toggleAllPrivacy": {
+    "message": "Barcha maxfiylikni almashtirish"
+  },
+  "blurIntensity": {
+    "message": "Xiralik darajasi"
+  },
+  "blurMessages": {
+    "message": "Xabarlarni xiralashtirish"
+  },
+  "blurLastMessagePreview": {
+    "message": "Oxirgi xabar oldindan koʻrinishini xiralashtirish"
+  },
+  "blurUserGroupNames": {
+    "message": "Foydalanuvchi/guruh nomlarini xiralashtirish"
+  },
+  "blurProfilePictures": {
+    "message": "Profil rasmlarini xiralashtirish"
+  },
+  "blurImages": {
+    "message": "Rasmlarni xiralashtirish"
+  },
+  "blurMediaGallery": {
+    "message": "Media galereyasini xiralashtirish"
+  },
+  "blurEntireWhatsapp": {
+    "message": "Butun WhatsApp ni xiralashtirish"
+  },
+  "review": {
+    "message": "Sharh"
+  },
+  "extPremiumSender": {
+    "message": "WhatsApp uchun Premium Sender"
+  },
+  "extWADownloader": {
+    "message": "WhatsApp media yuklab oluvchi"
+  },
+  "extWAFilter": {
+    "message": "WhatsApp filtri"
+  },
+  "extTGBulkSender": {
+    "message": "Telegram ommaviy yuboruvchi"
+  },
+  "extWABackup": {
+    "message": "WhatsApp suhbat zaxirasi"
+  },
+  "extWAStatusDownloader": {
+    "message": "WhatsApp status yuklab oluvchi"
+  },
+  "extDCTranslator": {
+    "message": "Discord Web tarjimoni"
+  },
+  "extTGDownloader": {
+    "message": "Telegram media yuklab oluvchi"
+  },
+  "extTGTranslator": {
+    "message": "Telegram Web tarjimoni"
+  },
+  "extWATranslator": {
+    "message": "WhatsApp Web tarjimoni"
+  },
+  "extTGPrivacy": {
+    "message": "Telegram uchun maxfiylik kengaytmasi"
+  },
+  "howToUse": {
+    "message": "Qanday foydalanish?"
+  },
+  "support": {
+    "message": "Qoʻllab-quvvatlash"
+  },
+  "growOnWA": {
+    "message": "WA da oʻsing"
+  },
+  "version": {
+    "message": "Versiya"
+  }
+}

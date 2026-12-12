@@ -1,0 +1,398 @@
+{
+  "extName": {
+    "message": "Extensão de Privacidade para WhatsApp™ web"
+  },
+  "extDescription": {
+    "message": "Esta é uma extensão de privacidade para WhatsApp™. Oculta suas mensagens do WhatsApp™ web, mídia, foto de perfil, etc. até passar o mouse por cima. Controle suas configurações de privacidade e proteja seus dados."
+  },
+  "extTitle": {
+    "message": "Extensão de Privacidade para WhatsApp web"
+  },
+  "settings": {
+    "message": "Configurações"
+  },
+  "moreTools": {
+    "message": "Mais Ferramentas"
+  },
+  "faqs": {
+    "message": "Perguntas frequentes"
+  },
+  "faqsTitle": {
+    "message": "Perguntas frequentes"
+  },
+  "faqsSubtitle": {
+    "message": "Respostas às perguntas mais frequentes."
+  },
+  "faqDeepDive": {
+    "message": "Guia detalhado:"
+  },
+  "faqVideoGuide": {
+    "message": "Guia em vídeo:"
+  },
+  "faq0Question": {
+    "message": "Como a ferramenta WhatsApp Web Privacy mantém minha conta e meus dados seguros?"
+  },
+  "faq0Answer": {
+    "message": "A ferramenta foi desenvolvida com privacidade em primeiro lugar. Ela funciona exclusivamente no lado do cliente (seu navegador) para ocultar suas mensagens e nomes de contatos na tela de curiosos, garantindo que nenhum dado privado de chat saia do seu computador."
+  },
+  "faq1Question": {
+    "message": "Preciso pagar para usar a extensão WhatsApp Web Privacy?"
+  },
+  "faq1Answer": {
+    "message": "Não, é completamente gratuita. Você pode proteger seu espaço de trabalho ou tela pública desfocando mensagens, mídia e detalhes de contatos sem precisar de upgrade premium ou registro de conta."
+  },
+  "faq2Question": {
+    "message": "Como encontrar e entrar em grupos do WhatsApp?"
+  },
+  "faq2Intro": {
+    "message": "O recurso WA Contact Extractor – Group & Link Finder ajuda você a descobrir rapidamente grupos ativos do WhatsApp. Em vez de passar horas procurando links, esta ferramenta permite encontrar, detectar e entrar em grupos relevantes do WhatsApp com apenas alguns cliques."
+  },
+  "faq2StepsTitle": {
+    "message": "Como funciona (passos simples):"
+  },
+  "faq2Step1": {
+    "message": "Instale e fixe o WA Contact Extractor no Chrome."
+  },
+  "faq2Step2": {
+    "message": "Abra qualquer página da web com links de grupos do WhatsApp (ex.: blogs ou resultados de pesquisa do Google)."
+  },
+  "faq2Step3": {
+    "message": "Inicie a extensão e abra o Link Finder."
+  },
+  "faq2Step4": {
+    "message": "Clique em \"Find URLs\" para detectar todos os links de grupos na página."
+  },
+  "faq2Step5": {
+    "message": "Use \"Join Groups\" para entrar instantaneamente ou \"Copy All\" para salvar os links."
+  },
+  "faq2Link1Label": {
+    "message": "Guia completo: Como usar o WhatsApp Groups and Links Finder"
+  },
+  "faq2Link2Label": {
+    "message": "Navegar por links de grupos ativos do WhatsApp por categoria"
+  },
+  "faq2VideoLabel": {
+    "message": "Assistir ao tutorial em vídeo"
+  },
+  "faq3Question": {
+    "message": "Como exportar contatos com o WA Contact Extractor?"
+  },
+  "faq3Intro": {
+    "message": "Você pode exportar rapidamente contatos de grupos do WhatsApp e criar listas de contatos limpas com o WA Contact Extractor."
+  },
+  "faq3StepsTitle": {
+    "message": "Instruções passo a passo:"
+  },
+  "faq3Step1": {
+    "message": "Abra o WhatsApp Web e certifique-se de que o WA Contact Extractor está instalado e fixado."
+  },
+  "faq3Step2": {
+    "message": "Clique no ícone da extensão e escolha o que deseja extrair (grupos, etiquetas, chats, etc.)."
+  },
+  "faq3Step3": {
+    "message": "Clique em \"Export Contacts\" para iniciar o processo de extração."
+  },
+  "faq3Step4": {
+    "message": "Baixe o arquivo no formato preferido (Excel ou CSV)."
+  },
+  "faq3VideoLabel": {
+    "message": "Assistir ao tutorial em vídeo"
+  },
+  "faq4Question": {
+    "message": "Como verificar números com o WA Filter?"
+  },
+  "faq4Intro": {
+    "message": "O WA Filter ajuda você a identificar quais números de telefone estão ativos no WhatsApp, para que possa filtrar contatos inválidos e melhorar o desempenho da sua campanha de marketing."
+  },
+  "faq4StepsTitle": {
+    "message": "Instruções passo a passo:"
+  },
+  "faq4Step1": {
+    "message": "Instale o WA Filter na Chrome Web Store e abra o WhatsApp Web."
+  },
+  "faq4Step2": {
+    "message": "Cole números diretamente na ferramenta ou faça upload de um arquivo CSV."
+  },
+  "faq4Step3": {
+    "message": "Clique em \"Start Filter\" para iniciar o processo de verificação."
+  },
+  "faq4Step4": {
+    "message": "Baixe o relatório com a divisão de números válidos e inválidos."
+  },
+  "faq4VideoLabel": {
+    "message": "Assistir ao guia completo em vídeo"
+  },
+  "faq5Question": {
+    "message": "Como enviar mensagens em massa com o Premium Sender?"
+  },
+  "faq5Intro": {
+    "message": "O Premium Sender permite enviar mensagens personalizadas do WhatsApp em escala, mantendo comportamentos de envio seguros para proteger sua conta."
+  },
+  "faq5StepsTitle": {
+    "message": "Instruções passo a passo:"
+  },
+  "faq5Step1": {
+    "message": "Instale a extensão Premium Sender."
+  },
+  "faq5Step2": {
+    "message": "Adicione contatos manualmente ou faça upload usando um arquivo Excel ou CSV."
+  },
+  "faq5Step3": {
+    "message": "Componha sua mensagem e use campos de personalização (como nome, e-mail ou número)."
+  },
+  "faq5Step4": {
+    "message": "Anexe arquivos se necessário (imagens, PDFs, vídeos, etc.)."
+  },
+  "faq5Step5": {
+    "message": "Defina um atraso entre mensagens para garantir intervalos de entrega seguros."
+  },
+  "faq5Step6": {
+    "message": "Clique em \"Send\" para lançar sua campanha."
+  },
+  "faq5VideoLabel": {
+    "message": "Assistir ao tutorial completo passo a passo"
+  },
+  "faq6Question": {
+    "message": "Como traduzir mensagens com o WhatsApp Web Translator?"
+  },
+  "faq6Intro": {
+    "message": "O WhatsApp Web Translator permite traduzir seus chats instantaneamente para mais de 100 idiomas."
+  },
+  "faq6StepsTitle": {
+    "message": "Instruções passo a passo:"
+  },
+  "faq6Step1": {
+    "message": "Instale a extensão: adicione-a ao Chrome e fixe-a na barra de ferramentas para acesso fácil."
+  },
+  "faq6Step2": {
+    "message": "Tradução com um clique: abra o WhatsApp Web, selecione qualquer texto em um chat e clique no ícone do tradutor para vê-lo no idioma escolhido."
+  },
+  "faq6Step3": {
+    "message": "Detecção automática: use o recurso de detecção para identificar automaticamente idiomas desconhecidos."
+  },
+  "faq6Step4": {
+    "message": "Responda em qualquer idioma: digite sua resposta e use o ícone para traduzi-la para o idioma do destinatário antes de enviar."
+  },
+  "faq6Step5": {
+    "message": "Auto-tradução: ative o recurso de auto-tradução em tempo real para traduções em segundo plano enquanto você digita."
+  },
+  "faq6VideoLabel": {
+    "message": "Assistir ao tutorial completo passo a passo"
+  },
+  "faq7Question": {
+    "message": "Como traduzir mensagens com o Telegram Web Translator?"
+  },
+  "faq7Intro": {
+    "message": "O Telegram Web Translator oferece tradução de mensagens em tempo real diretamente no seu navegador."
+  },
+  "faq7StepsTitle": {
+    "message": "Instruções passo a passo:"
+  },
+  "faq7Step1": {
+    "message": "Instale a extensão: adicione o Lang Translator for Telegram da Chrome Web Store e fixe-o."
+  },
+  "faq7Step2": {
+    "message": "Traduza mensagens recebidas: abra o Telegram Web, escolha o idioma de destino na extensão e clique no ícone ao lado de qualquer mensagem para traduzi-la."
+  },
+  "faq7Step3": {
+    "message": "Identifique idiomas: use a ferramenta \"Detect Language\" se receber uma mensagem em um idioma desconhecido."
+  },
+  "faq7Step4": {
+    "message": "Traduza respostas: escreva sua mensagem no seu idioma nativo e clique no ícone do tradutor para convertê-la para o idioma do destinatário."
+  },
+  "faq7Step5": {
+    "message": "Ative a Auto-tradução: ative o interruptor para ter seus chats traduzidos automaticamente em tempo real."
+  },
+  "faq7VideoLabel": {
+    "message": "Assistir ao tutorial completo passo a passo"
+  },
+  "faq8Question": {
+    "message": "Como enviar mensagens em massa com o Telegram Bulk Sender?"
+  },
+  "faq8Intro": {
+    "message": "O Telegram Bulk Sender permite alcançar um grande público de forma segura e eficiente."
+  },
+  "faq8StepsTitle": {
+    "message": "Instruções passo a passo:"
+  },
+  "faq8Step1": {
+    "message": "Instale a extensão: adicione-a ao Chrome e ative o interruptor para redirecionar automaticamente para o Telegram Web."
+  },
+  "faq8Step2": {
+    "message": "Adicione contatos: digite números manualmente (com códigos de país) ou faça upload de uma lista em massa via arquivo Excel/CSV."
+  },
+  "faq8Step3": {
+    "message": "Componha sua mensagem: escreva o texto na área de mensagens. Você também pode salvá-las como modelos para uso futuro."
+  },
+  "faq8Step4": {
+    "message": "Anexe mídia: adicione até 7 anexos, incluindo imagens, vídeos ou documentos."
+  },
+  "faq8Step5": {
+    "message": "Defina um intervalo de tempo: configure um atraso (recomendado 15–20 segundos) entre mensagens para garantir entrega segura."
+  },
+  "faq8Step6": {
+    "message": "Acompanhe o desempenho: após enviar, use a aba \"Reports\" para ver taxas de sucesso de entrega e baixar seus dados."
+  },
+  "faq8VideoLabel": {
+    "message": "Assistir ao tutorial completo passo a passo"
+  },
+  "faq9Question": {
+    "message": "Como baixar vídeos com o Telegram Video Downloader?"
+  },
+  "faq9Intro": {
+    "message": "O Telegram Video Downloader permite salvar mídia de chats no seu dispositivo local com apenas um clique."
+  },
+  "faq9StepsTitle": {
+    "message": "Instruções passo a passo:"
+  },
+  "faq9Step1": {
+    "message": "Instale a extensão: adicione a ferramenta ao seu navegador e certifique-se de que está fixada na barra de ferramentas."
+  },
+  "faq9Step2": {
+    "message": "Procure vídeos: abra o Telegram Web e clique no ícone da extensão para ver uma lista de todos os vídeos disponíveis na página atual."
+  },
+  "faq9Step3": {
+    "message": "Download direto: alternativamente, procure o botão verde \"Download\" que aparece diretamente sobre imagens e vídeos na barra de chat."
+  },
+  "faq9Step4": {
+    "message": "Imagens em massa: mude para a aba \"Images\" na extensão para visualizar e baixar todas as fotos de um chat de uma vez."
+  },
+  "faq9Step5": {
+    "message": "Monitore o progresso: use a aba \"Downloads\" para acompanhar o progresso ao vivo e atualize a página para redefinir o scanner."
+  },
+  "faq9VideoLabel": {
+    "message": "Assistir ao tutorial completo passo a passo"
+  },
+  "faq10Question": {
+    "message": "Como traduzir mensagens com o Discord Web Translator?"
+  },
+  "faq10Intro": {
+    "message": "O Discord Web Translator ajuda você a superar barreiras linguísticas em servidores e DMs. Siga estes passos:"
+  },
+  "faq10StepsTitle": {
+    "message": "Instruções passo a passo:"
+  },
+  "faq10Step1": {
+    "message": "Instale a extensão: baixe e fixe a extensão Discord Translator no seu navegador Chrome."
+  },
+  "faq10Step2": {
+    "message": "Tradução instantânea: abra o Discord Web e clique no ícone do tradutor em qualquer mensagem para ver a versão traduzida imediatamente."
+  },
+  "faq10Step3": {
+    "message": "Identificação de idioma: cole qualquer texto na ferramenta para detectar automaticamente o idioma de origem."
+  },
+  "faq10Step4": {
+    "message": "Envie mensagens traduzidas: digite sua resposta, selecione o idioma de destino e a ferramenta traduzirá o texto para o chat."
+  },
+  "faq10Step5": {
+    "message": "Auto-tradução em segundo plano: ative o recurso de auto-tradução para que mensagens recebidas e enviadas sejam processadas automaticamente."
+  },
+  "faq10VideoLabel": {
+    "message": "Assistir ao tutorial completo passo a passo"
+  },
+  "faq11Question": {
+    "message": "Como fazer backup dos chats do WhatsApp usando o WA Chat Backup?"
+  },
+  "faq11Intro": {
+    "message": "O WA Chat Backup permite exportar e salvar facilmente seus chats do WhatsApp Web por quantidade de mensagens ou intervalo de datas, com suporte a vários formatos de arquivo."
+  },
+  "faq11StepsTitle": {
+    "message": "Instruções passo a passo:"
+  },
+  "faq11Step1": {
+    "message": "Instale a extensão WA Chat Backup e abra o WhatsApp Web."
+  },
+  "faq11Step2": {
+    "message": "Clique no ícone da extensão e selecione \"Backup based on\" no menu suspenso."
+  },
+  "faq11Step3": {
+    "message": "Escolha Count of messages ou Date range para o seu backup."
+  },
+  "faq11Step4": {
+    "message": "Inicie o backup e aguarde a exportação dos seus chats."
+  },
+  "faq11Step5": {
+    "message": "Clique em \"Download Chats\" para salvar as conversas exportadas."
+  },
+  "faq11Step6": {
+    "message": "Escolha o formato de sua preferência, como HTML, Excel, CSV ou JSON, para visualizar e armazenar seus chats."
+  },
+  "faq11VideoLabel": {
+    "message": "Assistir ao tutorial completo passo a passo"
+  },
+  "toggleAllPrivacy": {
+    "message": "Alternar Todas as Funcionalidades de Privacidade"
+  },
+  "blurIntensity": {
+    "message": "Intensidade do Desfoque"
+  },
+  "blurMessages": {
+    "message": "Desfocar Mensagens"
+  },
+  "blurLastMessagePreview": {
+    "message": "Desfocar Prévia da Última Mensagem"
+  },
+  "blurUserGroupNames": {
+    "message": "Desfocar Nomes de Usuário/Grupo"
+  },
+  "blurProfilePictures": {
+    "message": "Desfocar Fotos de Perfil"
+  },
+  "blurImages": {
+    "message": "Desfocar Imagens"
+  },
+  "blurMediaGallery": {
+    "message": "Desfocar Galeria de Mídia"
+  },
+  "blurEntireWhatsapp": {
+    "message": "Desfocar Todo o WhatsApp"
+  },
+  "review": {
+    "message": "Avaliação"
+  },
+  "extPremiumSender": {
+    "message": "Remetente Premium"
+  },
+  "extWADownloader": {
+    "message": "Downloader de Grupos do WhatsApp"
+  },
+  "extWAFilter": {
+    "message": "Filtro de Números do WhatsApp"
+  },
+  "extTGBulkSender": {
+    "message": "Remetente em Massa do Telegram"
+  },
+  "extWABackup": {
+    "message": "Backup de conversas do WhatsApp"
+  },
+  "extWAStatusDownloader": {
+    "message": "Baixador de status do WhatsApp"
+  },
+  "extDCTranslator": {
+    "message": "Tradutor web do Discord"
+  },
+  "extTGDownloader": {
+    "message": "Downloader de Mídia do Telegram"
+  },
+  "extTGTranslator": {
+    "message": "Tradutor web do Telegram"
+  },
+  "extWATranslator": {
+    "message": "Tradutor web do WhatsApp"
+  },
+  "extTGPrivacy": {
+    "message": "Privacidade do Telegram"
+  },
+  "howToUse": {
+    "message": "Como usar?"
+  },
+  "support": {
+    "message": "Suporte"
+  },
+  "growOnWA": {
+    "message": "Crescer no WA"
+  },
+  "version": {
+    "message": "Versão"
+  }
+} 

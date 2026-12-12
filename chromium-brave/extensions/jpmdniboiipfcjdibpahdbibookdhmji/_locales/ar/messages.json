@@ -1,0 +1,398 @@
+{
+  "extName": {
+    "message": "ملحق الخصوصية لـ WhatsApp™ Web"
+  },
+  "extDescription": {
+    "message": "هذه إضافة خصوصية لواتساب™. تخفي رسائل واتساب™ ويب والوسائط وصورة الملف الشخصي وغيرها حتى تمرر المؤشر عليها. تحكم في إعدادات الخصوصية وحماية بياناتك."
+  },
+  "extTitle": {
+    "message": "ملحق الخصوصية لـ WhatsApp Web"
+  },
+  "settings": {
+    "message": "الإعدادات"
+  },
+  "moreTools": {
+    "message": "المزيد من الأدوات"
+  },
+  "faqs": {
+    "message": "الأسئلة الشائعة"
+  },
+  "faqsTitle": {
+    "message": "الأسئلة الشائعة"
+  },
+  "faqsSubtitle": {
+    "message": "إجابات على أكثر الأسئلة شيوعًا."
+  },
+  "faqDeepDive": {
+    "message": "تعمق:"
+  },
+  "faqVideoGuide": {
+    "message": "دليل الفيديو:"
+  },
+  "faq0Question": {
+    "message": "كيف يحافظ أداة خصوصية WhatsApp Web على أمان حسابي وبياناتي؟"
+  },
+  "faq0Answer": {
+    "message": "تم بناء الأداة بمنهج يضع الخصوصية أولًا. تعمل بالكامل على جانب العميل (متصفحك) لإخفاء رسائلك وأسماء جهات الاتصال على الشاشة عن المتطفلين، مما يضمن عدم مغادرة بيانات الدردشة الخاصة بك جهاز الكمبيوتر أبدًا."
+  },
+  "faq1Question": {
+    "message": "هل يجب علي الدفع لاستخدام ملحق خصوصية WhatsApp Web؟"
+  },
+  "faq1Answer": {
+    "message": "لا، إنه مجاني تمامًا. يمكنك حماية مساحة عملك أو شاشتك العامة عن طريق تمويه الرسائل والوسائط وتفاصيل جهات الاتصال دون الحاجة إلى ترقية مميزة أو تسجيل حساب."
+  },
+  "faq2Question": {
+    "message": "كيفية العثور على مجموعات WhatsApp والانضمام إليها؟"
+  },
+  "faq2Intro": {
+    "message": "تساعدك ميزة WA Contact Extractor – Group & Link Finder على اكتشاف مجموعات WhatsApp النشطة بسرعة. بدلاً من قضاء ساعات في البحث عن الروابط، تتيح لك هذه الأداة العثور على مجموعات WhatsApp ذات الصلة واكتشافها والانضمام إليها ببضع نقرات فقط."
+  },
+  "faq2StepsTitle": {
+    "message": "كيف يعمل (خطوات بسيطة):"
+  },
+  "faq2Step1": {
+    "message": "ثبّت WA Contact Extractor في Chrome وثبّته في شريط الأدوات."
+  },
+  "faq2Step2": {
+    "message": "افتح أي صفحة ويب تحتوي على روابط مجموعات WhatsApp (مثل المدونات أو نتائج بحث Google)."
+  },
+  "faq2Step3": {
+    "message": "شغّل الملحق وافتح Link Finder."
+  },
+  "faq2Step4": {
+    "message": "انقر على \"Find URLs\" للكشف عن جميع روابط المجموعات في الصفحة."
+  },
+  "faq2Step5": {
+    "message": "استخدم \"Join Groups\" للانضمام فورًا أو \"Copy All\" لحفظ الروابط."
+  },
+  "faq2Link1Label": {
+    "message": "دليل كامل: كيفية استخدام WhatsApp Groups and Links Finder"
+  },
+  "faq2Link2Label": {
+    "message": "تصفح روابط مجموعات WhatsApp النشطة حسب الفئة"
+  },
+  "faq2VideoLabel": {
+    "message": "شاهد الفيديو التعليمي"
+  },
+  "faq3Question": {
+    "message": "كيفية تصدير جهات الاتصال باستخدام WA Contact Extractor؟"
+  },
+  "faq3Intro": {
+    "message": "يمكنك تصدير جهات اتصال مجموعات WhatsApp بسرعة وبناء قوائم جهات اتصال نظيفة باستخدام WA Contact Extractor."
+  },
+  "faq3StepsTitle": {
+    "message": "تعليمات خطوة بخطوة:"
+  },
+  "faq3Step1": {
+    "message": "افتح WhatsApp Web وتأكد من تثبيت WA Contact Extractor وتثبيته في شريط الأدوات."
+  },
+  "faq3Step2": {
+    "message": "انقر على أيقونة الملحق واختر ما تريد استخراجه (المجموعات، التصنيفات، الدردشات، إلخ)."
+  },
+  "faq3Step3": {
+    "message": "انقر على \"Export Contacts\" لبدء عملية الاستخراج."
+  },
+  "faq3Step4": {
+    "message": "حمّل الملف بالتنسيق المفضل لديك (Excel أو CSV)."
+  },
+  "faq3VideoLabel": {
+    "message": "شاهد الفيديو التعليمي"
+  },
+  "faq4Question": {
+    "message": "كيفية التحقق من الأرقام باستخدام WA Filter؟"
+  },
+  "faq4Intro": {
+    "message": "يساعدك WA Filter على تحديد أرقام الهاتف النشطة على WhatsApp حتى تتمكن من تصفية جهات الاتصال غير الصالحة وتحسين أداء حملتك التسويقية."
+  },
+  "faq4StepsTitle": {
+    "message": "تعليمات خطوة بخطوة:"
+  },
+  "faq4Step1": {
+    "message": "ثبّت WA Filter من Chrome Web Store وافتح WhatsApp Web."
+  },
+  "faq4Step2": {
+    "message": "الصق الأرقام مباشرة في الأداة أو ارفع ملف CSV."
+  },
+  "faq4Step3": {
+    "message": "انقر على \"Start Filter\" لبدء عملية التحقق."
+  },
+  "faq4Step4": {
+    "message": "حمّل التقرير الذي يوضح تفصيل الأرقام الصالحة وغير الصالحة."
+  },
+  "faq4VideoLabel": {
+    "message": "شاهد دليل الفيديو الكامل"
+  },
+  "faq5Question": {
+    "message": "كيفية إرسال رسائل جماعية باستخدام Premium Sender؟"
+  },
+  "faq5Intro": {
+    "message": "يتيح لك Premium Sender إرسال رسائل WhatsApp مخصصة على نطاق واسع مع الحفاظ على سلوكيات إرسال آمنة لحماية حسابك."
+  },
+  "faq5StepsTitle": {
+    "message": "تعليمات خطوة بخطوة:"
+  },
+  "faq5Step1": {
+    "message": "ثبّت ملحق Premium Sender."
+  },
+  "faq5Step2": {
+    "message": "أضف جهات الاتصال يدويًا أو ارفعها باستخدام ملف Excel أو CSV."
+  },
+  "faq5Step3": {
+    "message": "اكتب رسالتك واستخدم حقول التخصيص (مثل الاسم أو البريد الإلكتروني أو الرقم)."
+  },
+  "faq5Step4": {
+    "message": "أرفق الملفات إذا لزم الأمر (صور، PDF، فيديوهات، إلخ)."
+  },
+  "faq5Step5": {
+    "message": "حدد تأخيرًا بين الرسائل لضمان فترات تسليم آمنة."
+  },
+  "faq5Step6": {
+    "message": "انقر على \"Send\" لإطلاق حملتك."
+  },
+  "faq5VideoLabel": {
+    "message": "شاهد البرنامج التعليمي الكامل خطوة بخطوة"
+  },
+  "faq6Question": {
+    "message": "كيفية ترجمة الرسائل باستخدام WhatsApp Web Translator؟"
+  },
+  "faq6Intro": {
+    "message": "يتيح لك WhatsApp Web Translator ترجمة دردشاتك فورًا إلى أكثر من 100 لغة."
+  },
+  "faq6StepsTitle": {
+    "message": "تعليمات خطوة بخطوة:"
+  },
+  "faq6Step1": {
+    "message": "ثبّت الملحق: أضفه إلى Chrome وثبّته في شريط الأدوات للوصول السهل."
+  },
+  "faq6Step2": {
+    "message": "ترجمة بنقرة واحدة: افتح WhatsApp Web، حدد أي نص في الدردشة، وانقر على أيقونة المترجم لرؤيته بلغتك المختارة."
+  },
+  "faq6Step3": {
+    "message": "الكشف التلقائي: استخدم ميزة الكشف لتحديد اللغات غير المعروفة تلقائيًا."
+  },
+  "faq6Step4": {
+    "message": "الرد بأي لغة: اكتب ردك واستخدم الأيقونة لترجمته إلى لغة المستلم قبل الإرسال."
+  },
+  "faq6Step5": {
+    "message": "الترجمة التلقائية: فعّل ميزة الترجمة التلقائية في الوقت الفعلي للتعامل مع الترجمات في الخلفية أثناء الكتابة."
+  },
+  "faq6VideoLabel": {
+    "message": "شاهد البرنامج التعليمي الكامل خطوة بخطوة"
+  },
+  "faq7Question": {
+    "message": "كيفية ترجمة الرسائل باستخدام Telegram Web Translator؟"
+  },
+  "faq7Intro": {
+    "message": "يوفر Telegram Web Translator ترجمة رسائل سلسة في الوقت الفعلي مباشرة داخل متصفحك."
+  },
+  "faq7StepsTitle": {
+    "message": "تعليمات خطوة بخطوة:"
+  },
+  "faq7Step1": {
+    "message": "ثبّت الملحق: أضف Lang Translator for Telegram من Chrome Web Store وثبّته."
+  },
+  "faq7Step2": {
+    "message": "ترجمة الرسائل الواردة: افتح Telegram Web، اختر لغتك المستهدفة في الملحق، وانقر على الأيقونة بجانب أي رسالة لترجمتها."
+  },
+  "faq7Step3": {
+    "message": "تحديد اللغات: استخدم أداة \"Detect Language\" إذا تلقيت رسالة بلغة غير مألوفة."
+  },
+  "faq7Step4": {
+    "message": "ترجمة الردود: اكتب رسالتك بلغتك الأم وانقر على أيقونة المترجم لتحويلها إلى لغة المستلم."
+  },
+  "faq7Step5": {
+    "message": "تفعيل الترجمة التلقائية: فعّل المفتاح لترجمة دردشاتك تلقائيًا في الوقت الفعلي."
+  },
+  "faq7VideoLabel": {
+    "message": "شاهد البرنامج التعليمي الكامل خطوة بخطوة"
+  },
+  "faq8Question": {
+    "message": "كيفية إرسال رسائل جماعية باستخدام Telegram Bulk Sender؟"
+  },
+  "faq8Intro": {
+    "message": "يتيح لك Telegram Bulk Sender الوصول إلى جمهور كبير بأمان وكفاءة."
+  },
+  "faq8StepsTitle": {
+    "message": "تعليمات خطوة بخطوة:"
+  },
+  "faq8Step1": {
+    "message": "ثبّت الملحق: أضفه إلى Chrome وفعّله للتوجيه تلقائيًا إلى Telegram Web."
+  },
+  "faq8Step2": {
+    "message": "أضف جهات الاتصال: اكتب الأرقام يدويًا (مع رموز الدول) أو ارفع قائمة جماعية عبر ملف Excel/CSV."
+  },
+  "faq8Step3": {
+    "message": "اكتب رسالتك: اكتب نصك في منطقة الرسالة. يمكنك أيضًا حفظها كقوالب للاستخدام المستقبلي."
+  },
+  "faq8Step4": {
+    "message": "أرفق الوسائط: أضف حتى 7 مرفقات، بما في ذلك الصور أو الفيديوهات أو المستندات."
+  },
+  "faq8Step5": {
+    "message": "حدد فترة زمنية: اضبط تأخيرًا (يُوصى بـ 15–20 ثانية) بين الرسائل لضمان التسليم الآمن."
+  },
+  "faq8Step6": {
+    "message": "تتبع الأداء: بعد الإرسال، استخدم علامة تبويب \"Reports\" لعرض نسب نجاح التسليم وتحميل بياناتك."
+  },
+  "faq8VideoLabel": {
+    "message": "شاهد البرنامج التعليمي الكامل خطوة بخطوة"
+  },
+  "faq9Question": {
+    "message": "كيفية تنزيل الفيديوهات باستخدام Telegram Video Downloader؟"
+  },
+  "faq9Intro": {
+    "message": "يتيح لك Telegram Video Downloader حفظ الوسائط من الدردشات على جهازك المحلي بنقرة واحدة."
+  },
+  "faq9StepsTitle": {
+    "message": "تعليمات خطوة بخطوة:"
+  },
+  "faq9Step1": {
+    "message": "ثبّت الملحق: أضف الأداة إلى متصفحك وتأكد من تثبيتها في شريط الأدوات."
+  },
+  "faq9Step2": {
+    "message": "مسح الفيديوهات: افتح Telegram Web وانقر على أيقونة الملحق لرؤية قائمة بجميع الفيديوهات المتاحة في الصفحة الحالية."
+  },
+  "faq9Step3": {
+    "message": "التنزيل المباشر: بدلاً من ذلك، ابحث عن زر \"Download\" الأخضر الذي يظهر مباشرة فوق الصور والفيديوهات في شريط الدردشة."
+  },
+  "faq9Step4": {
+    "message": "الصور الجماعية: انتقل إلى علامة تبويب \"Images\" في الملحق لمعاينة وتنزيل جميع الصور من الدردشة دفعة واحدة."
+  },
+  "faq9Step5": {
+    "message": "مراقبة التقدم: استخدم علامة تبويب \"Downloads\" لتتبع التقدم المباشر، وحدّث الصفحة لإعادة تعيين الماسح."
+  },
+  "faq9VideoLabel": {
+    "message": "شاهد البرنامج التعليمي الكامل خطوة بخطوة"
+  },
+  "faq10Question": {
+    "message": "كيفية ترجمة الرسائل باستخدام Discord Web Translator؟"
+  },
+  "faq10Intro": {
+    "message": "يساعدك Discord Web Translator على كسر حواجز اللغة في الخوادم والرسائل الخاصة. اتبع هذه الخطوات:"
+  },
+  "faq10StepsTitle": {
+    "message": "تعليمات خطوة بخطوة:"
+  },
+  "faq10Step1": {
+    "message": "ثبّت الملحق: حمّل وثبّت ملحق Discord Translator في متصفح Chrome."
+  },
+  "faq10Step2": {
+    "message": "ترجمة فورية: افتح Discord Web وانقر على أيقونة المترجم على أي رسالة لرؤية النسخة المترجمة فورًا."
+  },
+  "faq10Step3": {
+    "message": "تحديد اللغة: الصق أي نص في الأداة لتحديد لغة المصدر تلقائيًا."
+  },
+  "faq10Step4": {
+    "message": "إرسال رسائل مترجمة: اكتب ردك، اختر لغتك المستهدفة، وسيقوم الأداة بترجمة نصك للدردشة."
+  },
+  "faq10Step5": {
+    "message": "الترجمة التلقائية في الخلفية: فعّل ميزة الترجمة التلقائية للتعامل مع الرسائل الواردة والصادرة تلقائيًا."
+  },
+  "faq10VideoLabel": {
+    "message": "شاهد البرنامج التعليمي الكامل خطوة بخطوة"
+  },
+  "faq11Question": {
+    "message": "كيف أعمل نسخة احتياطية لمحادثات واتساب باستخدام WA Chat Backup؟"
+  },
+  "faq11Intro": {
+    "message": "يتيح لك WA Chat Backup تصدير محادثات WhatsApp Web وحفظها بسهولة حسب عدد الرسائل أو نطاق التاريخ، مع دعم عدة تنسيقات ملفات."
+  },
+  "faq11StepsTitle": {
+    "message": "تعليمات خطوة بخطوة:"
+  },
+  "faq11Step1": {
+    "message": "ثبّت إضافة WA Chat Backup وافتح WhatsApp Web."
+  },
+  "faq11Step2": {
+    "message": "انقر أيقونة الإضافة واختر \"Backup based on\" من القائمة المنسدلة."
+  },
+  "faq11Step3": {
+    "message": "اختر Count of messages أو Date range للنسخة الاحتياطية."
+  },
+  "faq11Step4": {
+    "message": "ابدأ النسخ الاحتياطي وانتظر حتى يتم تصدير محادثاتك."
+  },
+  "faq11Step5": {
+    "message": "انقر \"Download Chats\" لحفظ المحادثات التي تم تصديرها."
+  },
+  "faq11Step6": {
+    "message": "اختر التنسيق المفضل لديك، مثل HTML أو Excel أو CSV أو JSON، لعرض محادثاتك وتخزينها."
+  },
+  "faq11VideoLabel": {
+    "message": "شاهد البرنامج التعليمي الكامل خطوة بخطوة"
+  },
+  "toggleAllPrivacy": {
+    "message": "تبديل جميع ميزات الخصوصية"
+  },
+  "blurIntensity": {
+    "message": "شدة التمويه"
+  },
+  "blurMessages": {
+    "message": "تمويه الرسائل"
+  },
+  "blurLastMessagePreview": {
+    "message": "تمويه معاينة آخر رسالة"
+  },
+  "blurUserGroupNames": {
+    "message": "تمويه أسماء المستخدمين/المجموعات"
+  },
+  "blurProfilePictures": {
+    "message": "تمويه صور الملف الشخصي"
+  },
+  "blurImages": {
+    "message": "تمويه الصور"
+  },
+  "blurMediaGallery": {
+    "message": "تمويه معرض الوسائط"
+  },
+  "blurEntireWhatsapp": {
+    "message": "تمويه واتساب بالكامل"
+  },
+  "review": {
+    "message": "مراجعة"
+  },
+  "extPremiumSender": {
+    "message": "مرسل بريميوم"
+  },
+  "extWADownloader": {
+    "message": "مزيل تحميل مجموعات واتساب"
+  },
+  "extWAFilter": {
+    "message": "فلتر أرقام واتساب"
+  },
+  "extTGBulkSender": {
+    "message": "مرسل رسائل جماعية تيليجرام"
+  },
+  "extWABackup": {
+    "message": "نسخة احتياطية لمحادثات واتساب"
+  },
+  "extWAStatusDownloader": {
+    "message": "مزيل تحميل حالات واتساب"
+  },
+  "extDCTranslator": {
+    "message": "مترجم Discord Web"
+  },
+  "extTGDownloader": {
+    "message": "مزيل تحميل وسائط تيليجرام"
+  },
+  "extTGTranslator": {
+    "message": "مترجم Telegram Web"
+  },
+  "extWATranslator": {
+    "message": "مترجم WhatsApp Web"
+  },
+  "extTGPrivacy": {
+    "message": "خصوصية تيليجرام"
+  },
+  "howToUse": {
+    "message": "كيفية الاستخدام؟"
+  },
+  "support": {
+    "message": "الدعم"
+  },
+  "growOnWA": {
+    "message": "النمو على WA"
+  },
+  "version": {
+    "message": "الإصدار"
+  }
+}

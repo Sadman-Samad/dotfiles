@@ -1,0 +1,398 @@
+{
+  "extName": {
+    "message": "WhatsApp™ Web 隐私扩展"
+  },
+  "extDescription": {
+    "message": "这是一个 WhatsApp™ 的隐私扩展。它会隐藏 WhatsApp™ 网页版的消息、媒体、个人资料图片等，直到您将鼠标悬停在它们上面。控制您的隐私设置并保护您的数据。"
+  },
+  "extTitle": {
+    "message": "WhatsApp Web 隐私扩展"
+  },
+  "settings": {
+    "message": "设置"
+  },
+  "moreTools": {
+    "message": "更多工具"
+  },
+  "faqs": {
+    "message": "常见问题"
+  },
+  "faqsTitle": {
+    "message": "常见问题"
+  },
+  "faqsSubtitle": {
+    "message": "最常见问题的解答。"
+  },
+  "faqDeepDive": {
+    "message": "深入了解："
+  },
+  "faqVideoGuide": {
+    "message": "视频指南："
+  },
+  "faq0Question": {
+    "message": "WhatsApp Web Privacy 工具如何保护我的账户和数据？"
+  },
+  "faq0Answer": {
+    "message": "该工具以隐私为首要原则构建。它完全在客户端（您的浏览器）运行，隐藏屏幕上的消息和联系人姓名，防止旁人窥视，确保您的私人聊天数据不会离开您的计算机。"
+  },
+  "faq1Question": {
+    "message": "使用 WhatsApp Web Privacy 扩展需要付费吗？"
+  },
+  "faq1Answer": {
+    "message": "不需要，完全免费。您可以通过模糊消息、媒体和联系人详情来保护工作区或公共屏幕，无需高级升级或账户注册。"
+  },
+  "faq2Question": {
+    "message": "如何查找并加入 WhatsApp 群组？"
+  },
+  "faq2Intro": {
+    "message": "WA Contact Extractor – Group & Link Finder 功能可帮助您快速发现活跃的 WhatsApp 群组。无需花费数小时搜索链接，只需几次点击即可找到、检测并加入相关 WhatsApp 群组。"
+  },
+  "faq2StepsTitle": {
+    "message": "使用方法（简单步骤）："
+  },
+  "faq2Step1": {
+    "message": "在 Chrome 中安装并固定 WA Contact Extractor。"
+  },
+  "faq2Step2": {
+    "message": "打开任何包含 WhatsApp 群组链接的网页（例如博客或 Google 搜索结果）。"
+  },
+  "faq2Step3": {
+    "message": "启动扩展并打开 Link Finder。"
+  },
+  "faq2Step4": {
+    "message": "点击 \"Find URLs\" 检测页面上的所有群组链接。"
+  },
+  "faq2Step5": {
+    "message": "使用 \"Join Groups\" 立即加入，或使用 \"Copy All\" 保存链接。"
+  },
+  "faq2Link1Label": {
+    "message": "完整指南：如何使用 WhatsApp Groups and Links Finder"
+  },
+  "faq2Link2Label": {
+    "message": "按类别浏览活跃的 WhatsApp 群组链接"
+  },
+  "faq2VideoLabel": {
+    "message": "观看视频教程"
+  },
+  "faq3Question": {
+    "message": "如何使用 WA Contact Extractor 导出联系人？"
+  },
+  "faq3Intro": {
+    "message": "您可以使用 WA Contact Extractor 快速导出 WhatsApp 群组联系人并建立干净的联系人列表。"
+  },
+  "faq3StepsTitle": {
+    "message": "分步说明："
+  },
+  "faq3Step1": {
+    "message": "打开 WhatsApp Web 并确保 WA Contact Extractor 已安装并固定。"
+  },
+  "faq3Step2": {
+    "message": "点击扩展图标并选择要提取的内容（群组、标签、聊天等）。"
+  },
+  "faq3Step3": {
+    "message": "点击 \"Export Contacts\" 开始提取过程。"
+  },
+  "faq3Step4": {
+    "message": "以首选格式（Excel 或 CSV）下载文件。"
+  },
+  "faq3VideoLabel": {
+    "message": "观看视频教程"
+  },
+  "faq4Question": {
+    "message": "如何使用 WA Filter 验证号码？"
+  },
+  "faq4Intro": {
+    "message": "WA Filter 帮助您识别哪些电话号码在 WhatsApp 上处于活跃状态，以便过滤无效联系人并提高营销活动效果。"
+  },
+  "faq4StepsTitle": {
+    "message": "分步说明："
+  },
+  "faq4Step1": {
+    "message": "从 Chrome Web Store 安装 WA Filter 并打开 WhatsApp Web。"
+  },
+  "faq4Step2": {
+    "message": "直接将号码粘贴到工具中或上传 CSV 文件。"
+  },
+  "faq4Step3": {
+    "message": "点击 \"Start Filter\" 开始验证过程。"
+  },
+  "faq4Step4": {
+    "message": "下载显示有效和无效号码明细的报告。"
+  },
+  "faq4VideoLabel": {
+    "message": "观看完整视频指南"
+  },
+  "faq5Question": {
+    "message": "如何使用 Premium Sender 发送批量消息？"
+  },
+  "faq5Intro": {
+    "message": "Premium Sender 允许您大规模发送个性化 WhatsApp 消息，同时保持安全的发送行为以保护您的账户。"
+  },
+  "faq5StepsTitle": {
+    "message": "分步说明："
+  },
+  "faq5Step1": {
+    "message": "安装 Premium Sender 扩展。"
+  },
+  "faq5Step2": {
+    "message": "手动添加联系人或使用 Excel 或 CSV 文件上传。"
+  },
+  "faq5Step3": {
+    "message": "撰写消息并使用个性化字段（如姓名、电子邮件或号码）。"
+  },
+  "faq5Step4": {
+    "message": "如需要，附加文件（图片、PDF、视频等）。"
+  },
+  "faq5Step5": {
+    "message": "设置消息之间的延迟以确保安全的发送间隔。"
+  },
+  "faq5Step6": {
+    "message": "点击 \"Send\" 启动您的活动。"
+  },
+  "faq5VideoLabel": {
+    "message": "观看完整分步教程"
+  },
+  "faq6Question": {
+    "message": "如何使用 WhatsApp Web Translator 翻译消息？"
+  },
+  "faq6Intro": {
+    "message": "WhatsApp Web Translator 可让您将聊天即时翻译成 100 多种语言。"
+  },
+  "faq6StepsTitle": {
+    "message": "分步说明："
+  },
+  "faq6Step1": {
+    "message": "安装扩展：添加到 Chrome 并固定到工具栏以便访问。"
+  },
+  "faq6Step2": {
+    "message": "一键翻译：打开 WhatsApp Web，选择聊天中的文本并点击翻译图标。"
+  },
+  "faq6Step3": {
+    "message": "自动检测：使用检测功能自动识别未知语言。"
+  },
+  "faq6Step4": {
+    "message": "用任何语言回复：输入回复并使用图标在发送前翻译成收件人的语言。"
+  },
+  "faq6Step5": {
+    "message": "自动翻译：开启实时自动翻译功能，在输入时无缝进行后台翻译。"
+  },
+  "faq6VideoLabel": {
+    "message": "观看完整分步教程"
+  },
+  "faq7Question": {
+    "message": "如何使用 Telegram Web Translator 翻译消息？"
+  },
+  "faq7Intro": {
+    "message": "Telegram Web Translator 可在浏览器中提供无缝的实时消息翻译。"
+  },
+  "faq7StepsTitle": {
+    "message": "分步说明："
+  },
+  "faq7Step1": {
+    "message": "安装扩展：从 Chrome Web Store 添加 Lang Translator for Telegram 并固定。"
+  },
+  "faq7Step2": {
+    "message": "翻译收到的消息：打开 Telegram Web，在扩展中选择目标语言并点击消息旁的图标。"
+  },
+  "faq7Step3": {
+    "message": "识别语言：如收到不熟悉语言的消息，请使用 \"Detect Language\" 工具。"
+  },
+  "faq7Step4": {
+    "message": "翻译回复：用母语撰写消息并点击翻译图标转换为收件人的语言。"
+  },
+  "faq7Step5": {
+    "message": "启用自动翻译：打开开关以实时自动翻译聊天。"
+  },
+  "faq7VideoLabel": {
+    "message": "观看完整分步教程"
+  },
+  "faq8Question": {
+    "message": "如何使用 Telegram Bulk Sender 发送批量消息？"
+  },
+  "faq8Intro": {
+    "message": "Telegram Bulk Sender 可让您安全高效地触达大量受众。"
+  },
+  "faq8StepsTitle": {
+    "message": "分步说明："
+  },
+  "faq8Step1": {
+    "message": "安装扩展：添加到 Chrome 并开启以自动跳转到 Telegram Web。"
+  },
+  "faq8Step2": {
+    "message": "添加联系人：手动输入号码（含国家代码）或通过 Excel/CSV 文件上传批量列表。"
+  },
+  "faq8Step3": {
+    "message": "撰写消息：在消息区域输入文本。也可保存为模板供将来使用。"
+  },
+  "faq8Step4": {
+    "message": "附加媒体：最多添加 7 个附件，包括图片、视频或文档。"
+  },
+  "faq8Step5": {
+    "message": "设置时间间隔：配置消息之间的延迟（建议 15–20 秒）以确保安全发送。"
+  },
+  "faq8Step6": {
+    "message": "跟踪效果：发送后使用 \"Reports\" 标签查看送达成功率并下载数据。"
+  },
+  "faq8VideoLabel": {
+    "message": "观看完整分步教程"
+  },
+  "faq9Question": {
+    "message": "如何使用 Telegram Video Downloader 下载视频？"
+  },
+  "faq9Intro": {
+    "message": "Telegram Video Downloader 可一键将聊天中的媒体保存到本地设备。"
+  },
+  "faq9StepsTitle": {
+    "message": "分步说明："
+  },
+  "faq9Step1": {
+    "message": "安装扩展：将工具添加到浏览器并固定到工具栏。"
+  },
+  "faq9Step2": {
+    "message": "扫描视频：打开 Telegram Web 并点击扩展图标查看当前页面所有可用视频。"
+  },
+  "faq9Step3": {
+    "message": "直接下载：在聊天栏的图片和视频上方查找绿色 \"Download\" 按钮。"
+  },
+  "faq9Step4": {
+    "message": "批量图片：切换到扩展中的 \"Images\" 标签以预览并一次下载聊天中的所有图片。"
+  },
+  "faq9Step5": {
+    "message": "监控进度：使用 \"Downloads\" 标签跟踪实时进度，刷新页面以重置扫描器。"
+  },
+  "faq9VideoLabel": {
+    "message": "观看完整分步教程"
+  },
+  "faq10Question": {
+    "message": "如何使用 Discord Web Translator 翻译消息？"
+  },
+  "faq10Intro": {
+    "message": "Discord Web Translator 帮助您突破服务器和私信中的语言障碍。请按以下步骤操作："
+  },
+  "faq10StepsTitle": {
+    "message": "分步说明："
+  },
+  "faq10Step1": {
+    "message": "安装扩展：下载并将 Discord Translator 扩展固定到 Chrome 浏览器。"
+  },
+  "faq10Step2": {
+    "message": "即时翻译：打开 Discord Web 并点击任意消息上的翻译图标。"
+  },
+  "faq10Step3": {
+    "message": "语言识别：将文本粘贴到工具中以自动检测源语言。"
+  },
+  "faq10Step4": {
+    "message": "发送翻译消息：输入回复、选择目标语言，工具将为聊天翻译文本。"
+  },
+  "faq10Step5": {
+    "message": "后台自动翻译：启用 auto-translate 功能以自动处理收发的消息。"
+  },
+  "faq10VideoLabel": {
+    "message": "观看完整分步教程"
+  },
+  "faq11Question": {
+    "message": "如何使用 WA Chat Backup 备份 WhatsApp 聊天记录？"
+  },
+  "faq11Intro": {
+    "message": "WA Chat Backup 可让你按消息数量或日期范围轻松导出并保存 WhatsApp Web 聊天记录，并支持多种文件格式。"
+  },
+  "faq11StepsTitle": {
+    "message": "分步说明："
+  },
+  "faq11Step1": {
+    "message": "安装 WA Chat Backup 扩展程序并打开 WhatsApp Web。"
+  },
+  "faq11Step2": {
+    "message": "点击扩展程序图标，从下拉菜单中选择“Backup based on”。"
+  },
+  "faq11Step3": {
+    "message": "选择 Count of messages 或 Date range 作为备份方式。"
+  },
+  "faq11Step4": {
+    "message": "开始备份，并等待聊天记录导出完成。"
+  },
+  "faq11Step5": {
+    "message": "点击“Download Chats”以保存已导出的对话。"
+  },
+  "faq11Step6": {
+    "message": "选择你偏好的格式，例如 HTML、Excel、CSV 或 JSON，以便查看和存储聊天记录。"
+  },
+  "faq11VideoLabel": {
+    "message": "观看完整分步教程"
+  },
+  "toggleAllPrivacy": {
+    "message": "切换所有隐私功能"
+  },
+  "blurIntensity": {
+    "message": "模糊强度"
+  },
+  "blurMessages": {
+    "message": "模糊消息"
+  },
+  "blurLastMessagePreview": {
+    "message": "模糊最后一条消息预览"
+  },
+  "blurUserGroupNames": {
+    "message": "模糊用户/群组名称"
+  },
+  "blurProfilePictures": {
+    "message": "模糊个人资料图片"
+  },
+  "blurImages": {
+    "message": "模糊图片"
+  },
+  "blurMediaGallery": {
+    "message": "模糊媒体库"
+  },
+  "blurEntireWhatsapp": {
+    "message": "模糊整个 WhatsApp"
+  },
+  "review": {
+    "message": "评价"
+  },
+  "extPremiumSender": {
+    "message": "高级发送者"
+  },
+  "extWADownloader": {
+    "message": "WhatsApp 群组下载器"
+  },
+  "extWAFilter": {
+    "message": "WhatsApp 号码过滤器"
+  },
+  "extTGBulkSender": {
+    "message": "Telegram 批量消息发送者"
+  },
+  "extWABackup": {
+    "message": "WhatsApp 聊天记录备份"
+  },
+  "extWAStatusDownloader": {
+    "message": "WhatsApp 状态下载器"
+  },
+  "extDCTranslator": {
+    "message": "Discord Web 翻译器"
+  },
+  "extTGDownloader": {
+    "message": "Telegram 媒体下载器"
+  },
+  "extTGTranslator": {
+    "message": "Telegram Web 翻译器"
+  },
+  "extWATranslator": {
+    "message": "WhatsApp Web 翻译器"
+  },
+  "extTGPrivacy": {
+    "message": "Telegram 隐私"
+  },
+  "howToUse": {
+    "message": "如何使用？"
+  },
+  "support": {
+    "message": "支持"
+  },
+  "growOnWA": {
+    "message": "在WA上成长"
+  },
+  "version": {
+    "message": "版本"
+  }
+} 

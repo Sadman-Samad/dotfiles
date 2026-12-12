@@ -1,0 +1,398 @@
+{
+  "extName": {
+    "message": "Pribatutasun-luzapena WhatsApp™ web-erako"
+  },
+  "extDescription": {
+    "message": "WhatsApp™ web-erako pribatutasuna. Mezuak, multimedia eta argazkiak ezkutatzen ditu. Kontrolatu pribatutasuna eta babestu datuak."
+  },
+  "extTitle": {
+    "message": "Pribatutasun-luzapena WhatsApp web-erako"
+  },
+  "settings": {
+    "message": "Ezarpenak"
+  },
+  "moreTools": {
+    "message": "Tresna gehiago"
+  },
+  "faqs": {
+    "message": "Ohiko galderak"
+  },
+  "faqsTitle": {
+    "message": "Ohiko galderak"
+  },
+  "faqsSubtitle": {
+    "message": "Gehien egiten diren galderen erantzunak."
+  },
+  "faqDeepDive": {
+    "message": "Azterketa sakona:"
+  },
+  "faqVideoGuide": {
+    "message": "Bideo-gida:"
+  },
+  "faq0Question": {
+    "message": "Nola mantentzen ditu seguru nire kontua eta datuak WhatsApp Web-eko pribatutasun-tresnak?"
+  },
+  "faq0Answer": {
+    "message": "Tresna pribatutasuna lehenesten duen ikuspegiarekin eraiki da. Bezeroaren aldean soilik exekutatzen da (zure nabigatzailean) eta pantailako mezuak eta kontaktuen izenak ezkutatzen dizkie sorbaldatik begiratzen dutenei, zure txat pribatuen datuek inoiz zure ordenagailua utz ez dezaten."
+  },
+  "faq1Question": {
+    "message": "Ordaindu behar al dut WhatsApp Web-eko pribatutasun-luzapena erabiltzeko?"
+  },
+  "faq1Answer": {
+    "message": "Ez, erabat doakoa da. Zure lan-eremua edo pantaila publikoa babes dezakezu mezuak, multimedia eta kontaktuen xehetasunak lausotuz, ordainpeko bertsio-berritzerik edo kontu-erregistrorik gabe."
+  },
+  "faq2Question": {
+    "message": "Nola aurkitu eta batu WhatsApp taldeetara?"
+  },
+  "faq2Intro": {
+    "message": "WA Contact Extractor – Group & Link Finder eginbideak WhatsApp talde aktiboak azkar aurkitzen laguntzen dizu. Estekak bilatzen orduak eman beharrean, tresna honek WhatsApp talde egokiak aurkitu, detektatu eta haietan sartzeko aukera ematen dizu klik gutxi batzuetan."
+  },
+  "faq2StepsTitle": {
+    "message": "Nola funtzionatzen duen (urrats sinpleak):"
+  },
+  "faq2Step1": {
+    "message": "Instalatu eta ainguratu WA Contact Extractor Chrome-n."
+  },
+  "faq2Step2": {
+    "message": "Ireki WhatsApp taldeen estekak dituen edozein web-orri (adib., blogak edo Google-ren bilaketa-emaitzak)."
+  },
+  "faq2Step3": {
+    "message": "Abiarazi luzapena eta ireki Link Finder."
+  },
+  "faq2Step4": {
+    "message": "Egin klik \"Aurkitu estekak\" aukeran orriko talde-esteka guztiak detektatzeko."
+  },
+  "faq2Step5": {
+    "message": "Erabili \"Batu taldeetara\" berehala sartzeko edo \"Kopiatu dena\" estekak gordetzeko."
+  },
+  "faq2Link1Label": {
+    "message": "Gida osoa: nola erabili WhatsApp-eko taldeen eta esteken bilatzailea"
+  },
+  "faq2Link2Label": {
+    "message": "Arakatu WhatsApp talde-esteka aktiboak kategoriaren arabera"
+  },
+  "faq2VideoLabel": {
+    "message": "Ikusi bideo-ikasgaia"
+  },
+  "faq3Question": {
+    "message": "Nola esportatu kontaktuak WA Contact Extractor erabiliz?"
+  },
+  "faq3Intro": {
+    "message": "WhatsApp taldeetako kontaktuak azkar esportatu eta kontaktu-zerrenda garbiak sor ditzakezu WA Contact Extractor erabiliz."
+  },
+  "faq3StepsTitle": {
+    "message": "Urratsez urratseko argibideak:"
+  },
+  "faq3Step1": {
+    "message": "Ireki WhatsApp Web eta ziurtatu WA Contact Extractor instalatuta eta ainguratuta dagoela."
+  },
+  "faq3Step2": {
+    "message": "Egin klik luzapenaren ikonoan eta aukeratu zer atera nahi duzun (taldeak, etiketak, txatak, etab.)."
+  },
+  "faq3Step3": {
+    "message": "Egin klik \"Esportatu kontaktuak\" erauzketa-prozesua hasteko."
+  },
+  "faq3Step4": {
+    "message": "Deskargatu fitxategia nahiago duzun formatuan (Excel edo CSV)."
+  },
+  "faq3VideoLabel": {
+    "message": "Ikusi bideo-ikasgaia"
+  },
+  "faq4Question": {
+    "message": "Nola egiaztatu zenbakiak WA Filter erabiliz?"
+  },
+  "faq4Intro": {
+    "message": "WA Filter-ek zein telefono-zenbaki dauden aktibo WhatsApp-en identifikatzen laguntzen dizu, kontaktu baliogabeak baztertzeko eta zure marketin-kanpainaren errendimendua hobetzeko."
+  },
+  "faq4StepsTitle": {
+    "message": "Urratsez urratseko argibideak:"
+  },
+  "faq4Step1": {
+    "message": "Instalatu WA Filter Chrome Web Store-tik eta ireki WhatsApp Web."
+  },
+  "faq4Step2": {
+    "message": "Itsatsi zenbakiak zuzenean tresnan edo kargatu CSV fitxategi bat."
+  },
+  "faq4Step3": {
+    "message": "Egin klik \"Hasi iragazkia\" egiaztapen-prozesua hasteko."
+  },
+  "faq4Step4": {
+    "message": "Deskargatu zenbaki baliodunen eta baliogabeen banaketa erakusten duen txostena."
+  },
+  "faq4VideoLabel": {
+    "message": "Ikusi bideo-gida osoa"
+  },
+  "faq5Question": {
+    "message": "Nola bidali mezu masiboak Premium Sender erabiliz?"
+  },
+  "faq5Intro": {
+    "message": "Premium Sender-ek WhatsApp mezu pertsonalizatuak eskala handian bidaltzeko aukera ematen dizu, kontua babesteko bidalketa-jokabide seguruak mantenduz."
+  },
+  "faq5StepsTitle": {
+    "message": "Urratsez urratseko argibideak:"
+  },
+  "faq5Step1": {
+    "message": "Instalatu Premium Sender luzapena."
+  },
+  "faq5Step2": {
+    "message": "Gehitu kontaktuak eskuz edo kargatu Excel edo CSV fitxategi baten bidez."
+  },
+  "faq5Step3": {
+    "message": "Idatzi mezua eta erabili pertsonalizazio-eremuak (hala nola izena, helbide elektronikoa edo zenbakia)."
+  },
+  "faq5Step4": {
+    "message": "Erantsi fitxategiak behar izanez gero (irudiak, PDF-ak, bideoak, etab.)."
+  },
+  "faq5Step5": {
+    "message": "Ezarri atzerapen bat mezuen artean, bidalketa-tarte seguruak bermatzeko."
+  },
+  "faq5Step6": {
+    "message": "Egin klik \"Bidali\" zure kanpaina abiarazteko."
+  },
+  "faq5VideoLabel": {
+    "message": "Ikusi urratsez urratseko ikasgai osoa"
+  },
+  "faq6Question": {
+    "message": "Nola itzuli mezuak WhatsApp Web-eko itzultzailea erabiliz?"
+  },
+  "faq6Intro": {
+    "message": "WhatsApp Web-eko itzultzaileak zure txatak berehala 100 hizkuntza baino gehiagotara itzultzeko aukera ematen dizu."
+  },
+  "faq6StepsTitle": {
+    "message": "Urratsez urratseko argibideak:"
+  },
+  "faq6Step1": {
+    "message": "Instalatu luzapena: gehitu Chrome-n eta ainguratu tresna-barran erraz sartzeko."
+  },
+  "faq6Step2": {
+    "message": "Klik bakarreko itzulpena: ireki WhatsApp Web, hautatu txat bateko edozein testu eta egin klik itzultzailearen ikonoan aukeratutako hizkuntzan ikusteko."
+  },
+  "faq6Step3": {
+    "message": "Detekzio automatikoa: erabili detekzio-eginbidea hizkuntza ezezagunak automatikoki identifikatzeko."
+  },
+  "faq6Step4": {
+    "message": "Erantzun edozein hizkuntzatan: idatzi erantzuna eta erabili ikonoa hartzailearen hizkuntzara itzultzeko bidali aurretik."
+  },
+  "faq6Step5": {
+    "message": "Autoitzulpena: aktibatu denbora errealeko autoitzulpen-eginbidea, idatzi ahala atzeko planoko itzulpenak erraz kudeatzeko."
+  },
+  "faq6VideoLabel": {
+    "message": "Ikusi urratsez urratseko ikasgai osoa"
+  },
+  "faq7Question": {
+    "message": "Nola itzuli mezuak Telegram Web-eko itzultzailea erabiliz?"
+  },
+  "faq7Intro": {
+    "message": "Telegram Web-eko itzultzaileak mezuen itzulpen arina eta denbora errealekoa eskaintzen du zuzenean zure nabigatzailean."
+  },
+  "faq7StepsTitle": {
+    "message": "Urratsez urratseko argibideak:"
+  },
+  "faq7Step1": {
+    "message": "Instalatu luzapena: gehitu Lang Translator for Telegram Chrome Web Store-tik eta ainguratu."
+  },
+  "faq7Step2": {
+    "message": "Itzuli sarrerako mezuak: ireki Telegram Web, aukeratu helburuko hizkuntza luzapenean eta egin klik edozein mezuren ondoko ikonoan hura itzultzeko."
+  },
+  "faq7Step3": {
+    "message": "Identifikatu hizkuntzak: erabili \"Detektatu hizkuntza\" tresna hizkuntza ezezagun bateko mezua jasotzen baduzu."
+  },
+  "faq7Step4": {
+    "message": "Itzuli erantzunak: idatzi mezua zure ama-hizkuntzan eta egin klik itzultzailearen ikonoan hartzailearen hizkuntzara bihurtzeko."
+  },
+  "faq7Step5": {
+    "message": "Gaitu autoitzulpena: aktibatu etengailua zure txatak denbora errealean automatikoki itzul daitezen."
+  },
+  "faq7VideoLabel": {
+    "message": "Ikusi urratsez urratseko ikasgai osoa"
+  },
+  "faq8Question": {
+    "message": "Nola bidali mezu masiboak Telegram-eko bidaltzaile masiboa erabiliz?"
+  },
+  "faq8Intro": {
+    "message": "Telegram-eko bidaltzaile masiboak audientzia handi batera iristeko aukera ematen dizu modu seguru eta eraginkorrean."
+  },
+  "faq8StepsTitle": {
+    "message": "Urratsez urratseko argibideak:"
+  },
+  "faq8Step1": {
+    "message": "Instalatu luzapena: gehitu Chrome-n eta aktibatu Telegram Web-era automatikoki birbideratzeko."
+  },
+  "faq8Step2": {
+    "message": "Gehitu kontaktuak: idatzi zenbakiak eskuz (herrialde-kodeekin) edo kargatu zerrenda masibo bat Excel/CSV fitxategi baten bidez."
+  },
+  "faq8Step3": {
+    "message": "Idatzi mezua: idatzi testua mezu-eremuan. Etorkizunean erabiltzeko txantiloi gisa ere gorde ditzakezu."
+  },
+  "faq8Step4": {
+    "message": "Erantsi multimedia: gehitu gehienez 7 eranskin, irudiak, bideoak edo dokumentuak barne."
+  },
+  "faq8Step5": {
+    "message": "Ezarri denbora-tartea: konfiguratu atzerapen bat (15–20 segundo gomendatzen da) mezuen artean, entrega segurua bermatzeko."
+  },
+  "faq8Step6": {
+    "message": "Jarraitu errendimendua: bidali ondoren, erabili \"Txostenak\" fitxa entregaren arrakasta-tasak ikusteko eta zure datuak deskargatzeko."
+  },
+  "faq8VideoLabel": {
+    "message": "Ikusi urratsez urratseko ikasgai osoa"
+  },
+  "faq9Question": {
+    "message": "Nola deskargatu bideoak Telegram-eko bideo-deskargatzailea erabiliz?"
+  },
+  "faq9Intro": {
+    "message": "Telegram-eko bideo-deskargatzaileak txatetako multimedia zure gailuan klik bakarrean gordetzeko aukera ematen dizu."
+  },
+  "faq9StepsTitle": {
+    "message": "Urratsez urratseko argibideak:"
+  },
+  "faq9Step1": {
+    "message": "Instalatu luzapena: gehitu tresna nabigatzailean eta ziurtatu tresna-barran ainguratuta dagoela."
+  },
+  "faq9Step2": {
+    "message": "Eskaneatu bideoak: ireki Telegram Web eta egin klik luzapenaren ikonoan uneko orriko bideo erabilgarri guztien zerrenda ikusteko."
+  },
+  "faq9Step3": {
+    "message": "Zuzeneko deskarga: bestela, bilatu irudi eta bideoen gainean zuzenean agertzen den \"Deskargatu\" botoi berdea txat-barran."
+  },
+  "faq9Step4": {
+    "message": "Irudi masiboak: joan luzapeneko \"Irudiak\" fitxara txat bateko irudi guztiak aurreikusteko eta aldi berean deskargatzeko."
+  },
+  "faq9Step5": {
+    "message": "Jarraitu aurrerapena: erabili \"Deskargak\" fitxa zuzeneko aurrerapena jarraitzeko, eta freskatu orria eskanerra berrezartzeko."
+  },
+  "faq9VideoLabel": {
+    "message": "Ikusi urratsez urratseko ikasgai osoa"
+  },
+  "faq10Question": {
+    "message": "Nola itzuli mezuak Discord Web-eko itzultzailea erabiliz?"
+  },
+  "faq10Intro": {
+    "message": "Discord Web-eko itzultzaileak zerbitzarietako eta mezu zuzenetako hizkuntza-oztopoak hausten laguntzen dizu. Jarraitu urrats hauek:"
+  },
+  "faq10StepsTitle": {
+    "message": "Urratsez urratseko argibideak:"
+  },
+  "faq10Step1": {
+    "message": "Instalatu luzapena: deskargatu eta ainguratu Discord-eko itzultzaile-luzapena zure Chrome nabigatzailean."
+  },
+  "faq10Step2": {
+    "message": "Berehalako itzulpena: ireki Discord Web eta egin klik edozein mezutako itzultzaile-ikonoan itzulitako bertsioa berehala ikusteko."
+  },
+  "faq10Step3": {
+    "message": "Hizkuntzaren identifikazioa: itsatsi edozein testu tresnan jatorrizko hizkuntza automatikoki detektatzeko."
+  },
+  "faq10Step4": {
+    "message": "Bidali itzulitako mezuak: idatzi erantzuna, hautatu helburuko hizkuntza eta tresnak testua txaterako itzuliko du."
+  },
+  "faq10Step5": {
+    "message": "Atzeko planoko autoitzulpena: gaitu autoitzulpen-eginbidea sarrerako eta irteerako mezuak automatikoki kudeatzeko."
+  },
+  "faq10VideoLabel": {
+    "message": "Ikusi urratsez urratseko ikasgai osoa"
+  },
+  "faq11Question": {
+    "message": "Nola egin WhatsApp txaten babeskopia WA Chat Backup erabiliz?"
+  },
+  "faq11Intro": {
+    "message": "WA Chat Backup-ek WhatsApp Web-eko txatak erraz esportatu eta gordetzeko aukera ematen dizu, mezu kopuruaren edo data-tartearen arabera, hainbat fitxategi-formaturen euskarriarekin."
+  },
+  "faq11StepsTitle": {
+    "message": "Urratsez urratseko argibideak:"
+  },
+  "faq11Step1": {
+    "message": "Instalatu WA Chat Backup luzapena eta ireki WhatsApp Web."
+  },
+  "faq11Step2": {
+    "message": "Egin klik luzapenaren ikonoan eta hautatu \"Babeskopiaren oinarria\" goitibeherako menuan."
+  },
+  "faq11Step3": {
+    "message": "Aukeratu mezu kopurua edo data-tartea babeskopiarako."
+  },
+  "faq11Step4": {
+    "message": "Hasi babeskopia eta itxaron txatak esportatu arte."
+  },
+  "faq11Step5": {
+    "message": "Egin klik \"Deskargatu txatak\" esportatutako elkarrizketak gordetzeko."
+  },
+  "faq11Step6": {
+    "message": "Aukeratu nahiago duzun formatua, hala nola HTML, Excel, CSV edo JSON, txatak ikusi eta gordetzeko."
+  },
+  "faq11VideoLabel": {
+    "message": "Ikusi hemen urratsez urratseko ikasgai osoa"
+  },
+  "toggleAllPrivacy": {
+    "message": "Txandakatu pribatutasun guztia"
+  },
+  "blurIntensity": {
+    "message": "Lausotze-intentsitatea"
+  },
+  "blurMessages": {
+    "message": "Lausotu mezuak"
+  },
+  "blurLastMessagePreview": {
+    "message": "Lausotu azken mezuaren aurrebista"
+  },
+  "blurUserGroupNames": {
+    "message": "Lausotu erabiltzaile/taldeen izenak"
+  },
+  "blurProfilePictures": {
+    "message": "Lausotu profileko argazkiak"
+  },
+  "blurImages": {
+    "message": "Lausotu irudiak"
+  },
+  "blurMediaGallery": {
+    "message": "Lausotu multimedia-galeria"
+  },
+  "blurEntireWhatsapp": {
+    "message": "Lausotu WhatsApp osoa"
+  },
+  "review": {
+    "message": "Iritzia"
+  },
+  "extPremiumSender": {
+    "message": "Premium Sender WhatsApp-erako"
+  },
+  "extWADownloader": {
+    "message": "WhatsApp-eko multimedia-deskargatzailea"
+  },
+  "extWAFilter": {
+    "message": "WhatsApp-eko iragazkia"
+  },
+  "extTGBulkSender": {
+    "message": "Telegram-eko bidaltzaile masiboa"
+  },
+  "extWABackup": {
+    "message": "WhatsApp-eko txaten babeskopia"
+  },
+  "extWAStatusDownloader": {
+    "message": "WhatsApp-eko egoeren deskargatzailea"
+  },
+  "extDCTranslator": {
+    "message": "Discord Web-eko itzultzailea"
+  },
+  "extTGDownloader": {
+    "message": "Telegram-eko multimedia-deskargatzailea"
+  },
+  "extTGTranslator": {
+    "message": "Telegram Web-eko itzultzailea"
+  },
+  "extWATranslator": {
+    "message": "WhatsApp Web-eko itzultzailea"
+  },
+  "extTGPrivacy": {
+    "message": "Pribatutasun-luzapena Telegram-erako"
+  },
+  "howToUse": {
+    "message": "Nola erabili?"
+  },
+  "support": {
+    "message": "Laguntza"
+  },
+  "growOnWA": {
+    "message": "Hazi WA-n"
+  },
+  "version": {
+    "message": "Bertsioa"
+  }
+}

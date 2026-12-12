@@ -1,0 +1,398 @@
+{
+  "extName": {
+    "message": "WhatsApp™ Web গোপনীয়তা এক্সটেনশন"
+  },
+  "extDescription": {
+    "message": "এটি WhatsApp™ এর জন্য একটি গোপনীয়তা এক্সটেনশন। আপনার WhatsApp™ ওয়েব বার্তা, মিডিয়া, প্রোফাইল ছবি ইত্যাদি লুকিয়ে রাখে যতক্ষণ না আপনি এগুলির উপর হোভার করেন। আপনার গোপনীয়তা সেটিংস নিয়ন্ত্রণ করুন এবং আপনার ডেটা রক্ষা করুন।"
+  },
+  "extTitle": {
+    "message": "WhatsApp Web গোপনীয়তা এক্সটেনশন"
+  },
+  "settings": {
+    "message": "সেটিংস"
+  },
+  "moreTools": {
+    "message": "আরও টুলস"
+  },
+  "faqs": {
+    "message": "FAQ"
+  },
+  "faqsTitle": {
+    "message": "FAQ"
+  },
+  "faqsSubtitle": {
+    "message": "সবচেয়ে বেশি জিজ্ঞাসিত প্রশ্নগুলির উত্তর।"
+  },
+  "faqDeepDive": {
+    "message": "গভীর বিশ্লেষণ:"
+  },
+  "faqVideoGuide": {
+    "message": "ভিডিও গাইড:"
+  },
+  "faq0Question": {
+    "message": "WhatsApp Web Privacy টুল কীভাবে আমার অ্যাকাউন্ট ও ডেটা নিরাপদ রাখে?"
+  },
+  "faq0Answer": {
+    "message": "এই টুলটি প্রাইভেসি-প্রথম পদ্ধতিতে তৈরি। এটি সম্পূর্ণ ক্লায়েন্ট-সাইডে (আপনার ব্রাউজার) চলে, স্ক্রিনে আপনার বার্তা ও যোগাযোগের নাম অন্যদের থেকে লুকিয়ে রাখে, যাতে আপনার ব্যক্তিগত চ্যাট ডেটা কখনো কম্পিউটার ছাড়ে না।"
+  },
+  "faq1Question": {
+    "message": "WhatsApp Web Privacy এক্সটেনশন ব্যবহার করতে কি পেমেন্ট করতে হবে?"
+  },
+  "faq1Answer": {
+    "message": "না, এটি সম্পূর্ণ বিনামূল্যে। প্রিমিয়াম আপগ্রেড বা অ্যাকাউন্ট রেজিস্ট্রেশন ছাড়াই বার্তা, মিডিয়া ও যোগাযোগের বিবরণ ব্লার করে আপনি কর্মক্ষেত্র বা পাবলিক স্ক্রিন রক্ষা করতে পারেন।"
+  },
+  "faq2Question": {
+    "message": "WhatsApp গ্রুপ কীভাবে খুঁজে পাবেন ও যোগ দেবেন?"
+  },
+  "faq2Intro": {
+    "message": "WA Contact Extractor – Group & Link Finder ফিচারটি সক্রিয় WhatsApp গ্রুপ দ্রুত খুঁজে পেতে সাহায্য করে। লিংক খুঁজতে ঘণ্টার পর ঘণ্টা নয়, কয়েক ক্লিকে প্রাসঙ্গিক WhatsApp গ্রুপ খুঁজে, শনাক্ত ও যোগ দিতে পারবেন।"
+  },
+  "faq2StepsTitle": {
+    "message": "কীভাবে কাজ করে (সহজ ধাপ):"
+  },
+  "faq2Step1": {
+    "message": "Chrome-এ WA Contact Extractor ইনস্টল করুন ও পিন করুন।"
+  },
+  "faq2Step2": {
+    "message": "WhatsApp গ্রুপ লিংক থাকা যেকোনো ওয়েবপেজ খুলুন (যেমন ব্লগ বা Google সার্চ ফলাফল)।"
+  },
+  "faq2Step3": {
+    "message": "এক্সটেনশন চালু করুন ও Link Finder খুলুন।"
+  },
+  "faq2Step4": {
+    "message": "পৃষ্ঠায় সব গ্রুপ লিংক শনাক্ত করতে \"Find URLs\"-এ ক্লিক করুন।"
+  },
+  "faq2Step5": {
+    "message": "তৎক্ষণাৎ যোগ দিতে \"Join Groups\" বা লিংক সংরক্ষণে \"Copy All\" ব্যবহার করুন।"
+  },
+  "faq2Link1Label": {
+    "message": "সম্পূর্ণ গাইড: WhatsApp Groups and Links Finder কীভাবে ব্যবহার করবেন"
+  },
+  "faq2Link2Label": {
+    "message": "বিভাগ অনুযায়ী সক্রিয় WhatsApp গ্রুপ লিংক ব্রাউজ করুন"
+  },
+  "faq2VideoLabel": {
+    "message": "ভিডিও টিউটোরিয়াল দেখুন"
+  },
+  "faq3Question": {
+    "message": "WA Contact Extractor দিয়ে যোগাযোগ কীভাবে এক্সপোর্ট করবেন?"
+  },
+  "faq3Intro": {
+    "message": "WA Contact Extractor দিয়ে দ্রুত WhatsApp গ্রুপ যোগাযোগ এক্সপোর্ট করে পরিষ্কার যোগাযোগ তালিকা তৈরি করতে পারেন।"
+  },
+  "faq3StepsTitle": {
+    "message": "ধাপে ধাপে নির্দেশনা:"
+  },
+  "faq3Step1": {
+    "message": "WhatsApp Web খুলুন ও WA Contact Extractor ইনস্টল ও পিন করা আছে কিনা নিশ্চিত করুন।"
+  },
+  "faq3Step2": {
+    "message": "এক্সটেনশন আইকনে ক্লিক করে কী এক্সট্র্যাক্ট করবেন বেছে নিন (গ্রুপ, লেবেল, চ্যাট ইত্যাদি)।"
+  },
+  "faq3Step3": {
+    "message": "এক্সট্র্যাকশন শুরু করতে \"Export Contacts\"-এ ক্লিক করুন।"
+  },
+  "faq3Step4": {
+    "message": "পছন্দের ফরম্যাটে (Excel বা CSV) ফাইল ডাউনলোড করুন।"
+  },
+  "faq3VideoLabel": {
+    "message": "ভিডিও টিউটোরিয়াল দেখুন"
+  },
+  "faq4Question": {
+    "message": "WA Filter দিয়ে নম্বর কীভাবে যাচাই করবেন?"
+  },
+  "faq4Intro": {
+    "message": "WA Filter WhatsApp-এ কোন ফোন নম্বর সক্রিয় তা শনাক্ত করতে সাহায্য করে, যাতে অবৈধ যোগাযোগ ফিল্টার করে মার্কেটিং ক্যাম্পেইনের কার্যকারিতা বাড়াতে পারেন।"
+  },
+  "faq4StepsTitle": {
+    "message": "ধাপে ধাপে নির্দেশনা:"
+  },
+  "faq4Step1": {
+    "message": "Chrome Web Store থেকে WA Filter ইনস্টল করুন ও WhatsApp Web খুলুন।"
+  },
+  "faq4Step2": {
+    "message": "নম্বর সরাসরি টুলে পেস্ট করুন বা CSV ফাইল আপলোড করুন।"
+  },
+  "faq4Step3": {
+    "message": "যাচাই প্রক্রিয়া শুরু করতে \"Start Filter\"-এ ক্লিক করুন।"
+  },
+  "faq4Step4": {
+    "message": "বৈধ ও অবৈধ নম্বরের বিবরণসহ রিপোর্ট ডাউনলোড করুন।"
+  },
+  "faq4VideoLabel": {
+    "message": "সম্পূর্ণ ভিডিও গাইড দেখুন"
+  },
+  "faq5Question": {
+    "message": "Premium Sender দিয়ে বাল্ক বার্তা কীভাবে পাঠাবেন?"
+  },
+  "faq5Intro": {
+    "message": "Premium Sender আপনার অ্যাকাউন্ট রক্ষায় নিরাপদ পাঠানোর আচরণ বজায় রেখে বড় আকারে ব্যক্তিগতকৃত WhatsApp বার্তা পাঠাতে দেয়।"
+  },
+  "faq5StepsTitle": {
+    "message": "ধাপে ধাপে নির্দেশনা:"
+  },
+  "faq5Step1": {
+    "message": "Premium Sender এক্সটেনশন ইনস্টল করুন।"
+  },
+  "faq5Step2": {
+    "message": "ম্যানুয়ালি যোগাযোগ যোগ করুন বা Excel/CSV ফাইলে আপলোড করুন।"
+  },
+  "faq5Step3": {
+    "message": "বার্তা লিখুন ও ব্যক্তিগতকরণ ফিল্ড (নাম, ইমেইল, নম্বর) ব্যবহার করুন।"
+  },
+  "faq5Step4": {
+    "message": "প্রয়োজনে ফাইল সংযুক্ত করুন (ছবি, PDF, ভিডিও ইত্যাদি)।"
+  },
+  "faq5Step5": {
+    "message": "নিরাপদ ডেলিভারির জন্য বার্তার মধ্যে বিলম্ব সেট করুন।"
+  },
+  "faq5Step6": {
+    "message": "ক্যাম্পেইন শুরু করতে \"Send\"-এ ক্লিক করুন।"
+  },
+  "faq5VideoLabel": {
+    "message": "সম্পূর্ণ ধাপে ধাপে টিউটোরিয়াল দেখুন"
+  },
+  "faq6Question": {
+    "message": "WhatsApp Web Translator দিয়ে বার্তা কীভাবে অনুবাদ করবেন?"
+  },
+  "faq6Intro": {
+    "message": "WhatsApp Web Translator 100+ ভাষায় তাৎক্ষণিকভাবে চ্যাট অনুবাদ করতে দেয়।"
+  },
+  "faq6StepsTitle": {
+    "message": "ধাপে ধাপে নির্দেশনা:"
+  },
+  "faq6Step1": {
+    "message": "এক্সটেনশন ইনস্টল করুন: Chrome-এ যোগ করুন ও সহজ অ্যাক্সেসের জন্য টুলবারে পিন করুন।"
+  },
+  "faq6Step2": {
+    "message": "এক-ক্লিক অনুবাদ: WhatsApp Web খুলুন, চ্যাটে টেক্সট নির্বাচন করুন ও নির্বাচিত ভাষায় দেখতে অনুবাদক আইকনে ক্লিক করুন।"
+  },
+  "faq6Step3": {
+    "message": "স্বয়ংক্রিয় শনাক্তকরণ: অজানা ভাষা স্বয়ংক্রিয়ভাবে শনাক্ত করতে ডিটেকশন ফিচার ব্যবহার করুন।"
+  },
+  "faq6Step4": {
+    "message": "যেকোনো ভাষায় উত্তর: উত্তর লিখুন ও পাঠানোর আগে প্রাপকের ভাষায় অনুবাদ করতে আইকন ব্যবহার করুন।"
+  },
+  "faq6Step5": {
+    "message": "Auto-Translate: টাইপ করার সময় ব্যাকগ্রাউন্ডে অনুবাদের জন্য রিয়েল-টাইম অটো-ট্রান্সলেট চালু করুন।"
+  },
+  "faq6VideoLabel": {
+    "message": "সম্পূর্ণ ধাপে ধাপে টিউটোরিয়াল দেখুন"
+  },
+  "faq7Question": {
+    "message": "Telegram Web Translator দিয়ে বার্তা কীভাবে অনুবাদ করবেন?"
+  },
+  "faq7Intro": {
+    "message": "Telegram Web Translator ব্রাউজারে সরাসরি নিরবচ্ছিন্ন রিয়েল-টাইম বার্তা অনুবাদ দেয়।"
+  },
+  "faq7StepsTitle": {
+    "message": "ধাপে ধাপে নির্দেশনা:"
+  },
+  "faq7Step1": {
+    "message": "এক্সটেনশন ইনস্টল করুন: Chrome Web Store থেকে Lang Translator for Telegram যোগ করুন ও পিন করুন।"
+  },
+  "faq7Step2": {
+    "message": "ইনকামিং বার্তা অনুবাদ: Telegram Web খুলুন, এক্সটেনশনে লক্ষ্য ভাষা বেছে নিন ও যেকোনো বার্তার পাশে আইকনে ক্লিক করে অনুবাদ করুন।"
+  },
+  "faq7Step3": {
+    "message": "ভাষা শনাক্ত: অপরিচিত ভাষায় বার্তা পেলে \"Detect Language\" টুল ব্যবহার করুন।"
+  },
+  "faq7Step4": {
+    "message": "উত্তর অনুবাদ: মাতৃভাষায় বার্তা লিখুন ও প্রাপকের ভাষায় রূপান্তর করতে অনুবাদক আইকনে ক্লিক করুন।"
+  },
+  "faq7Step5": {
+    "message": "Auto-Translate চালু করুন: রিয়েল-টাইমে চ্যাট স্বয়ংক্রিয় অনুবাদের জন্য টগল সক্রিয় করুন।"
+  },
+  "faq7VideoLabel": {
+    "message": "সম্পূর্ণ ধাপে ধাপে টিউটোরিয়াল দেখুন"
+  },
+  "faq8Question": {
+    "message": "Telegram Bulk Sender দিয়ে বাল্ক বার্তা কীভাবে পাঠাবেন?"
+  },
+  "faq8Intro": {
+    "message": "Telegram Bulk Sender নিরাপদ ও দক্ষভাবে বড় দর্শকদের কাছে পৌঁছাতে দেয়।"
+  },
+  "faq8StepsTitle": {
+    "message": "ধাপে ধাপে নির্দেশনা:"
+  },
+  "faq8Step1": {
+    "message": "এক্সটেনশন ইনস্টল করুন: Chrome-এ যোগ করুন ও Telegram Web-এ স্বয়ংক্রিয় রিডাইরেক্টের জন্য টগল করুন।"
+  },
+  "faq8Step2": {
+    "message": "যোগাযোগ যোগ: নম্বর ম্যানুয়ালি লিখুন (দেশ কোডসহ) বা Excel/CSV ফাইলে বাল্ক তালিকা আপলোড করুন।"
+  },
+  "faq8Step3": {
+    "message": "বার্তা রচনা: মেসেজ এলাকায় টেক্সট লিখুন। ভবিষ্যতে ব্যবহারের জন্য টেমপ্লেট হিসেবেও সংরক্ষণ করতে পারেন।"
+  },
+  "faq8Step4": {
+    "message": "মিডিয়া সংযুক্ত: ছবি, ভিডিও, ডকুমেন্টসহ সর্বোচ্চ 7টি অ্যাটাচমেন্ট যোগ করুন।"
+  },
+  "faq8Step5": {
+    "message": "সময় ব্যবধান সেট: নিরাপদ ডেলিভারির জন্য বার্তার মধ্যে বিলম্ব (15–20 সেকেন্ড সুপারিশ) কনফিগার করুন।"
+  },
+  "faq8Step6": {
+    "message": "কার্যকারিতা ট্র্যাক: পাঠানোর পর \"Reports\" ট্যাবে ডেলিভারি সফলতার অনুপাত দেখুন ও ডেটা ডাউনলোড করুন।"
+  },
+  "faq8VideoLabel": {
+    "message": "সম্পূর্ণ ধাপে ধাপে টিউটোরিয়াল দেখুন"
+  },
+  "faq9Question": {
+    "message": "Telegram Video Downloader দিয়ে ভিডিও কীভাবে ডাউনলোড করবেন?"
+  },
+  "faq9Intro": {
+    "message": "Telegram Video Downloader এক ক্লিকে চ্যাট থেকে মিডিয়া লোকাল ডিভাইসে সংরক্ষণ করতে দেয়।"
+  },
+  "faq9StepsTitle": {
+    "message": "ধাপে ধাপে নির্দেশনা:"
+  },
+  "faq9Step1": {
+    "message": "এক্সটেনশন ইনস্টল করুন: ব্রাউজারে টুল যোগ করুন ও টুলবারে পিন করা আছে নিশ্চিত করুন।"
+  },
+  "faq9Step2": {
+    "message": "ভিডিও স্ক্যান: Telegram Web খুলুন ও বর্তমান পৃষ্ঠার সব উপলব্ধ ভিডিওর তালিকা দেখতে এক্সটেনশন আইকনে ক্লিক করুন।"
+  },
+  "faq9Step3": {
+    "message": "সরাসরি ডাউনলোড: বিকল্পভাবে চ্যাট বারে ছবি ও ভিডিওর উপর সরাসরি দেখা সবুজ \"Download\" বোতাম খুঁজুন।"
+  },
+  "faq9Step4": {
+    "message": "বাল্ক ছবি: এক্সটেনশনে \"Images\" ট্যাবে যান, একটি চ্যাটের সব ছবি একসাথে প্রিভিউ ও ডাউনলোড করুন।"
+  },
+  "faq9Step5": {
+    "message": "অগ্রগতি মনিটর: লাইভ অগ্রগতি ট্র্যাক করতে \"Downloads\" ট্যাব ব্যবহার করুন, স্ক্যানার রিসেট করতে পৃষ্ঠা রিফ্রেশ করুন।"
+  },
+  "faq9VideoLabel": {
+    "message": "সম্পূর্ণ ধাপে ধাপে টিউটোরিয়াল দেখুন"
+  },
+  "faq10Question": {
+    "message": "Discord Web Translator দিয়ে বার্তা কীভাবে অনুবাদ করবেন?"
+  },
+  "faq10Intro": {
+    "message": "Discord Web Translator সার্ভার ও DM-এ ভাষার বাধা ভাঙতে সাহায্য করে। এই ধাপগুলো অনুসরণ করুন:"
+  },
+  "faq10StepsTitle": {
+    "message": "ধাপে ধাপে নির্দেশনা:"
+  },
+  "faq10Step1": {
+    "message": "এক্সটেনশন ইনস্টল করুন: Chrome ব্রাউজারে Discord Translator এক্সটেনশন ডাউনলোড ও পিন করুন।"
+  },
+  "faq10Step2": {
+    "message": "তাৎক্ষণিক অনুবাদ: Discord Web খুলুন ও যেকোনো বার্তায় অনুবাদক আইকনে ক্লিক করে অনুবাদিত সংস্করণ তৎক্ষণাৎ দেখুন।"
+  },
+  "faq10Step3": {
+    "message": "ভাষা শনাক্তকরণ: উৎস ভাষা স্বয়ংক্রিয় শনাক্ত করতে টুলে যেকোনো টেক্সট পেস্ট করুন।"
+  },
+  "faq10Step4": {
+    "message": "অনুবাদিত বার্তা পাঠান: উত্তর লিখুন, লক্ষ্য ভাষা বেছে নিন, টুল চ্যাটের জন্য টেক্সট অনুবাদ করবে।"
+  },
+  "faq10Step5": {
+    "message": "ব্যাকগ্রাউন্ড অটো-অনুবাদ: ইনকামিং ও আউটগোয়িং বার্তা স্বয়ংক্রিয়ভাবে পরিচালনার জন্য অটো-ট্রান্সলেট চালু করুন।"
+  },
+  "faq10VideoLabel": {
+    "message": "সম্পূর্ণ ধাপে ধাপে টিউটোরিয়াল দেখুন"
+  },
+  "faq11Question": {
+    "message": "WA Chat Backup দিয়ে WhatsApp চ্যাটের ব্যাকআপ কীভাবে নেবেন?"
+  },
+  "faq11Intro": {
+    "message": "WA Chat Backup দিয়ে আপনি বার্তার সংখ্যা বা তারিখের পরিসর অনুযায়ী WhatsApp Web চ্যাট সহজে এক্সপোর্ট ও সংরক্ষণ করতে পারেন, এবং এটি একাধিক ফাইল ফরম্যাট সমর্থন করে।"
+  },
+  "faq11StepsTitle": {
+    "message": "ধাপে ধাপে নির্দেশনা:"
+  },
+  "faq11Step1": {
+    "message": "WA Chat Backup এক্সটেনশন ইনস্টল করুন এবং WhatsApp Web খুলুন।"
+  },
+  "faq11Step2": {
+    "message": "এক্সটেনশন আইকনে ক্লিক করুন এবং ড্রপডাউন থেকে \"Backup based on\" নির্বাচন করুন।"
+  },
+  "faq11Step3": {
+    "message": "ব্যাকআপের জন্য Count of messages বা Date range বেছে নিন।"
+  },
+  "faq11Step4": {
+    "message": "ব্যাকআপ শুরু করুন এবং চ্যাট এক্সপোর্ট হওয়া পর্যন্ত অপেক্ষা করুন।"
+  },
+  "faq11Step5": {
+    "message": "এক্সপোর্ট করা কথোপকথন সংরক্ষণ করতে \"Download Chats\"-এ ক্লিক করুন।"
+  },
+  "faq11Step6": {
+    "message": "চ্যাট দেখতে ও রাখতে HTML, Excel, CSV বা JSON-এর মতো পছন্দের ফরম্যাট বেছে নিন।"
+  },
+  "faq11VideoLabel": {
+    "message": "সম্পূর্ণ ধাপে ধাপে টিউটোরিয়াল দেখুন"
+  },
+  "toggleAllPrivacy": {
+    "message": "সমস্ত গোপনীয়তা বৈশিষ্ট্য টগল করুন"
+  },
+  "blurIntensity": {
+    "message": "ব্লার তীব্রতা"
+  },
+  "blurMessages": {
+    "message": "বার্তা ব্লার করুন"
+  },
+  "blurLastMessagePreview": {
+    "message": "শেষ বার্তার প্রিভিউ ব্লার করুন"
+  },
+  "blurUserGroupNames": {
+    "message": "ব্যবহারকারী/গ্রুপের নাম ব্লার করুন"
+  },
+  "blurProfilePictures": {
+    "message": "প্রোফাইল ছবি ব্লার করুন"
+  },
+  "blurImages": {
+    "message": "ছবি ব্লার করুন"
+  },
+  "blurMediaGallery": {
+    "message": "মিডিয়া গ্যালারি ব্লার করুন"
+  },
+  "blurEntireWhatsapp": {
+    "message": "সম্পূর্ণ WhatsApp ব্লার করুন"
+  },
+  "review": {
+    "message": "পর্যালোচনা"
+  },
+  "extPremiumSender": {
+    "message": "প্রিমিয়াম সেন্ডার"
+  },
+  "extWADownloader": {
+    "message": "WhatsApp গ্রুপ ডাউনলোডার"
+  },
+  "extWAFilter": {
+    "message": "WhatsApp নম্বর ফিল্টার"
+  },
+  "extTGBulkSender": {
+    "message": "টেলিগ্রাম বাল্ক মেসেজ সেন্ডার"
+  },
+  "extWABackup": {
+    "message": "WhatsApp চ্যাট ব্যাকআপ"
+  },
+  "extWAStatusDownloader": {
+    "message": "WhatsApp স্ট্যাটাস ডাউনলোডার"
+  },
+  "extDCTranslator": {
+    "message": "Discord Web অনুবাদক"
+  },
+  "extTGDownloader": {
+    "message": "টেলিগ্রাম মিডিয়া ডাউনলোডার"
+  },
+  "extTGTranslator": {
+    "message": "Telegram Web অনুবাদক"
+  },
+  "extWATranslator": {
+    "message": "WhatsApp Web অনুবাদক"
+  },
+  "extTGPrivacy": {
+    "message": "টেলিগ্রাম গোপনীয়তা"
+  },
+  "howToUse": {
+    "message": "কীভাবে ব্যবহার করবেন?"
+  },
+  "support": {
+    "message": "সহায়তা"
+  },
+  "growOnWA": {
+    "message": "WA-তে বৃদ্ধি"
+  },
+  "version": {
+    "message": "সংস্করণ"
+  }
+} 

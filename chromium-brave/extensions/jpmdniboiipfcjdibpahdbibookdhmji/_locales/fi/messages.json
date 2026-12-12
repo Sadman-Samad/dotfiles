@@ -1,0 +1,398 @@
+{
+  "extName": {
+    "message": "Yksityisyyslaajennus WhatsApp™ Webille"
+  },
+  "extDescription": {
+    "message": "Tämä on yksityisyyden laajennus WhatsApp™ille. Se piilottaa WhatsApp™ web -viestit, mediat, profiilikuvat jne. kunnes viejät hiiren niiden päälle. Hallitse yksityisyysasetuksiasi ja suojaa tietojasi."
+  },
+  "extTitle": {
+    "message": "Yksityisyyslaajennus WhatsApp Webille"
+  },
+  "settings": {
+    "message": "Asetukset"
+  },
+  "moreTools": {
+    "message": "Lisää työkaluja"
+  },
+  "faqs": {
+    "message": "UKK"
+  },
+  "faqsTitle": {
+    "message": "UKK"
+  },
+  "faqsSubtitle": {
+    "message": "Vastauksia useimmin kysyttyihin kysymyksiin."
+  },
+  "faqDeepDive": {
+    "message": "Syväsukellus:"
+  },
+  "faqVideoGuide": {
+    "message": "Video-opas:"
+  },
+  "faq0Question": {
+    "message": "Miten WhatsApp Web -yksityisyystyökalu pitää tilini ja tietoni turvassa?"
+  },
+  "faq0Answer": {
+    "message": "Työkalu on rakennettu yksityisyys edellä -lähestymistavalla. Se toimii puhtaasti asiakaspuolella (selaimessasi) peittääkseen näytöllä olevat viestisi ja yhteystietojen nimet uteliailta katseilta, varmistaen ettei yksityisiä keskustelutietojasi koskaan poistu tietokoneeltasi."
+  },
+  "faq1Question": {
+    "message": "Pitääkö WhatsApp Web -yksityisyyslaajennuksesta maksaa?"
+  },
+  "faq1Answer": {
+    "message": "Ei, se on täysin ilmainen. Voit suojata työtilasi tai julkisen näyttösi sumuttamalla viestit, mediat ja yhteystiedot ilman premium-päivitystä tai tilin rekisteröintiä."
+  },
+  "faq2Question": {
+    "message": "Miten löytää ja liittyä WhatsApp-ryhmiin?"
+  },
+  "faq2Intro": {
+    "message": "WA Contact Extractor – Group & Link Finder -ominaisuus auttaa löytämään nopeasti aktiivisia WhatsApp-ryhmiä. Linkkien etsimiseen tuntien sijaan tämä työkalu mahdollistaa relevanttien WhatsApp-ryhmien löytämisen, tunnistamisen ja liittymisen muutamalla klikkauksella."
+  },
+  "faq2StepsTitle": {
+    "message": "Miten se toimii (yksinkertaiset vaiheet):"
+  },
+  "faq2Step1": {
+    "message": "Asenna ja kiinnitä WA Contact Extractor Chromeen."
+  },
+  "faq2Step2": {
+    "message": "Avaa mikä tahansa verkkosivu, joka sisältää WhatsApp-ryhmälinkkejä (esim. blogit tai Google-hakutulokset)."
+  },
+  "faq2Step3": {
+    "message": "Käynnistä laajennus ja avaa Link Finder."
+  },
+  "faq2Step4": {
+    "message": "Napsauta \"Find URLs\" tunnistaaksesi kaikki ryhmälinkit sivulta."
+  },
+  "faq2Step5": {
+    "message": "Käytä \"Join Groups\" liittyäksesi heti tai \"Copy All\" tallentaaksesi linkit."
+  },
+  "faq2Link1Label": {
+    "message": "Täydellinen opas: WhatsApp Groups and Links Finderin käyttö"
+  },
+  "faq2Link2Label": {
+    "message": "Selaa aktiivisia WhatsApp-ryhmälinkkejä kategorioittain"
+  },
+  "faq2VideoLabel": {
+    "message": "Katso video-opastus"
+  },
+  "faq3Question": {
+    "message": "Miten viedä yhteystietoja WA Contact Extractorilla?"
+  },
+  "faq3Intro": {
+    "message": "Voit nopeasti viedä WhatsApp-ryhmien yhteystiedot ja luoda siistejä yhteystietolistoja WA Contact Extractorilla."
+  },
+  "faq3StepsTitle": {
+    "message": "Vaiheittaiset ohjeet:"
+  },
+  "faq3Step1": {
+    "message": "Avaa WhatsApp Web ja varmista, että WA Contact Extractor on asennettu ja kiinnitetty."
+  },
+  "faq3Step2": {
+    "message": "Napsauta laajennuksen kuvaketta ja valitse mitä haluat poimia (ryhmät, tunnisteet, keskustelut jne.)."
+  },
+  "faq3Step3": {
+    "message": "Napsauta \"Export Contacts\" aloittaaksesi poimintaprosessin."
+  },
+  "faq3Step4": {
+    "message": "Lataa tiedosto haluamassasi muodossa (Excel tai CSV)."
+  },
+  "faq3VideoLabel": {
+    "message": "Katso video-opastus"
+  },
+  "faq4Question": {
+    "message": "Miten vahvistaa numeroita WA Filterillä?"
+  },
+  "faq4Intro": {
+    "message": "WA Filter auttaa tunnistamaan, mitkä puhelinnumerot ovat aktiivisia WhatsAppissa, jotta voit suodattaa pois virheelliset yhteystiedot ja parantaa markkinointikampanjoidesi suorituskykyä."
+  },
+  "faq4StepsTitle": {
+    "message": "Vaiheittaiset ohjeet:"
+  },
+  "faq4Step1": {
+    "message": "Asenna WA Filter Chrome Web Storesta ja avaa WhatsApp Web."
+  },
+  "faq4Step2": {
+    "message": "Liitä numerot suoraan työkaluun tai lataa CSV-tiedosto."
+  },
+  "faq4Step3": {
+    "message": "Napsauta \"Start Filter\" aloittaaksesi vahvistusprosessin."
+  },
+  "faq4Step4": {
+    "message": "Lataa raportti, joka näyttää kelvollisten ja kelvottomien numeroiden jaon."
+  },
+  "faq4VideoLabel": {
+    "message": "Katso koko video-opas"
+  },
+  "faq5Question": {
+    "message": "Miten lähettää joukkoviestejä Premium Senderillä?"
+  },
+  "faq5Intro": {
+    "message": "Premium Sender mahdollistaa personoitujen WhatsApp-viestien lähettämisen laajassa mittakaavassa säilyttäen turvalliset lähetyskäytökset tilisi suojaamiseksi."
+  },
+  "faq5StepsTitle": {
+    "message": "Vaiheittaiset ohjeet:"
+  },
+  "faq5Step1": {
+    "message": "Asenna Premium Sender -laajennus."
+  },
+  "faq5Step2": {
+    "message": "Lisää yhteystiedot manuaalisesti tai lataa ne Excel- tai CSV-tiedostolla."
+  },
+  "faq5Step3": {
+    "message": "Kirjoita viestisi ja käytä personointikenttiä (kuten nimi, sähköposti tai numero)."
+  },
+  "faq5Step4": {
+    "message": "Liitä tiedostoja tarvittaessa (kuvat, PDF:t, videot jne.)."
+  },
+  "faq5Step5": {
+    "message": "Aseta viive viestien välille varmistaaksesi turvalliset lähetysvälit."
+  },
+  "faq5Step6": {
+    "message": "Napsauta \"Send\" käynnistääksesi kampanjasi."
+  },
+  "faq5VideoLabel": {
+    "message": "Katso täydellinen vaiheittainen opastus"
+  },
+  "faq6Question": {
+    "message": "Miten kääntää viestejä WhatsApp Web Translatorilla?"
+  },
+  "faq6Intro": {
+    "message": "WhatsApp Web Translator mahdollistaa keskustelujesi välittömän kääntämisen yli 100 kielelle."
+  },
+  "faq6StepsTitle": {
+    "message": "Vaiheittaiset ohjeet:"
+  },
+  "faq6Step1": {
+    "message": "Asenna laajennus: lisää se Chromeen ja kiinnitä se työkalupalkkiin helppoa käyttöä varten."
+  },
+  "faq6Step2": {
+    "message": "Yhden klikkauksen käännös: avaa WhatsApp Web, valitse teksti keskustelusta ja napsauta kääntäjäkuvaketta nähdäksesi sen valitsemallasi kielellä."
+  },
+  "faq6Step3": {
+    "message": "Automaattinen tunnistus: käytä tunnistusominaisuutta tunnistaaksesi automaattisesti tuntemattomat kielet."
+  },
+  "faq6Step4": {
+    "message": "Vastaa millä tahansa kielellä: kirjoita vastauksesi ja käytä kuvaketta kääntääksesi sen vastaanottajan kielelle ennen lähettämistä."
+  },
+  "faq6Step5": {
+    "message": "Automaattinen käännös: ota käyttöön reaaliaikainen automaattinen käännös käsitelläksesi taustakäännökset saumattomasti kirjoittaessasi."
+  },
+  "faq6VideoLabel": {
+    "message": "Katso täydellinen vaiheittainen opastus"
+  },
+  "faq7Question": {
+    "message": "Miten kääntää viestejä Telegram Web Translatorilla?"
+  },
+  "faq7Intro": {
+    "message": "Telegram Web Translator tarjoaa saumattoman, reaaliaikaisen viestien kääntämisen suoraan selaimessasi."
+  },
+  "faq7StepsTitle": {
+    "message": "Vaiheittaiset ohjeet:"
+  },
+  "faq7Step1": {
+    "message": "Asenna laajennus: lisää Lang Translator for Telegram Chrome Web Storesta ja kiinnitä se."
+  },
+  "faq7Step2": {
+    "message": "Käännä saapuvat viestit: avaa Telegram Web, valitse kohdekieli laajennuksessa ja napsauta kuvaketta minkä tahansa viestin vieressä kääntääksesi sen."
+  },
+  "faq7Step3": {
+    "message": "Tunnista kielet: käytä \"Detect Language\" -työkalua, jos saat viestin tuntemattomalla kielellä."
+  },
+  "faq7Step4": {
+    "message": "Käännä vastaukset: kirjoita viestisi äidinkielelläsi ja napsauta kääntäjäkuvaketta muuntaaksesi sen vastaanottajan kielelle."
+  },
+  "faq7Step5": {
+    "message": "Ota automaattinen käännös käyttöön: aktivoi kytkin, jotta keskustelusi käännetään automaattisesti reaaliajassa."
+  },
+  "faq7VideoLabel": {
+    "message": "Katso täydellinen vaiheittainen opastus"
+  },
+  "faq8Question": {
+    "message": "Miten lähettää joukkoviestejä Telegram Bulk Senderillä?"
+  },
+  "faq8Intro": {
+    "message": "Telegram Bulk Sender mahdollistaa laajan yleisön tavoittamisen turvallisesti ja tehokkaasti."
+  },
+  "faq8StepsTitle": {
+    "message": "Vaiheittaiset ohjeet:"
+  },
+  "faq8Step1": {
+    "message": "Asenna laajennus: lisää se Chromeen ja ota se käyttöön ohjataksesi automaattisesti Telegram Webiin."
+  },
+  "faq8Step2": {
+    "message": "Lisää yhteystiedot: kirjoita numerot manuaalisesti (maakoodien kanssa) tai lataa joukkolista Excel/CSV-tiedostolla."
+  },
+  "faq8Step3": {
+    "message": "Kirjoita viestisi: kirjoita teksti viestialueelle. Voit myös tallentaa ne malleiksi tulevaa käyttöä varten."
+  },
+  "faq8Step4": {
+    "message": "Liitä mediaa: lisää jopa 7 liitettä, mukaan lukien kuvat, videot tai asiakirjat."
+  },
+  "faq8Step5": {
+    "message": "Aseta aikaväli: määritä viive (suositeltu 15–20 sekuntia) viestien välille varmistaaksesi turvallisen toimituksen."
+  },
+  "faq8Step6": {
+    "message": "Seuraa suorituskykyä: lähetyksen jälkeen käytä \"Reports\"-välilehteä nähdäksesi toimitusten onnistumissuhteet ja ladataksesi tietosi."
+  },
+  "faq8VideoLabel": {
+    "message": "Katso täydellinen vaiheittainen opastus"
+  },
+  "faq9Question": {
+    "message": "Miten ladata videoita Telegram Video Downloaderilla?"
+  },
+  "faq9Intro": {
+    "message": "Telegram Video Downloader mahdollistaa keskustelujen median tallentamisen paikalliselle laitteellesi yhdellä klikkauksella."
+  },
+  "faq9StepsTitle": {
+    "message": "Vaiheittaiset ohjeet:"
+  },
+  "faq9Step1": {
+    "message": "Asenna laajennus: lisää työkalu selaimeesi ja varmista, että se on kiinnitetty työkalupalkkiin."
+  },
+  "faq9Step2": {
+    "message": "Skannaa videot: avaa Telegram Web ja napsauta laajennuksen kuvaketta nähdäksesi luettelon kaikista nykyisellä sivulla saatavilla olevista videoista."
+  },
+  "faq9Step3": {
+    "message": "Suora lataus: etsi vihreä \"Download\"-painike, joka ilmestyy suoraan kuvien ja videoiden päälle keskustelupalkissasi."
+  },
+  "faq9Step4": {
+    "message": "Joukkokuvat: siirry laajennuksen \"Images\"-välilehteen esikatsellaksesi ja ladataksesi kaikki kuvat keskustelusta kerralla."
+  },
+  "faq9Step5": {
+    "message": "Seuraa edistymistä: käytä \"Downloads\"-välilehteä seurataksesi reaaliaikaista edistymistä ja päivitä sivu nollataksesi skannerin."
+  },
+  "faq9VideoLabel": {
+    "message": "Katso täydellinen vaiheittainen opastus"
+  },
+  "faq10Question": {
+    "message": "Miten kääntää viestejä Discord Web Translatorilla?"
+  },
+  "faq10Intro": {
+    "message": "Discord Web Translator auttaa murtamaan kielimuureja palvelimilla ja yksityisviesteissä. Seuraa näitä vaiheita:"
+  },
+  "faq10StepsTitle": {
+    "message": "Vaiheittaiset ohjeet:"
+  },
+  "faq10Step1": {
+    "message": "Asenna laajennus: lataa ja kiinnitä Discord Translator -laajennus Chrome-selaimeesi."
+  },
+  "faq10Step2": {
+    "message": "Välitön käännös: avaa Discord Web ja napsauta kääntäjäkuvaketta minkä tahansa viestin kohdalla nähdäksesi käännetyn version heti."
+  },
+  "faq10Step3": {
+    "message": "Kielen tunnistus: liitä mikä tahansa teksti työkaluun tunnistaaksesi automaattisesti sen lähdekielen."
+  },
+  "faq10Step4": {
+    "message": "Lähetä käännettyjä viestejä: kirjoita vastauksesi, valitse kohdekieli ja työkalu kääntää tekstisi keskustelua varten."
+  },
+  "faq10Step5": {
+    "message": "Taustalla tapahtuva automaattinen käännös: ota automaattinen käännös käyttöön, jotta saapuvat ja lähtevät viestit käsitellään automaattisesti."
+  },
+  "faq10VideoLabel": {
+    "message": "Katso täydellinen vaiheittainen opastus"
+  },
+  "faq11Question": {
+    "message": "Miten varmuuskopioin WhatsApp-keskustelut WA Chat Backupilla?"
+  },
+  "faq11Intro": {
+    "message": "WA Chat Backupin avulla voit helposti viedä ja tallentaa WhatsApp Web -keskustelut viestien määrän tai aikavälin mukaan, ja se tukee useita tiedostomuotoja."
+  },
+  "faq11StepsTitle": {
+    "message": "Vaiheittaiset ohjeet:"
+  },
+  "faq11Step1": {
+    "message": "Asenna WA Chat Backup -laajennus ja avaa WhatsApp Web."
+  },
+  "faq11Step2": {
+    "message": "Napsauta laajennuksen kuvaketta ja valitse avattavasta valikosta \"Backup based on\"."
+  },
+  "faq11Step3": {
+    "message": "Valitse varmuuskopiolle Count of messages tai Date range."
+  },
+  "faq11Step4": {
+    "message": "Aloita varmuuskopiointi ja odota, kunnes keskustelut on viety."
+  },
+  "faq11Step5": {
+    "message": "Tallenna viedyt keskustelut napsauttamalla \"Download Chats\"."
+  },
+  "faq11Step6": {
+    "message": "Valitse haluamasi muoto, kuten HTML, Excel, CSV tai JSON, jotta voit tarkastella ja säilyttää keskustelut."
+  },
+  "faq11VideoLabel": {
+    "message": "Katso täydellinen vaiheittainen opastus"
+  },
+  "toggleAllPrivacy": {
+    "message": "Vaihda kaikki yksityisyysominaisuudet"
+  },
+  "blurIntensity": {
+    "message": "Sumeutuksen voimakkuus"
+  },
+  "blurMessages": {
+    "message": "Sumeuta viestit"
+  },
+  "blurLastMessagePreview": {
+    "message": "Sumeuta viimeisen viestin esikatselu"
+  },
+  "blurUserGroupNames": {
+    "message": "Sumeuta käyttäjä/ryhmänimet"
+  },
+  "blurProfilePictures": {
+    "message": "Sumeuta profiilikuvat"
+  },
+  "blurImages": {
+    "message": "Sumeuta kuvat"
+  },
+  "blurMediaGallery": {
+    "message": "Sumeuta mediakokoelma"
+  },
+  "blurEntireWhatsapp": {
+    "message": "Sumeuta koko WhatsApp"
+  },
+  "review": {
+    "message": "Arvostelu"
+  },
+  "extPremiumSender": {
+    "message": "Premium-lähettäjä"
+  },
+  "extWADownloader": {
+    "message": "WhatsApp-ryhmän lataaja"
+  },
+  "extWAFilter": {
+    "message": "WhatsApp-numeroiden suodatin"
+  },
+  "extTGBulkSender": {
+    "message": "Telegram-massaviestien lähettäjä"
+  },
+  "extWABackup": {
+    "message": "WhatsApp-keskustelujen varmuuskopio"
+  },
+  "extWAStatusDownloader": {
+    "message": "WhatsApp-tilanteen lataaja"
+  },
+  "extDCTranslator": {
+    "message": "Discord Web -kääntäjä"
+  },
+  "extTGDownloader": {
+    "message": "Telegram-median lataaja"
+  },
+  "extTGTranslator": {
+    "message": "Telegram Web -kääntäjä"
+  },
+  "extWATranslator": {
+    "message": "WhatsApp Web -kääntäjä"
+  },
+  "extTGPrivacy": {
+    "message": "Telegram-yksityisyys"
+  },
+  "howToUse": {
+    "message": "Miten käyttää?"
+  },
+  "support": {
+    "message": "Tuki"
+  },
+  "growOnWA": {
+    "message": "Kasvu WA:ssa"
+  },
+  "version": {
+    "message": "Versio"
+  }
+} 

@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "version": "1.0.1",
+  "name": "Brave-like New Tab",
+  "description": "Dark Brave-style new tab page with lion logo and search bar.",
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "icons": { "128": "icon.png" },
+  "web_accessible_resources": [
+    {
+      "resources": ["brave-lion.svg", "newtab.css", "newtab.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

@@ -164,7 +164,7 @@ export PATH="$PATH":"$HOME/.shorebird/bin/shorebird"
 # ---- FZF -----
 
 # Set up fzf key bindings and fuzzy completion
-eval "$(fzf --zsh)"
+command -v fzf >/dev/null 2>&1 && eval "$(fzf --zsh)"
 
 
 # fg="#CBE0F0"
@@ -219,7 +219,7 @@ _fzf_comprun() {
 
 
 # ---- Zoxide ----
-eval "$(zoxide init --cmd cd zsh)"
+command -v zoxide >/dev/null 2>&1 && eval "$(zoxide init --cmd cd zsh)"
 
 
 ## Completion scripts setup. Remove the following line to uninstall
@@ -276,11 +276,13 @@ export PATH="/home/galib/.config/shorebird/bin:$PATH"
 # Claude Code Templates - Global Agents
 export PATH="/home/galib/.claude-code-templates/bin:$PATH"export PATH="/opt/nvim/bin:$PATH"
 export PATH="$HOME/.rbenv/bin:$PATH"
-eval "$(rbenv init - zsh)"
+command -v rbenv >/dev/null 2>&1 && eval "$(rbenv init - zsh)"
 
 
 [[ -f "$HOME/.zshrc.local" ]] && source "$HOME/.zshrc.local"
-export XAI_API_KEY="$(python3 -c "import json;print(json.load(open('$HOME/.local/share/opencode/auth.json'))['xai']['key'])")"
+if [ -f "$HOME/.local/share/opencode/auth.json" ]; then
+  export XAI_API_KEY="$(python3 -c "import json;print(json.load(open('$HOME/.local/share/opencode/auth.json'))['xai']['key'])")"
+fi
 
 
 export PATH="$HOME/.local/bin:$PATH"
@@ -291,3 +293,7 @@ export PATH="/Users/sadmansamad/.local/bin:$PATH"
 # npm global binaries (codex etc.)
 export PATH="$HOME/.npm-global/bin:$PATH"
 export PATH="$PATH:$(go env GOPATH)/bin"
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/sadman/.local/bin:$PATH"

@@ -1,0 +1,32 @@
+{
+  "manifest_version": 2,
+  "version": "1.0.0",
+  "name": "Brave-like Dark",
+  "description": "Dark Chromium theme using Brave's color palette.",
+  "theme": {
+    "colors": {
+      "frame": [27, 30, 34],
+      "frame_inactive": [35, 39, 44],
+      "toolbar": [35, 39, 44],
+      "toolbar_text": [230, 234, 240],
+      "tab_text": [230, 234, 240],
+      "tab_background_text": [139, 149, 163],
+      "bookmark_text": [230, 234, 240],
+      "ntp_background": [27, 30, 34],
+      "ntp_text": [230, 234, 240],
+      "ntp_link": [251, 84, 43],
+      "ntp_header": [251, 84, 43],
+      "ntp_section": [35, 39, 44],
+      "button_background": [45, 50, 57]
+    },
+    "tints": {
+      "buttons": [1.0, 1.0, 1.0],
+      "frame_inactive": [-1, -1, -1],
+      "frame_incognito_inactive": [-1, -1, -1]
+    },
+    "properties": {
+      "ntp_background_alignment": "center",
+      "ntp_logo_alternate": 1
+    }
+  }
+}

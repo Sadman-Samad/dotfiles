@@ -1,0 +1,398 @@
+{
+  "extName": {
+    "message": "Privātuma paplašinājums WhatsApp™ Web"
+  },
+  "extDescription": {
+    "message": "Šis ir WhatsApp™ privātuma paplašinājums. Slēpj jūsu WhatsApp™ web ziņojumus, medijus, profila attēlu utt., līdz pārvietojat peli virs tiem. Pārvaldiet savus privātuma iestatījumus un aizsargājiet savus datus."
+  },
+  "extTitle": {
+    "message": "Privātuma paplašinājums WhatsApp Web"
+  },
+  "settings": {
+    "message": "Iestatījumi"
+  },
+  "moreTools": {
+    "message": "Vairāk Rīku"
+  },
+  "faqs": {
+    "message": "BUJ"
+  },
+  "faqsTitle": {
+    "message": "BUJ"
+  },
+  "faqsSubtitle": {
+    "message": "Atbildes uz visbiežāk uzdotajiem jautājumiem."
+  },
+  "faqDeepDive": {
+    "message": "Padziļināts ceļvedis:"
+  },
+  "faqVideoGuide": {
+    "message": "Video ceļvedis:"
+  },
+  "faq0Question": {
+    "message": "Kā WhatsApp Web Privacy rīks aizsargā manu kontu un datus?"
+  },
+  "faq0Answer": {
+    "message": "Rīks ir izveidots ar privātumu kā prioritātu. Tas darbojas tikai klienta pusē (jūsu pārlūkprogrammā), lai paslēptu ekrānā redzamās ziņas un kontaktpersonu vārdus no ziņkārīgiem skatītājiem, nodrošinot, ka neviens privāts tērzēšanas dati nekad neatstāj jūsu datoru."
+  },
+  "faq1Question": {
+    "message": "Vai man jāmaksā par WhatsApp Web Privacy paplašinājuma lietošanu?"
+  },
+  "faq1Answer": {
+    "message": "Nē, tas ir pilnīgi bez maksas. Jūs varat aizsargāt savu darba vietu vai publisko ekrānu, izpludinot ziņas, multividi un kontaktinformāciju bez premium jauninājuma vai konta reģistrācijas."
+  },
+  "faq2Question": {
+    "message": "Kā atrast un pievienoties WhatsApp grupām?"
+  },
+  "faq2Intro": {
+    "message": "WA Contact Extractor – Group & Link Finder funkcija palīdz ātri atrast aktīvas WhatsApp grupas. Tā vietā, lai pavadītu stundas, meklējot saites, šis rīks ļauj ar dažiem klikšķiem atrast, noteikt un pievienoties atbilstošām WhatsApp grupām."
+  },
+  "faq2StepsTitle": {
+    "message": "Kā tas darbojas (vienkārši soļi):"
+  },
+  "faq2Step1": {
+    "message": "Instalējiet un piespraudiet WA Contact Extractor Chrome pārlūkprogrammā."
+  },
+  "faq2Step2": {
+    "message": "Atveriet jebkuru tīmekļa lapu ar WhatsApp grupu saitēm (piem., emuārus vai Google meklēšanas rezultātus)."
+  },
+  "faq2Step3": {
+    "message": "Palaidiet paplašinājumu un atveriet Link Finder."
+  },
+  "faq2Step4": {
+    "message": "Noklikšķiniet \"Find URLs\", lai noteiktu visas grupu saites lapā."
+  },
+  "faq2Step5": {
+    "message": "Izmantojiet \"Join Groups\", lai pievienotos uzreiz, vai \"Copy All\", lai saglabātu saites."
+  },
+  "faq2Link1Label": {
+    "message": "Pilns ceļvedis: Kā izmantot WhatsApp Groups and Links Finder"
+  },
+  "faq2Link2Label": {
+    "message": "Pārlūkot aktīvas WhatsApp grupu saites pēc kategorijas"
+  },
+  "faq2VideoLabel": {
+    "message": "Skatīt video pamācību"
+  },
+  "faq3Question": {
+    "message": "Kā eksportēt kontaktus, izmantojot WA Contact Extractor?"
+  },
+  "faq3Intro": {
+    "message": "Jūs varat ātri eksportēt WhatsApp grupu kontaktus un veidot tīras kontaktpersonu sarakstus, izmantojot WA Contact Extractor."
+  },
+  "faq3StepsTitle": {
+    "message": "Soli pa solim instrukcijas:"
+  },
+  "faq3Step1": {
+    "message": "Atveriet WhatsApp Web un pārliecinieties, ka WA Contact Extractor ir instalēts un piesprausts."
+  },
+  "faq3Step2": {
+    "message": "Noklikšķiniet uz paplašinājuma ikonas un izvēlieties, ko vēlaties izvilkt (grupas, birkas, tērzēšanas utt.)."
+  },
+  "faq3Step3": {
+    "message": "Noklikšķiniet \"Export Contacts\", lai sāktu izvilkšanas procesu."
+  },
+  "faq3Step4": {
+    "message": "Lejupielādējiet failu vēlamajā formātā (Excel vai CSV)."
+  },
+  "faq3VideoLabel": {
+    "message": "Skatīt video pamācību"
+  },
+  "faq4Question": {
+    "message": "Kā verificēt numurus, izmantojot WA Filter?"
+  },
+  "faq4Intro": {
+    "message": "WA Filter palīdz identificēt, kuri tālruņa numuri ir aktīvi WhatsApp, lai jūs varētu filtrēt nederīgus kontaktus un uzlabot mārketinga kampaņas rezultātus."
+  },
+  "faq4StepsTitle": {
+    "message": "Soli pa solim instrukcijas:"
+  },
+  "faq4Step1": {
+    "message": "Instalējiet WA Filter no Chrome Web Store un atveriet WhatsApp Web."
+  },
+  "faq4Step2": {
+    "message": "Ielīmējiet numurus tieši rīkā vai augšupielādējiet CSV failu."
+  },
+  "faq4Step3": {
+    "message": "Noklikšķiniet \"Start Filter\", lai sāktu verifikācijas procesu."
+  },
+  "faq4Step4": {
+    "message": "Lejupielādējiet pārskatu ar derīgo un nederīgo numuru sadalījumu."
+  },
+  "faq4VideoLabel": {
+    "message": "Skatīt pilnu video ceļvedi"
+  },
+  "faq5Question": {
+    "message": "Kā sūtīt masveida ziņas, izmantojot Premium Sender?"
+  },
+  "faq5Intro": {
+    "message": "Premium Sender ļauj sūtīt personalizētas WhatsApp ziņas lielā apjomā, saglabājot drošu sūtīšanas uzvedību, lai aizsargātu jūsu kontu."
+  },
+  "faq5StepsTitle": {
+    "message": "Soli pa solim instrukcijas:"
+  },
+  "faq5Step1": {
+    "message": "Instalējiet Premium Sender paplašinājumu."
+  },
+  "faq5Step2": {
+    "message": "Pievienojiet kontaktus manuāli vai augšupielādējiet tos, izmantojot Excel vai CSV failu."
+  },
+  "faq5Step3": {
+    "message": "Sastādiet savu ziņu un izmantojiet personalizācijas laukus (piem., vārdu, e-pastu vai numuru)."
+  },
+  "faq5Step4": {
+    "message": "Pievienojiet failus, ja nepieciešams (attēlus, PDF, video utt.)."
+  },
+  "faq5Step5": {
+    "message": "Iestatiet aizkavi starp ziņām, lai nodrošinātu drošus piegādes intervālus."
+  },
+  "faq5Step6": {
+    "message": "Noklikšķiniet \"Send\", lai sāktu kampaņu."
+  },
+  "faq5VideoLabel": {
+    "message": "Skatīt pilnu soli pa solim pamācību"
+  },
+  "faq6Question": {
+    "message": "Kā tulkot ziņas, izmantojot WhatsApp Web Translator?"
+  },
+  "faq6Intro": {
+    "message": "WhatsApp Web Translator ļauj tūlīt tulkot jūsu tērzēšanas vairāk nekā 100 valodās."
+  },
+  "faq6StepsTitle": {
+    "message": "Soli pa solim instrukcijas:"
+  },
+  "faq6Step1": {
+    "message": "Instalējiet paplašinājumu: pievienojiet to Chrome un piespraudiet rīkjoslai vieglai piekļuvei."
+  },
+  "faq6Step2": {
+    "message": "Tulkošana ar vienu klikšķi: atveriet WhatsApp Web, atlasiet jebkuru tekstu tērzēšanā un noklikšķiniet uz tulkošanas ikonas, lai redzētu to izvēlētajā valodā."
+  },
+  "faq6Step3": {
+    "message": "Automātiska noteikšana: izmantojiet noteikšanas funkciju, lai automātiski identificētu nezināmas valodas."
+  },
+  "faq6Step4": {
+    "message": "Atbildiet jebkurā valodā: ierakstiet atbildi un izmantojiet ikonu, lai to tulkotu saņēmēja valodā pirms sūtīšanas."
+  },
+  "faq6Step5": {
+    "message": "Auto-tulkošana: ieslēdziet reāllaika auto-tulkošanas funkciju, lai netraucēti tulkotu fonā, kamēr rakstāt."
+  },
+  "faq6VideoLabel": {
+    "message": "Skatīt pilnu soli pa solim pamācību"
+  },
+  "faq7Question": {
+    "message": "Kā tulkot ziņas, izmantojot Telegram Web Translator?"
+  },
+  "faq7Intro": {
+    "message": "Telegram Web Translator nodrošina netraucētu reāllaika ziņu tulkošanu tieši jūsu pārlūkprogrammā."
+  },
+  "faq7StepsTitle": {
+    "message": "Soli pa solim instrukcijas:"
+  },
+  "faq7Step1": {
+    "message": "Instalējiet paplašinājumu: pievienojiet Lang Translator for Telegram no Chrome Web Store un piespraudiet."
+  },
+  "faq7Step2": {
+    "message": "Tulkojiet ienākošās ziņas: atveriet Telegram Web, izvēlieties mērķa valodu paplašinājumā un noklikšķiniet uz ikonas blakus jebkurai ziņai, lai to tulkotu."
+  },
+  "faq7Step3": {
+    "message": "Identificējiet valodas: izmantojiet \"Detect Language\" rīku, ja saņemat ziņu nezināmā valodā."
+  },
+  "faq7Step4": {
+    "message": "Tulkojiet atbildes: rakstiet ziņu savā dzimtajā valodā un noklikšķiniet uz tulkošanas ikonas, lai to pārvērstu saņēmēja valodā."
+  },
+  "faq7Step5": {
+    "message": "Iespējojiet Auto-tulkošanu: aktivizējiet slēdzi, lai jūsu tērzēšanas tiktu tulkotas automātiski reāllaikā."
+  },
+  "faq7VideoLabel": {
+    "message": "Skatīt pilnu soli pa solim pamācību"
+  },
+  "faq8Question": {
+    "message": "Kā sūtīt masveida ziņas, izmantojot Telegram Bulk Sender?"
+  },
+  "faq8Intro": {
+    "message": "Telegram Bulk Sender ļauj droši un efektīvi sasniegt plašu auditoriju."
+  },
+  "faq8StepsTitle": {
+    "message": "Soli pa solim instrukcijas:"
+  },
+  "faq8Step1": {
+    "message": "Instalējiet paplašinājumu: pievienojiet to Chrome un ieslēdziet slēdzi, lai automātiski novirzītu uz Telegram Web."
+  },
+  "faq8Step2": {
+    "message": "Pievienojiet kontaktus: manuāli ierakstiet numurus (ar valsts kodiem) vai augšupielādējiet masveida sarakstu, izmantojot Excel/CSV failu."
+  },
+  "faq8Step3": {
+    "message": "Sastādiet ziņu: ierakstiet tekstu ziņu laukā. Varat tos arī saglabāt kā veidnes turpmākai lietošanai."
+  },
+  "faq8Step4": {
+    "message": "Pievienojiet multividi: pievienojiet līdz 7 pielikumiem, ieskaitot attēlus, video vai dokumentus."
+  },
+  "faq8Step5": {
+    "message": "Iestatiet laika intervālu: konfigurējiet aizkavi (ieteicams 15–20 sekundes) starp ziņām, lai nodrošinātu drošu piegādi."
+  },
+  "faq8Step6": {
+    "message": "Sekojiet rezultātiem: pēc sūtīšanas izmantojiet cilni \"Reports\", lai skatītu piegādes panākumu attiecības un lejupielādētu datus."
+  },
+  "faq8VideoLabel": {
+    "message": "Skatīt pilnu soli pa solim pamācību"
+  },
+  "faq9Question": {
+    "message": "Kā lejupielādēt video, izmantojot Telegram Video Downloader?"
+  },
+  "faq9Intro": {
+    "message": "Telegram Video Downloader ļauj ar vienu klikšķi saglabāt multividi no tērzēšanas jūsu lokālajā ierīcē."
+  },
+  "faq9StepsTitle": {
+    "message": "Soli pa solim instrukcijas:"
+  },
+  "faq9Step1": {
+    "message": "Instalējiet paplašinājumu: pievienojiet rīku pārlūkprogrammai un pārliecinieties, ka tas ir piesprausts rīkjoslai."
+  },
+  "faq9Step2": {
+    "message": "Skenējiet video: atveriet Telegram Web un noklikšķiniet uz paplašinājuma ikonas, lai redzētu visu pieejamo video sarakstu pašreizējā lapā."
+  },
+  "faq9Step3": {
+    "message": "Tiešā lejupielāde: alternatīvi meklējiet zaļo \"Download\" pogu, kas parādās tieši virs attēliem un video jūsu tērzēšanas joslā."
+  },
+  "faq9Step4": {
+    "message": "Masveida attēli: pārslēdzieties uz cilni \"Images\" paplašinājumā, lai priekšskatītu un lejupielādētu visas bildes no tērzēšanas vienlaikus."
+  },
+  "faq9Step5": {
+    "message": "Sekojiet progresam: izmantojiet cilni \"Downloads\", lai sekotu tiešajam progresam, un atsvaidziniet lapu, lai atiestatītu skeneri."
+  },
+  "faq9VideoLabel": {
+    "message": "Skatīt pilnu soli pa solim pamācību"
+  },
+  "faq10Question": {
+    "message": "Kā tulkot ziņas, izmantojot Discord Web Translator?"
+  },
+  "faq10Intro": {
+    "message": "Discord Web Translator palīdz pārvarēt valodas barjeras serveros un DM. Sekojiet šiem soļiem:"
+  },
+  "faq10StepsTitle": {
+    "message": "Soli pa solim instrukcijas:"
+  },
+  "faq10Step1": {
+    "message": "Instalējiet paplašinājumu: lejupielādējiet un piespraudiet Discord Translator paplašinājumu Chrome pārlūkprogrammā."
+  },
+  "faq10Step2": {
+    "message": "Tūlītēja tulkošana: atveriet Discord Web un noklikšķiniet uz tulkošanas ikonas pie jebkuras ziņas, lai uzreiz redzētu tulkoto versiju."
+  },
+  "faq10Step3": {
+    "message": "Valodas identificēšana: ielīmējiet jebkuru tekstu rīkā, lai automātiski noteiktu avota valodu."
+  },
+  "faq10Step4": {
+    "message": "Sūtiet tulkotas ziņas: ierakstiet atbildi, izvēlieties mērķa valodu, un rīks tulkos jūsu tekstu tērzēšanai."
+  },
+  "faq10Step5": {
+    "message": "Fona auto-tulkošana: iespējojiet auto-tulkošanas funkciju, lai ienākošās un izejošās ziņas tiktu apstrādātas automātiski."
+  },
+  "faq10VideoLabel": {
+    "message": "Skatīt pilnu soli pa solim pamācību"
+  },
+  "faq11Question": {
+    "message": "Kā dublēt WhatsApp tērzēšanas, izmantojot WA Chat Backup?"
+  },
+  "faq11Intro": {
+    "message": "WA Chat Backup ļauj viegli eksportēt un saglabāt WhatsApp Web tērzēšanas pēc ziņojumu skaita vai datumu diapazona, ar atbalstu vairākiem failu formātiem."
+  },
+  "faq11StepsTitle": {
+    "message": "Soli pa solim instrukcijas:"
+  },
+  "faq11Step1": {
+    "message": "Instalējiet paplašinājumu WA Chat Backup un atveriet WhatsApp Web."
+  },
+  "faq11Step2": {
+    "message": "Noklikšķiniet uz paplašinājuma ikonas un nolaižamajā izvēlnē atlasiet “Backup based on”."
+  },
+  "faq11Step3": {
+    "message": "Dublējumam izvēlieties Count of messages vai Date range."
+  },
+  "faq11Step4": {
+    "message": "Sāciet dublēšanu un pagaidiet, līdz tērzēšanas tiek eksportētas."
+  },
+  "faq11Step5": {
+    "message": "Noklikšķiniet uz “Download Chats”, lai saglabātu eksportētās sarunas."
+  },
+  "faq11Step6": {
+    "message": "Izvēlieties vēlamo formātu, piemēram, HTML, Excel, CSV vai JSON, lai skatītu un glabātu tērzēšanas."
+  },
+  "faq11VideoLabel": {
+    "message": "Skatīt pilnu soli pa solim pamācību"
+  },
+  "toggleAllPrivacy": {
+    "message": "Pārslēgt Visas Privātuma Funkcijas"
+  },
+  "blurIntensity": {
+    "message": "Blur Intensitāte"
+  },
+  "blurMessages": {
+    "message": "Blur Ziņojumus"
+  },
+  "blurLastMessagePreview": {
+    "message": "Blur Pēdējā Ziņojuma Priekšskatījumu"
+  },
+  "blurUserGroupNames": {
+    "message": "Blur Lietotāja/Grupas Vārdus"
+  },
+  "blurProfilePictures": {
+    "message": "Blur Profila Attēlus"
+  },
+  "blurImages": {
+    "message": "Blur Attēlus"
+  },
+  "blurMediaGallery": {
+    "message": "Blur Mediju Galeriju"
+  },
+  "blurEntireWhatsapp": {
+    "message": "Blur Visu WhatsApp"
+  },
+  "review": {
+    "message": "Pārskats"
+  },
+  "extPremiumSender": {
+    "message": "Premium Sūtītājs"
+  },
+  "extWADownloader": {
+    "message": "WhatsApp Grupas Lejupielādētājs"
+  },
+  "extWAFilter": {
+    "message": "WhatsApp Numuru Filtrs"
+  },
+  "extTGBulkSender": {
+    "message": "Telegram Masveida Ziņojumu Sūtītājs"
+  },
+  "extWABackup": {
+    "message": "WhatsApp tērzēšanas dublējums"
+  },
+  "extWAStatusDownloader": {
+    "message": "WhatsApp statusa lejupielādētājs"
+  },
+  "extDCTranslator": {
+    "message": "Discord Web tulkotājs"
+  },
+  "extTGDownloader": {
+    "message": "Telegram Mediju Lejupielādētājs"
+  },
+  "extTGTranslator": {
+    "message": "Telegram Web tulkotājs"
+  },
+  "extWATranslator": {
+    "message": "WhatsApp Web tulkotājs"
+  },
+  "extTGPrivacy": {
+    "message": "Telegram Privātums"
+  },
+  "howToUse": {
+    "message": "Kā lietot?"
+  },
+  "support": {
+    "message": "Atbalsts"
+  },
+  "growOnWA": {
+    "message": "Augt WA"
+  },
+  "version": {
+    "message": "Versija"
+  }
+} 

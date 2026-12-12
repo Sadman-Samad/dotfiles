@@ -1,0 +1,398 @@
+{
+  "extName": {
+    "message": "Privacy-extensie voor WhatsApp™ Web"
+  },
+  "extDescription": {
+    "message": "Dit is een privacy-extensie voor WhatsApp™. Het verbergt WhatsApp™ web-berichten, media, profielfoto's etc. totdat je er met de muis overheen gaat. Beheer je privacy-instellingen en bescherm je gegevens."
+  },
+  "extTitle": {
+    "message": "Privacy-extensie voor WhatsApp Web"
+  },
+  "settings": {
+    "message": "Instellingen"
+  },
+  "moreTools": {
+    "message": "Meer tools"
+  },
+  "faqs": {
+    "message": "Veelgestelde vragen"
+  },
+  "faqsTitle": {
+    "message": "Veelgestelde vragen"
+  },
+  "faqsSubtitle": {
+    "message": "Antwoorden op de meest gestelde vragen."
+  },
+  "faqDeepDive": {
+    "message": "Diepgaande gids:"
+  },
+  "faqVideoGuide": {
+    "message": "Videogids:"
+  },
+  "faq0Question": {
+    "message": "Hoe houdt de WhatsApp Web Privacy-tool mijn account en gegevens veilig?"
+  },
+  "faq0Answer": {
+    "message": "De tool is gebouwd met privacy als prioriteit. Het draait puur aan de clientzijde (uw browser) om uw berichten en contactnamen op het scherm te verbergen voor meekijkers, zodat geen enkele privéchatgegevens uw computer verlaten."
+  },
+  "faq1Question": {
+    "message": "Moet ik betalen om de WhatsApp Web Privacy-extensie te gebruiken?"
+  },
+  "faq1Answer": {
+    "message": "Nee, het is volledig gratis. U kunt uw werkruimte of openbaar scherm beschermen door berichten, media en contactgegevens te vervagen zonder premium-upgrade of accountregistratie."
+  },
+  "faq2Question": {
+    "message": "Hoe vind en join ik WhatsApp-groepen?"
+  },
+  "faq2Intro": {
+    "message": "De WA Contact Extractor – Group & Link Finder-functie helpt u snel actieve WhatsApp-groepen te ontdekken. In plaats van urenlang links te zoeken, kunt u met enkele klikken relevante WhatsApp-groepen vinden, detecteren en joinen."
+  },
+  "faq2StepsTitle": {
+    "message": "Hoe het werkt (eenvoudige stappen):"
+  },
+  "faq2Step1": {
+    "message": "Installeer en pin WA Contact Extractor in Chrome."
+  },
+  "faq2Step2": {
+    "message": "Open een webpagina met WhatsApp-groeplinks (bijv. blogs of Google-zoekresultaten)."
+  },
+  "faq2Step3": {
+    "message": "Start de extensie en open Link Finder."
+  },
+  "faq2Step4": {
+    "message": "Klik op \"Find URLs\" om alle groeplinks op de pagina te detecteren."
+  },
+  "faq2Step5": {
+    "message": "Gebruik \"Join Groups\" om direct te joinen of \"Copy All\" om de links op te slaan."
+  },
+  "faq2Link1Label": {
+    "message": "Volledige gids: Hoe WhatsApp Groups and Links Finder te gebruiken"
+  },
+  "faq2Link2Label": {
+    "message": "Blader door actieve WhatsApp-groeplinks per categorie"
+  },
+  "faq2VideoLabel": {
+    "message": "Bekijk de videotutorial"
+  },
+  "faq3Question": {
+    "message": "Hoe exporteer ik contacten met WA Contact Extractor?"
+  },
+  "faq3Intro": {
+    "message": "U kunt snel WhatsApp-groepcontacten exporteren en schone contactlijsten opbouwen met WA Contact Extractor."
+  },
+  "faq3StepsTitle": {
+    "message": "Stap-voor-stap instructies:"
+  },
+  "faq3Step1": {
+    "message": "Open WhatsApp Web en zorg dat WA Contact Extractor is geïnstalleerd en vastgepind."
+  },
+  "faq3Step2": {
+    "message": "Klik op het extensie-icoon en kies wat u wilt extraheren (groepen, labels, chats, enz.)."
+  },
+  "faq3Step3": {
+    "message": "Klik op \"Export Contacts\" om het extractieproces te starten."
+  },
+  "faq3Step4": {
+    "message": "Download het bestand in uw gewenste formaat (Excel of CSV)."
+  },
+  "faq3VideoLabel": {
+    "message": "Bekijk de videotutorial"
+  },
+  "faq4Question": {
+    "message": "Hoe verifieer ik nummers met WA Filter?"
+  },
+  "faq4Intro": {
+    "message": "WA Filter helpt u te identificeren welke telefoonnummers actief zijn op WhatsApp, zodat u ongeldige contacten kunt filteren en de prestaties van uw marketingcampagne kunt verbeteren."
+  },
+  "faq4StepsTitle": {
+    "message": "Stap-voor-stap instructies:"
+  },
+  "faq4Step1": {
+    "message": "Installeer WA Filter uit de Chrome Web Store en open WhatsApp Web."
+  },
+  "faq4Step2": {
+    "message": "Plak nummers direct in de tool of upload een CSV-bestand."
+  },
+  "faq4Step3": {
+    "message": "Klik op \"Start Filter\" om het verificatieproces te starten."
+  },
+  "faq4Step4": {
+    "message": "Download het rapport met het overzicht van geldige en ongeldige nummers."
+  },
+  "faq4VideoLabel": {
+    "message": "Bekijk de volledige videogids"
+  },
+  "faq5Question": {
+    "message": "Hoe stuur ik bulkberichten met Premium Sender?"
+  },
+  "faq5Intro": {
+    "message": "Premium Sender stelt u in staat gepersonaliseerde WhatsApp-berichten op schaal te verzenden terwijl u veilig verzendgedrag behoudt om uw account te beschermen."
+  },
+  "faq5StepsTitle": {
+    "message": "Stap-voor-stap instructies:"
+  },
+  "faq5Step1": {
+    "message": "Installeer de Premium Sender-extensie."
+  },
+  "faq5Step2": {
+    "message": "Voeg contacten handmatig toe of upload ze via een Excel- of CSV-bestand."
+  },
+  "faq5Step3": {
+    "message": "Stel uw bericht samen en gebruik personalisatievelden (zoals naam, e-mail of nummer)."
+  },
+  "faq5Step4": {
+    "message": "Voeg indien nodig bestanden toe (afbeeldingen, PDF's, video's, enz.)."
+  },
+  "faq5Step5": {
+    "message": "Stel een vertraging in tussen berichten voor veilige leveringsintervallen."
+  },
+  "faq5Step6": {
+    "message": "Klik op \"Send\" om uw campagne te starten."
+  },
+  "faq5VideoLabel": {
+    "message": "Bekijk de volledige stap-voor-stap tutorial"
+  },
+  "faq6Question": {
+    "message": "Hoe vertaal ik berichten met WhatsApp Web Translator?"
+  },
+  "faq6Intro": {
+    "message": "WhatsApp Web Translator stelt u in staat uw chats direct te vertalen naar meer dan 100 talen."
+  },
+  "faq6StepsTitle": {
+    "message": "Stap-voor-stap instructies:"
+  },
+  "faq6Step1": {
+    "message": "Installeer de extensie: voeg deze toe aan Chrome en pin hem aan uw werkbalk voor gemakkelijke toegang."
+  },
+  "faq6Step2": {
+    "message": "Vertaling met één klik: open WhatsApp Web, selecteer tekst in een chat en klik op het vertaler-icoon om het in uw gekozen taal te zien."
+  },
+  "faq6Step3": {
+    "message": "Automatische detectie: gebruik de detectiefunctie om onbekende talen automatisch te identificeren."
+  },
+  "faq6Step4": {
+    "message": "Antwoord in elke taal: typ uw antwoord en gebruik het icoon om het te vertalen naar de taal van de ontvanger voordat u het verstuurt."
+  },
+  "faq6Step5": {
+    "message": "Auto-vertalen: schakel de realtime auto-vertaalfunctie in voor naadloze achtergrondvertalingen terwijl u typt."
+  },
+  "faq6VideoLabel": {
+    "message": "Bekijk de volledige stap-voor-stap tutorial"
+  },
+  "faq7Question": {
+    "message": "Hoe vertaal ik berichten met Telegram Web Translator?"
+  },
+  "faq7Intro": {
+    "message": "Telegram Web Translator biedt naadloze, realtime berichtvertaling direct in uw browser."
+  },
+  "faq7StepsTitle": {
+    "message": "Stap-voor-stap instructies:"
+  },
+  "faq7Step1": {
+    "message": "Installeer de extensie: voeg Lang Translator for Telegram toe vanuit de Chrome Web Store en pin hem."
+  },
+  "faq7Step2": {
+    "message": "Vertaal inkomende berichten: open Telegram Web, kies uw doeltaal in de extensie en klik op het icoon naast een bericht om het te vertalen."
+  },
+  "faq7Step3": {
+    "message": "Identificeer talen: gebruik de \"Detect Language\"-tool als u een bericht in een onbekende taal ontvangt."
+  },
+  "faq7Step4": {
+    "message": "Vertaal antwoorden: schrijf uw bericht in uw moedertaal en klik op het vertaler-icoon om het om te zetten naar de taal van de ontvanger."
+  },
+  "faq7Step5": {
+    "message": "Schakel Auto-vertalen in: activeer de schakelaar om uw chats automatisch in realtime te laten vertalen."
+  },
+  "faq7VideoLabel": {
+    "message": "Bekijk de volledige stap-voor-stap tutorial"
+  },
+  "faq8Question": {
+    "message": "Hoe stuur ik bulkberichten met Telegram Bulk Sender?"
+  },
+  "faq8Intro": {
+    "message": "Telegram Bulk Sender stelt u in staat een groot publiek veilig en efficiënt te bereiken."
+  },
+  "faq8StepsTitle": {
+    "message": "Stap-voor-stap instructies:"
+  },
+  "faq8Step1": {
+    "message": "Installeer de extensie: voeg deze toe aan Chrome en schakel de toggle in om automatisch door te sturen naar Telegram Web."
+  },
+  "faq8Step2": {
+    "message": "Voeg contacten toe: typ nummers handmatig in (met landcodes) of upload een bulkslijst via een Excel/CSV-bestand."
+  },
+  "faq8Step3": {
+    "message": "Stel uw bericht samen: schrijf uw tekst in het berichtenveld. U kunt deze ook opslaan als sjablonen voor later gebruik."
+  },
+  "faq8Step4": {
+    "message": "Voeg media toe: voeg tot 7 bijlagen toe, waaronder afbeeldingen, video's of documenten."
+  },
+  "faq8Step5": {
+    "message": "Stel een tijdsinterval in: configureer een vertraging (aanbevolen 15–20 seconden) tussen berichten voor veilige levering."
+  },
+  "faq8Step6": {
+    "message": "Volg prestaties: gebruik na het verzenden het tabblad \"Reports\" om leveringssuccesratio's te bekijken en uw gegevens te downloaden."
+  },
+  "faq8VideoLabel": {
+    "message": "Bekijk de volledige stap-voor-stap tutorial"
+  },
+  "faq9Question": {
+    "message": "Hoe download ik video's met Telegram Video Downloader?"
+  },
+  "faq9Intro": {
+    "message": "Telegram Video Downloader laat u media uit chats met één klik opslaan op uw lokale apparaat."
+  },
+  "faq9StepsTitle": {
+    "message": "Stap-voor-stap instructies:"
+  },
+  "faq9Step1": {
+    "message": "Installeer de extensie: voeg de tool toe aan uw browser en zorg dat deze aan de werkbalk is vastgepind."
+  },
+  "faq9Step2": {
+    "message": "Scan op video's: open Telegram Web en klik op het extensie-icoon om een lijst van alle beschikbare video's op de huidige pagina te zien."
+  },
+  "faq9Step3": {
+    "message": "Direct downloaden: zoek alternatief naar de groene \"Download\"-knop die direct over afbeeldingen en video's in uw chatbalk verschijnt."
+  },
+  "faq9Step4": {
+    "message": "Bulk afbeeldingen: schakel over naar het tabblad \"Images\" in de extensie om alle foto's uit een chat tegelijk te bekijken en downloaden."
+  },
+  "faq9Step5": {
+    "message": "Volg voortgang: gebruik het tabblad \"Downloads\" om live voortgang bij te houden en vernieuw de pagina om de scanner te resetten."
+  },
+  "faq9VideoLabel": {
+    "message": "Bekijk de volledige stap-voor-stap tutorial"
+  },
+  "faq10Question": {
+    "message": "Hoe vertaal ik berichten met Discord Web Translator?"
+  },
+  "faq10Intro": {
+    "message": "Discord Web Translator helpt u taalbarrières in servers en DM's te doorbreken. Volg deze stappen:"
+  },
+  "faq10StepsTitle": {
+    "message": "Stap-voor-stap instructies:"
+  },
+  "faq10Step1": {
+    "message": "Installeer de extensie: download en pin de Discord Translator-extensie aan uw Chrome-browser."
+  },
+  "faq10Step2": {
+    "message": "Directe vertaling: open Discord Web en klik op het vertaler-icoon bij een bericht om de vertaalde versie direct te zien."
+  },
+  "faq10Step3": {
+    "message": "Taalidentificatie: plak tekst in de tool om automatisch de brontaal te detecteren."
+  },
+  "faq10Step4": {
+    "message": "Verstuur vertaalde berichten: typ uw antwoord, selecteer uw doeltaal en de tool vertaalt uw tekst voor de chat."
+  },
+  "faq10Step5": {
+    "message": "Achtergrond auto-vertaling: schakel de auto-vertaalfunctie in om inkomende en uitgaande berichten automatisch te verwerken."
+  },
+  "faq10VideoLabel": {
+    "message": "Bekijk de volledige stap-voor-stap tutorial"
+  },
+  "faq11Question": {
+    "message": "Hoe maak je een back-up van WhatsApp-chats met WA Chat Backup?"
+  },
+  "faq11Intro": {
+    "message": "Met WA Chat Backup exporteer en bewaar je eenvoudig je WhatsApp Web-chats op basis van het aantal berichten of een datumbereik, met ondersteuning voor meerdere bestandsformaten."
+  },
+  "faq11StepsTitle": {
+    "message": "Stap-voor-stap instructies:"
+  },
+  "faq11Step1": {
+    "message": "Installeer de extensie WA Chat Backup en open WhatsApp Web."
+  },
+  "faq11Step2": {
+    "message": "Klik op het extensiepictogram en selecteer \"Backup based on\" in het vervolgkeuzemenu."
+  },
+  "faq11Step3": {
+    "message": "Kies Count of messages of Date range voor je back-up."
+  },
+  "faq11Step4": {
+    "message": "Start de back-up en wacht tot je chats zijn geëxporteerd."
+  },
+  "faq11Step5": {
+    "message": "Klik op \"Download Chats\" om je geëxporteerde gesprekken op te slaan."
+  },
+  "faq11Step6": {
+    "message": "Kies je voorkeursformaat, zoals HTML, Excel, CSV of JSON, om je chats te bekijken en te bewaren."
+  },
+  "faq11VideoLabel": {
+    "message": "Bekijk de volledige stap-voor-stap tutorial"
+  },
+  "toggleAllPrivacy": {
+    "message": "Schakel alle privacy-functies"
+  },
+  "blurIntensity": {
+    "message": "Vervagingsintensiteit"
+  },
+  "blurMessages": {
+    "message": "Vervaag berichten"
+  },
+  "blurLastMessagePreview": {
+    "message": "Vervaag laatste bericht voorbeeld"
+  },
+  "blurUserGroupNames": {
+    "message": "Vervaag gebruikers-/groepsnamen"
+  },
+  "blurProfilePictures": {
+    "message": "Vervaag profielfoto's"
+  },
+  "blurImages": {
+    "message": "Vervaag afbeeldingen"
+  },
+  "blurMediaGallery": {
+    "message": "Vervaag mediagalerij"
+  },
+  "blurEntireWhatsapp": {
+    "message": "Vervaag hele WhatsApp"
+  },
+  "review": {
+    "message": "Beoordeling"
+  },
+  "extPremiumSender": {
+    "message": "Premium verzender"
+  },
+  "extWADownloader": {
+    "message": "WhatsApp groep downloader"
+  },
+  "extWAFilter": {
+    "message": "WhatsApp nummerfilter"
+  },
+  "extTGBulkSender": {
+    "message": "Telegram bulk bericht verzender"
+  },
+  "extWABackup": {
+    "message": "WhatsApp chat-back-up"
+  },
+  "extWAStatusDownloader": {
+    "message": "WhatsApp status-downloader"
+  },
+  "extDCTranslator": {
+    "message": "Discord Web vertaler"
+  },
+  "extTGDownloader": {
+    "message": "Telegram media downloader"
+  },
+  "extTGTranslator": {
+    "message": "Telegram Web vertaler"
+  },
+  "extWATranslator": {
+    "message": "WhatsApp Web vertaler"
+  },
+  "extTGPrivacy": {
+    "message": "Telegram privacy"
+  },
+  "howToUse": {
+    "message": "Hoe te gebruiken?"
+  },
+  "support": {
+    "message": "Ondersteuning"
+  },
+  "growOnWA": {
+    "message": "Groeien op WA"
+  },
+  "version": {
+    "message": "Versie"
+  }
+} 

@@ -1,0 +1,398 @@
+{
+  "extName": {
+    "message": "የWhatsApp™ Web ግላዊነት ተሰኪ"
+  },
+  "extDescription": {
+    "message": "ይህ ለ WhatsApp™ የሚያገለግል የግላዊነት ቅጥያ ነው። በእርስዎ ላይ እስኪያልፉ ድረስ የ WhatsApp™ ድረ ገጽ መልእክቶችን፣ ሚዲያዎችን፣ የመገለጫ ስዕልን እና ሌሎችን ያደብቃል። የግላዊነት ቅንብሮችዎን ያስተዳድሩ እና ውሂብዎን ይጠብቁ።"
+  },
+  "extTitle": {
+    "message": "የWhatsApp Web ግላዊነት ተሰኪ"
+  },
+  "settings": {
+    "message": "ቅንብሮች"
+  },
+  "moreTools": {
+    "message": "ተጨማሪ መሳሪያዎች"
+  },
+  "faqs": {
+    "message": "FAQዎች"
+  },
+  "faqsTitle": {
+    "message": "FAQዎች"
+  },
+  "faqsSubtitle": {
+    "message": "ለብዙውን ጊዜ የተጠየቁ ጥያቄዎች መልሶች።"
+  },
+  "faqDeepDive": {
+    "message": "ዝርዝር መመሪያ፦"
+  },
+  "faqVideoGuide": {
+    "message": "የቪዲዮ መመሪያ፦"
+  },
+  "faq0Question": {
+    "message": "የWhatsApp Web ግላዊነት መሳሪያ የእኔን መለያና ውሂብ እንዴት ይጠብቃል?"
+  },
+  "faq0Answer": {
+    "message": "መሳሪያው ግላዊነት-መጀመሪያ ተገንብቷል። በእርስዎ ብሮውዘር (የደንበኛ ጎን) ብቻ ይሰራል፣ በማያ ገጽዎ ላይ ያሉ መልእክቶችንና የእውቂያ ስሞችን ከሌሎች ገጽታ ይደብቃል፣ የግል ውይይት ውሂብዎ ከኮምፒዩተርዎ እንዳይወጣ ያረጋግጣል።"
+  },
+  "faq1Question": {
+    "message": "የWhatsApp Web ግላዊነት ቅጥያን ለመጠቀም መክፈል አለብኝ?"
+  },
+  "faq1Answer": {
+    "message": "አይ፣ ሙሉ በሙሉ ነፃ ነው። መልእክቶችን፣ ሚዲያዎችንና የእውቂያ ዝርዝሮችን በማደብቅ የስራ ቦታዎን ወይም የህዝብ ማያ ገጽዎን ሳይፈልጉ ፕሪሚየም ማሻሻያ ወይም መመዝገብ ሳይፈልጉ መጠበቅ ይችላሉ።"
+  },
+  "faq2Question": {
+    "message": "የWhatsApp ቡድኖችን እንዴት መፈለግ እና መቀላቀል ይቻላል?"
+  },
+  "faq2Intro": {
+    "message": "WA Contact Extractor – Group & Link Finder ባህሪ ንቁ የWhatsApp ቡድኖችን በፍጥነት ለማግኘት ይረዳዎታል። ሰዓታት በማገናኛ ፍለጋ ሳይያዝ፣ ይህ መሳሪያ በጥቂት ጠቅታዎች ተዛማጅ የWhatsApp ቡድኖችን ለማግኘት፣ ለመለየት እና ለመቀላቀል ይፈቅድልዎታል።"
+  },
+  "faq2StepsTitle": {
+    "message": "እንዴት ይሰራል (ቀላል ደረጃዎች)፦"
+  },
+  "faq2Step1": {
+    "message": "WA Contact Extractorን በChrome ይጫኑ እና ይደራቡ።"
+  },
+  "faq2Step2": {
+    "message": "የWhatsApp ቡድን ማገናኛዎችን የישውበትን ማንኛውንም ድረ-ገጽ ይክፈቱ (ለምሳሌ ብሎጎች ወይም የGoogle ፍለጋ ውጤቶች)።"
+  },
+  "faq2Step3": {
+    "message": "ቅጥያውን ይክፈቱ እና Link Finderን ይክፈቱ።"
+  },
+  "faq2Step4": {
+    "message": "በገጹ ላይ ያሉትን ሁሉንም የቡድን ማገናኛዎች ለመለየት \"Find URLs\"ን ጠቅ ያድርጉ።"
+  },
+  "faq2Step5": {
+    "message": "በቅጽበት ለመቀላቀል \"Join Groups\"ን ወይም ማገናኛዎችን ለማስቀመጥ \"Copy All\"ን ይጠቀሙ።"
+  },
+  "faq2Link1Label": {
+    "message": "ሙሉ መመሪያ፦ የWhatsApp ቡድኖች እና Links Finderን እንዴት መጠቀም"
+  },
+  "faq2Link2Label": {
+    "message": "ንቁ የWhatsApp ቡድን ማገናኛዎችን በምድብ ያስሱ"
+  },
+  "faq2VideoLabel": {
+    "message": "የቪዲዮ ትምህርት ይመልከቱ"
+  },
+  "faq3Question": {
+    "message": "በWA Contact Extractor የእውቂያዎችን እንዴት መላክ ይቻላል?"
+  },
+  "faq3Intro": {
+    "message": "በWA Contact Extractor የWhatsApp ቡድን እውቂያዎችን በፍጥነት መላክ እና ንጹህ የእውቂያ ዝርዝሮች መገንባት ይችላሉ።"
+  },
+  "faq3StepsTitle": {
+    "message": "ደረጃ በደረጃ መመሪያዎች፦"
+  },
+  "faq3Step1": {
+    "message": "WhatsApp Webን ይክፈቱ እና WA Contact Extractor መጫን እና መደራበቱን ያረጋግጡ።"
+  },
+  "faq3Step2": {
+    "message": "የቅጥያ አዶን ጠቅ ያድርጉ እና ምን መላክ እንደሚፈልጉ ይምረጡ (ቡድኖች፣ ስያሜዎች፣ ውይይቶች ወዘተ)።"
+  },
+  "faq3Step3": {
+    "message": "የማውጣት ሂደቱን ለመጀመር \"Export Contacts\"ን ጠቅ ያድርጉ።"
+  },
+  "faq3Step4": {
+    "message": "በተመረጠው ቅርጸት (Excel ወይም CSV) ፋይሉን ያውርዱ።"
+  },
+  "faq3VideoLabel": {
+    "message": "የቪዲዮ ትምህርት ይመልከቱ"
+  },
+  "faq4Question": {
+    "message": "በWA Filter ቁጥሮችን እንዴት ማረጋገጥ ይቻላል?"
+  },
+  "faq4Intro": {
+    "message": "WA Filter በWhatsApp ላይ የሚንቀሳቀሱ የስልክ ቁጥሮችን ለመለየት ይረዳዎታል፣ ያልተሳኩ እውቂያዎችን ለማጣራት እና የግብይት ዘመቻዎን ለማሻሻል።"
+  },
+  "faq4StepsTitle": {
+    "message": "ደረጃ በደረጃ መመሪያዎች፦"
+  },
+  "faq4Step1": {
+    "message": "WA Filterን ከChrome Web Store ይጫኑ እና WhatsApp Webን ይክፈቱ።"
+  },
+  "faq4Step2": {
+    "message": "ቁጥሮችን በቀጥታ ወደ መሳሪያው ያኑሩ ወይም CSV ፋይል ይስቀሙ።"
+  },
+  "faq4Step3": {
+    "message": "የማረጋገጫ ሂደቱን ለመጀመር \"Start Filter\"ን ጠቅ ያድርጉ።"
+  },
+  "faq4Step4": {
+    "message": "የትክክል እና የተሳሳቱ ቁጥሮችን የሚያሳይ ሪፖርት ያውርዱ።"
+  },
+  "faq4VideoLabel": {
+    "message": "ሙሉ የቪዲዮ መመሪያ ይመልከቱ"
+  },
+  "faq5Question": {
+    "message": "በPremium Sender የጅምላ መልእክቶችን እንዴት መላክ ይቻላል?"
+  },
+  "faq5Intro": {
+    "message": "Premium Sender መለያዎን ለመጠበቅ ደህንነቱ የተጠበቀ የመላክ ባህሪዎችን በመጠበቅ በአብዛኛው መጠን ግላዊ የWhatsApp መልእክቶችን ለመላክ ይፈቅድልዎታል።"
+  },
+  "faq5StepsTitle": {
+    "message": "ደረጃ በደረጃ መመሪያዎች፦"
+  },
+  "faq5Step1": {
+    "message": "Premium Sender ቅጥያን ይጫኑ።"
+  },
+  "faq5Step2": {
+    "message": "እውቂያዎችን በእጅ ይጨምሩ ወይም በExcel ወይም CSV ፋይል ይስቀሉ።"
+  },
+  "faq5Step3": {
+    "message": "መልእክትዎን ይጻፉ እና የግላዊነት መስኮችን ይጠቀሙ (እንደ ስም፣ ኢሜይል ወይም ቁጥር)።"
+  },
+  "faq5Step4": {
+    "message": "አስፈላጊ ከሆነ ፋይሎችን ይያዙ (ምስሎች፣ PDFዎች፣ ቪዲዮዎች ወዘተ)።"
+  },
+  "faq5Step5": {
+    "message": "ደህንነቱ የተጠበቀ የማድረሻ ክፍተቶችን ለማረጋገጥ በመልእክቶች መካከል የጊዜ እረፍት ያዘጋጁ።"
+  },
+  "faq5Step6": {
+    "message": "ዘመቻዎን ለመጀመር \"Send\"ን ጠቅ ያድርጉ።"
+  },
+  "faq5VideoLabel": {
+    "message": "ሙሉ ደረጃ በደረጃ ትምህርት ይመልከቱ"
+  },
+  "faq6Question": {
+    "message": "በWhatsApp Web Translator መልእክቶችን እንዴት ትርጉም ማድረግ ይቻላል?"
+  },
+  "faq6Intro": {
+    "message": "WhatsApp Web Translator ውይይቶችዎን ወደ 100+ ቋንቋዎች በቅጽበት ትርጉም ለማድረግ ይፈቅድልዎታል።"
+  },
+  "faq6StepsTitle": {
+    "message": "ደረጃ በደረጃ መመሪያዎች፦"
+  },
+  "faq6Step1": {
+    "message": "ቅጥያውን ይጫኑ፦ ወደ Chrome ይጨምሩት እና በመሳሪያ መስመርዎ ላይ ለቀላል መዳረሻ ይደራቡት።"
+  },
+  "faq6Step2": {
+    "message": "በአንድ ጠቅታ ትርጉም፦ WhatsApp Webን ይክፈቱ፣ በውይይት ውስጥ ማንኛውንም ጽሑፍ ይምረጡ እና በተመረጠው ቋንቋ ለማየት የትርጉም አዶን ጠቅ ያድርጉ።"
+  },
+  "faq6Step3": {
+    "message": "ራስ-ሰር መለየት፦ ያልታወቁ ቋንቋዎችን በራስ-ሰር ለመለየት የመለየት ባህሪውን ይጠቀሙ።"
+  },
+  "faq6Step4": {
+    "message": "በማንኛውም ቋንቋ መልስ ይስጡ፦ መልስዎን ይጻፉ እና ከመላክዎ በፊት ወደ ተቀባዩ ቋንቋ ትርጉም ለማድረግ አዶውን ይጠቀሙ።"
+  },
+  "faq6Step5": {
+    "message": "ራስ-ሰር ትርጉም፦ በመጻፍ ላይ ሳሉ ትርጉሞችን በራስ-ሰር ለመደገፍ የቀጥታ ራስ-ሰር ትርጉም ባህሪውን ያንቁ።"
+  },
+  "faq6VideoLabel": {
+    "message": "ሙሉ ደረጃ በደረጃ ትምህርት ይመልከቱ"
+  },
+  "faq7Question": {
+    "message": "በTelegram Web Translator መልእክቶችን እንዴት ትርጉም ማድረግ ይቻላል?"
+  },
+  "faq7Intro": {
+    "message": "Telegram Web Translator በብሮውዘርዎ ውስጥ ቀጥተኛ፣ በቀጥታ መልእክት ትርጉም ያቀርባል።"
+  },
+  "faq7StepsTitle": {
+    "message": "ደረጃ በደረጃ መመሪያዎች፦"
+  },
+  "faq7Step1": {
+    "message": "ቅጥያውን ይጫኑ፦ Lang Translator for Telegramን ከChrome Web Store ይጨምሩት እና ይደራቡት።"
+  },
+  "faq7Step2": {
+    "message": "የሚመጡ መልእክቶችን ትርጉም ያድርጉ፦ Telegram Webን ይክፈቱ፣ በቅጥያው ዒላማ ቋንቋዎን ይምረጡ እና ማንኛውንም መልእክት ትርጉም ለማድረግ በአዶው ጠቅ ያድርጉ።"
+  },
+  "faq7Step3": {
+    "message": "ቋንቋዎችን ይለዩ፦ በያልተሳወቀ ቋንቋ መልእክት ካገኙ \"Detect Language\" መሳሪያውን ይጠቀሙ።"
+  },
+  "faq7Step4": {
+    "message": "መልሶችን ትርጉም ያድርጉ፦ በእርስዎ ቋንቋ መልእክትዎን ይጻፉ እና ወደ ተቀባዩ ቋንቋ ትርጉም ለማድረግ የትርጉም አዶውን ጠቅ ያድርጉ።"
+  },
+  "faq7Step5": {
+    "message": "ራስ-ሰር ትርጉምን ያንቁ፦ ውይይቶችዎ በቀጥታ በራስ-ሰር እንዲ ትርገሙ ቀይሩን ያንቁ።"
+  },
+  "faq7VideoLabel": {
+    "message": "ሙሉ ደረጃ በደረጃ ትምህርት ይመልከቱ"
+  },
+  "faq8Question": {
+    "message": "በTelegram Bulk Sender የጅምላ መልእክቶችን እንዴት መላክ ይቻላል?"
+  },
+  "faq8Intro": {
+    "message": "Telegram Bulk Sender በደህንነት እና በብቃት ትልቅ ታዳሚ ለመድረስ ይፈቅድልዎታል።"
+  },
+  "faq8StepsTitle": {
+    "message": "ደረጃ በደረጃ መመሪያዎች፦"
+  },
+  "faq8Step1": {
+    "message": "ቅጥያውን ይጫኑ፦ ወደ Chrome ይጨምሩት እና ወደ Telegram Web በራስ-ሰር ለመዞር ይቀይሩት።"
+  },
+  "faq8Step2": {
+    "message": "እውቂያዎችን ይጨምሩ፦ ቁጥሮችን በእጅ ይጻፉ (የአገር ኮዶችን ጨምሮ) ወይም በExcel/CSV ፋይል በጅምላ ዝርዝር ይስቀሉ።"
+  },
+  "faq8Step3": {
+    "message": "መልእክትዎን ይጻፉ፦ ጽሑፍዎን በመልእክት ቦታ ይጻፉ። ለወደፊት አጠቃቀም እንደ ቅጂዎች ሊያስቀምጡት ይችላሉ።"
+  },
+  "faq8Step4": {
+    "message": "ሚዲያ ይያዙ፦ እስከ 7 attachments፣ ምስሎች፣ ቪዲዮዎች ወይም ሰነዶችን ጨምሮ ይጨምሩ።"
+  },
+  "faq8Step5": {
+    "message": "የጊዜ ክፍተት ያዘጋጁ፦ ደህንነቱ የተጠበቀ ማድረስ ለማረጋገጥ በመልእክቶች መካከል የጊዜ እረፍት (15–20 ሰከንድ የሚመከር) ያዘጋጁ።"
+  },
+  "faq8Step6": {
+    "message": "አፈጻጸምን ይከታተሉ፦ ከመላክ በኋላ የማድረሻ ስኬት ጥምርቶችን ለማየት \"Reports\" ትርን ይጠቀሙ እና ውሂብዎን ያውርዱ።"
+  },
+  "faq8VideoLabel": {
+    "message": "ሙሉ ደረጃ በደረጃ ትምህርት ይመልከቱ"
+  },
+  "faq9Question": {
+    "message": "በTelegram Video Downloader ቪዲዮዎችን እንዴት መውረድ ይቻላል?"
+  },
+  "faq9Intro": {
+    "message": "Telegram Video Downloader በአንድ ጠቅታ ሚዲያን ከውይይቶች ወደ ስክሪንዎ ለማስቀመጥ ይረዳዎታል።"
+  },
+  "faq9StepsTitle": {
+    "message": "ደረጃ በደረጃ መመሪያዎች፦"
+  },
+  "faq9Step1": {
+    "message": "ቅጥያውን ይጫኑ፦ መሳሪያውን ወደ ብሮውዘርዎ ይጨምሩት እና በመሳሪያ መስመርዎ ላይ መደራበቱን ያረጋግጡ።"
+  },
+  "faq9Step2": {
+    "message": "ቪዲዮዎችን ይፈልጉ፦ Telegram Webን ይክፈቱ እና በአሁኑ ገጽ ላይ ያሉትን ሁሉንም ቪዲዮዎች ለማየት የቅጥያ አዶን ጠቅ ያድርጉ።"
+  },
+  "faq9Step3": {
+    "message": "ቀጥተኛ ማውረድ፦ በውይይት መስመርዎ ላይ በምስሎችና ቪዲዮዎች ላይ የሚታየውን አረንጓዴ \"Download\" ቁልፍ ይፈልጉ።"
+  },
+  "faq9Step4": {
+    "message": "የጅምላ ምስሎች፦ በቅጥያው ውስጥ ወደ \"Images\" ትር ይቀይሩ ሁሉንም ምስሎችን በአንድ ጊዜ ለመመልከት እና ለማውረድ።"
+  },
+  "faq9Step5": {
+    "message": "ሂደትን ይከታተሉ፦ በቀጥታ ሂደትን ለመከታተል \"Downloads\" ትርን ይጠቀሙ፣ እና ስካነሩን ለማደስ ገጹን ያድሱ።"
+  },
+  "faq9VideoLabel": {
+    "message": "ሙሉ ደረጃ በደረጃ ትምህርት ይመልከቱ"
+  },
+  "faq10Question": {
+    "message": "በDiscord Web Translator መልእክቶችን እንዴት ትርጉም ማድረግ ይቻላል?"
+  },
+  "faq10Intro": {
+    "message": "Discord Web Translator በሰርቨሮችና በDMዎች ውስጥ የቋንቋ ግድግዳዎችን ለመሰበር ይረዳዎታል። እነዚህን ደረጃዎች ይከተሉ፦"
+  },
+  "faq10StepsTitle": {
+    "message": "ደረጃ በደረጃ መመሪያዎች፦"
+  },
+  "faq10Step1": {
+    "message": "ቅጥያውን ይጫኑ፦ Discord Translator ቅጥያን ያውርዱ እና በChrome ብሮውዘርዎ ላይ ይደራቡት።"
+  },
+  "faq10Step2": {
+    "message": "በቅጽበት ትርጉም፦ Discord Webን ይክፈቱ እና ትርጉሙን ለማየት በማንኛውም መልእክት ላይ የትርጉም አዶን ጠቅ ያድርጉ።"
+  },
+  "faq10Step3": {
+    "message": "የቋንቋ መለየት፦ ማንኛውንም ጽሑፍ ወደ መሳሪያው ያኑሩ ምንጭ ቋንቋውን በራስ-ሰር ለመለየት።"
+  },
+  "faq10Step4": {
+    "message": "መልስ ይጻፉ፣ ዒላማ ቋንቋዎን ይምረጡ እና መሳሪያው ጽሑፍዎን ለውይይቱ ትርጉም ያደርገዋል።"
+  },
+  "faq10Step5": {
+    "message": "የበስተጀርባ ራስ-ሰር ትርጉም፦ የሚመጡ እና የሚወጡ መልእክቶች በራስ-ሰር እንዲ ትርገሙ የራስ-ሰር ትርጉም ባህሪውን ያንቁ።"
+  },
+  "faq10VideoLabel": {
+    "message": "ሙሉ ደረጃ በደረጃ ትምህርት ይመልከቱ"
+  },
+  "faq11Question": {
+    "message": "WA Chat Backup በመጠቀም የ WhatsApp ውይይቶችን እንዴት ምትኬ ማስቀመጥ ይቻላል?"
+  },
+  "faq11Intro": {
+    "message": "WA Chat Backup የ WhatsApp Web ውይይቶችን በመልዕክት ብዛት ወይም በቀን ክልል በቀላሉ ወደ ውጭ ለመላክ እና ለማስቀመጥ ያስችላል፣ እና በርካታ የፋይል ቅርጸቶችን ይደግፋል።"
+  },
+  "faq11StepsTitle": {
+    "message": "ደረጃ በደረጃ መመሪያዎች፦"
+  },
+  "faq11Step1": {
+    "message": "የ WA Chat Backup ቅጥያውን ይጫኑ እና WhatsApp Web ይክፈቱ።"
+  },
+  "faq11Step2": {
+    "message": "የቅጥያውን አዶ ጠቅ ያድርጉ እና ከተቆልቋይ ዝርዝሩ \"Backup based on\" ይምረጡ።"
+  },
+  "faq11Step3": {
+    "message": "ለምትኬዎ Count of messages ወይም Date range ይምረጡ።"
+  },
+  "faq11Step4": {
+    "message": "ምትኬውን ይጀምሩ እና ውይይቶችዎ ወደ ውጭ እስኪላኩ ይጠብቁ።"
+  },
+  "faq11Step5": {
+    "message": "ወደ ውጭ የተላኩ ውይይቶችን ለማስቀመጥ \"Download Chats\" ጠቅ ያድርጉ።"
+  },
+  "faq11Step6": {
+    "message": "ውይይቶችዎን ለማየት እና ለማከማቸት HTML፣ Excel፣ CSV ወይም JSON የመሳሰለ የሚመርጡትን ቅርጸት ይምረጡ።"
+  },
+  "faq11VideoLabel": {
+    "message": "ሙሉ ደረጃ በደረጃ ትምህርት ይመልከቱ"
+  },
+  "toggleAllPrivacy": {
+    "message": "ሁሉንም የግላዊነት ባህሪያት ቀያይር"
+  },
+  "blurIntensity": {
+    "message": "የማደብቂያ ጥንካሬ"
+  },
+  "blurMessages": {
+    "message": "መልእክቶችን አደብቅ"
+  },
+  "blurLastMessagePreview": {
+    "message": "የመጨረሻ መልእክት ቅድመ ዕይታን አደብቅ"
+  },
+  "blurUserGroupNames": {
+    "message": "የተጠቃሚ/ቡድን ስሞችን አደብቅ"
+  },
+  "blurProfilePictures": {
+    "message": "የመገለጫ ስዕሎችን አደብቅ"
+  },
+  "blurImages": {
+    "message": "ምስሎችን አደብቅ"
+  },
+  "blurMediaGallery": {
+    "message": "የሚዲያ ማዕከልን አደብቅ"
+  },
+  "blurEntireWhatsapp": {
+    "message": "ሙሉውን WhatsApp አደብቅ"
+  },
+  "review": {
+    "message": "ግምገማ"
+  },
+  "extPremiumSender": {
+    "message": "የፕሪሚየም ላኪ"
+  },
+  "extWADownloader": {
+    "message": "የ WhatsApp ቡድን አውርዳሪ"
+  },
+  "extWAFilter": {
+    "message": "የ WhatsApp ቁጥር አጣሪ"
+  },
+  "extTGBulkSender": {
+    "message": "የ Telegram ቅንጅት መልእክት ላኪ"
+  },
+  "extWABackup": {
+    "message": "የ WhatsApp ቻት ቅጂ"
+  },
+  "extWAStatusDownloader": {
+    "message": "የ WhatsApp ሁኔታ አውርዳሪ"
+  },
+  "extDCTranslator": {
+    "message": "የ Discord Web መታርጌ"
+  },
+  "extTGDownloader": {
+    "message": "የ Telegram ሚዲያ አውርዳሪ"
+  },
+  "extTGTranslator": {
+    "message": "የ Telegram Web መታርጌ"
+  },
+  "extWATranslator": {
+    "message": "የ WhatsApp Web መታርጌ"
+  },
+  "extTGPrivacy": {
+    "message": "የ Telegram ግላዊነት"
+  },
+  "howToUse": {
+    "message": "እንዴት መጠቀም?"
+  },
+  "support": {
+    "message": "ድጋፍ"
+  },
+  "growOnWA": {
+    "message": "በWA ላይ ያሳድጉ"
+  },
+  "version": {
+    "message": "ስሪት"
+  }
+} 

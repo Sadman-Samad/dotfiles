@@ -1,0 +1,398 @@
+{
+  "extName": {
+    "message": "Sambungan Privasi untuk WhatsApp™ Web"
+  },
+  "extDescription": {
+    "message": "Ini adalah sambungan privasi untuk WhatsApp™. Menyembunyikan mesej WhatsApp™ web anda, media, gambar profil, dll. sehingga anda mengalihkan tetikus ke atasnya. Kawal tetapan privasi anda dan lindungi data anda."
+  },
+  "extTitle": {
+    "message": "Sambungan Privasi untuk WhatsApp Web"
+  },
+  "settings": {
+    "message": "Tetapan"
+  },
+  "moreTools": {
+    "message": "Lebih Banyak Alat"
+  },
+  "faqs": {
+    "message": "Soalan Lazim"
+  },
+  "faqsTitle": {
+    "message": "Soalan Lazim"
+  },
+  "faqsSubtitle": {
+    "message": "Jawapan kepada soalan yang paling kerap ditanya."
+  },
+  "faqDeepDive": {
+    "message": "Panduan mendalam:"
+  },
+  "faqVideoGuide": {
+    "message": "Panduan video:"
+  },
+  "faq0Question": {
+    "message": "Bagaimanakah alat WhatsApp Web Privacy memastikan akaun dan data saya selamat?"
+  },
+  "faq0Answer": {
+    "message": "Alat ini dibina dengan pendekatan privasi dahulu. Ia berjalan sepenuhnya di pihak pelanggan (pelayar anda) untuk menyembunyikan mesej dan nama kenalan di skrin daripada orang yang mengintip, memastikan tiada data sembang peribadi anda meninggalkan komputer anda."
+  },
+  "faq1Question": {
+    "message": "Adakah saya perlu bayar untuk menggunakan sambungan WhatsApp Web Privacy?"
+  },
+  "faq1Answer": {
+    "message": "Tidak, ia percuma sepenuhnya. Anda boleh melindungi ruang kerja atau skrin awam anda dengan mengaburkan mesej, media, dan butiran kenalan tanpa perlu naik taraf premium atau pendaftaran akaun."
+  },
+  "faq2Question": {
+    "message": "Bagaimana untuk mencari dan menyertai Kumpulan WhatsApp?"
+  },
+  "faq2Intro": {
+    "message": "Ciri WA Contact Extractor – Group & Link Finder membantu anda menemui kumpulan WhatsApp aktif dengan cepat. Daripada menghabiskan berjam-jam mencari pautan, alat ini membolehkan anda mencari, mengesan, dan menyertai kumpulan WhatsApp yang relevan dengan hanya beberapa klik."
+  },
+  "faq2StepsTitle": {
+    "message": "Cara ia berfungsi (langkah mudah):"
+  },
+  "faq2Step1": {
+    "message": "Pasang dan pin WA Contact Extractor dalam Chrome."
+  },
+  "faq2Step2": {
+    "message": "Buka mana-mana halaman web yang mengandungi pautan kumpulan WhatsApp (cth. blog atau hasil carian Google)."
+  },
+  "faq2Step3": {
+    "message": "Lancarkan sambungan dan buka Link Finder."
+  },
+  "faq2Step4": {
+    "message": "Klik \"Find URLs\" untuk mengesan semua pautan kumpulan pada halaman."
+  },
+  "faq2Step5": {
+    "message": "Gunakan \"Join Groups\" untuk menyertai serta-merta atau \"Copy All\" untuk menyimpan pautan."
+  },
+  "faq2Link1Label": {
+    "message": "Panduan lengkap: Cara menggunakan WhatsApp Groups and Links Finder"
+  },
+  "faq2Link2Label": {
+    "message": "Layari pautan kumpulan WhatsApp aktif mengikut kategori"
+  },
+  "faq2VideoLabel": {
+    "message": "Tonton tutorial video"
+  },
+  "faq3Question": {
+    "message": "Bagaimana untuk mengeksport Kenalan menggunakan WA Contact Extractor?"
+  },
+  "faq3Intro": {
+    "message": "Anda boleh mengeksport kenalan kumpulan WhatsApp dengan cepat dan membina senarai kenalan yang bersih menggunakan WA Contact Extractor."
+  },
+  "faq3StepsTitle": {
+    "message": "Arahan langkah demi langkah:"
+  },
+  "faq3Step1": {
+    "message": "Buka WhatsApp Web dan pastikan WA Contact Extractor dipasang dan dipin."
+  },
+  "faq3Step2": {
+    "message": "Klik ikon sambungan dan pilih apa yang anda ingin ekstrak (kumpulan, label, sembang, dll.)."
+  },
+  "faq3Step3": {
+    "message": "Klik \"Export Contacts\" untuk memulakan proses pengekstrakan."
+  },
+  "faq3Step4": {
+    "message": "Muat turun fail dalam format pilihan anda (Excel atau CSV)."
+  },
+  "faq3VideoLabel": {
+    "message": "Tonton tutorial video"
+  },
+  "faq4Question": {
+    "message": "Bagaimana untuk mengesahkan Nombor menggunakan WA Filter?"
+  },
+  "faq4Intro": {
+    "message": "WA Filter membantu anda mengenal pasti nombor telefon mana yang aktif di WhatsApp supaya anda boleh menapis kenalan tidak sah dan meningkatkan prestasi kempen pemasaran anda."
+  },
+  "faq4StepsTitle": {
+    "message": "Arahan langkah demi langkah:"
+  },
+  "faq4Step1": {
+    "message": "Pasang WA Filter dari Chrome Web Store dan buka WhatsApp Web."
+  },
+  "faq4Step2": {
+    "message": "Tampal nombor terus ke dalam alat atau muat naik fail CSV."
+  },
+  "faq4Step3": {
+    "message": "Klik \"Start Filter\" untuk memulakan proses pengesahan."
+  },
+  "faq4Step4": {
+    "message": "Muat turun laporan yang menunjukkan pecahan nombor sah dan tidak sah."
+  },
+  "faq4VideoLabel": {
+    "message": "Tonton panduan video penuh"
+  },
+  "faq5Question": {
+    "message": "Bagaimana untuk menghantar Mesej Pukal menggunakan Premium Sender?"
+  },
+  "faq5Intro": {
+    "message": "Premium Sender membolehkan anda menghantar mesej WhatsApp peribadi secara berskala sambil mengekalkan tingkah laku penghantaran selamat untuk melindungi akaun anda."
+  },
+  "faq5StepsTitle": {
+    "message": "Arahan langkah demi langkah:"
+  },
+  "faq5Step1": {
+    "message": "Pasang sambungan Premium Sender."
+  },
+  "faq5Step2": {
+    "message": "Tambah kenalan secara manual atau muat naik menggunakan fail Excel atau CSV."
+  },
+  "faq5Step3": {
+    "message": "Tulis mesej anda dan gunakan medan personalisasi (seperti nama, e-mel, atau nombor)."
+  },
+  "faq5Step4": {
+    "message": "Lampirkan fail jika diperlukan (imej, PDF, video, dll.)."
+  },
+  "faq5Step5": {
+    "message": "Tetapkan kelewatan antara mesej untuk memastikan selang penghantaran selamat."
+  },
+  "faq5Step6": {
+    "message": "Klik \"Send\" untuk melancarkan kempen anda."
+  },
+  "faq5VideoLabel": {
+    "message": "Tonton tutorial langkah demi langkah penuh"
+  },
+  "faq6Question": {
+    "message": "Bagaimana untuk menterjemah Mesej menggunakan WhatsApp Web Translator?"
+  },
+  "faq6Intro": {
+    "message": "WhatsApp Web Translator membolehkan anda menterjemah sembang anda dengan serta-merta ke lebih 100 bahasa."
+  },
+  "faq6StepsTitle": {
+    "message": "Arahan langkah demi langkah:"
+  },
+  "faq6Step1": {
+    "message": "Pasang sambungan: tambahkannya ke Chrome dan pin ke bar alat anda untuk akses mudah."
+  },
+  "faq6Step2": {
+    "message": "Terjemahan satu klik: buka WhatsApp Web, pilih sebarang teks dalam sembang, dan klik ikon penterjemah untuk melihatnya dalam bahasa pilihan anda."
+  },
+  "faq6Step3": {
+    "message": "Pengesanan automatik: gunakan ciri pengesanan untuk mengenal pasti bahasa yang tidak diketahui secara automatik."
+  },
+  "faq6Step4": {
+    "message": "Balas dalam mana-mana bahasa: taip jawapan anda dan gunakan ikon untuk menterjemahkannya ke bahasa penerima sebelum menghantar."
+  },
+  "faq6Step5": {
+    "message": "Auto-Terjemah: hidupkan ciri auto-terjemah masa nyata untuk mengendalikan terjemahan latar belakang dengan lancar semasa anda menaip."
+  },
+  "faq6VideoLabel": {
+    "message": "Tonton tutorial langkah demi langkah penuh"
+  },
+  "faq7Question": {
+    "message": "Bagaimana untuk menterjemah Mesej menggunakan Telegram Web Translator?"
+  },
+  "faq7Intro": {
+    "message": "Telegram Web Translator menyediakan terjemahan mesej masa nyata yang lancar terus dalam pelayar anda."
+  },
+  "faq7StepsTitle": {
+    "message": "Arahan langkah demi langkah:"
+  },
+  "faq7Step1": {
+    "message": "Pasang sambungan: tambah Lang Translator for Telegram dari Chrome Web Store dan pin."
+  },
+  "faq7Step2": {
+    "message": "Terjemah mesej masuk: buka Telegram Web, pilih bahasa sasaran dalam sambungan, dan klik ikon di sebelah mana-mana mesej untuk menterjemahkannya."
+  },
+  "faq7Step3": {
+    "message": "Kenal pasti bahasa: gunakan alat \"Detect Language\" jika anda menerima mesej dalam bahasa yang tidak dikenali."
+  },
+  "faq7Step4": {
+    "message": "Terjemah balasan: tulis mesej anda dalam bahasa ibunda anda dan klik ikon penterjemah untuk menukarnya ke bahasa penerima."
+  },
+  "faq7Step5": {
+    "message": "Dayakan Auto-Terjemah: aktifkan togol untuk menterjemah sembang anda secara automatik dalam masa nyata."
+  },
+  "faq7VideoLabel": {
+    "message": "Tonton tutorial langkah demi langkah penuh"
+  },
+  "faq8Question": {
+    "message": "Bagaimana untuk menghantar Mesej Pukal menggunakan Telegram Bulk Sender?"
+  },
+  "faq8Intro": {
+    "message": "Telegram Bulk Sender membolehkan anda mencapai khalayak ramai dengan selamat dan cekap."
+  },
+  "faq8StepsTitle": {
+    "message": "Arahan langkah demi langkah:"
+  },
+  "faq8Step1": {
+    "message": "Pasang sambungan: tambahkannya ke Chrome dan togol untuk mengalihkan secara automatik ke Telegram Web."
+  },
+  "faq8Step2": {
+    "message": "Tambah kenalan: taip nombor secara manual (dengan kod negara) atau muat naik senarai pukal melalui fail Excel/CSV."
+  },
+  "faq8Step3": {
+    "message": "Tulis mesej anda: tulis teks anda dalam kawasan mesej. Anda juga boleh menyimpannya sebagai templat untuk kegunaan masa depan."
+  },
+  "faq8Step4": {
+    "message": "Lampirkan media: tambah sehingga 7 lampiran, termasuk imej, video, atau dokumen."
+  },
+  "faq8Step5": {
+    "message": "Tetapkan Selang Masa: konfigurasikan kelewatan (disyorkan 15–20 saat) antara mesej untuk memastikan penghantaran selamat."
+  },
+  "faq8Step6": {
+    "message": "Jejaki prestasi: selepas menghantar, gunakan tab \"Reports\" untuk melihat nisbah kejayaan penghantaran dan muat turun data anda."
+  },
+  "faq8VideoLabel": {
+    "message": "Tonton tutorial langkah demi langkah penuh"
+  },
+  "faq9Question": {
+    "message": "Bagaimana untuk memuat turun Video menggunakan Telegram Video Downloader?"
+  },
+  "faq9Intro": {
+    "message": "Telegram Video Downloader membolehkan anda menyimpan media dari sembang ke peranti tempatan anda dengan hanya satu klik."
+  },
+  "faq9StepsTitle": {
+    "message": "Arahan langkah demi langkah:"
+  },
+  "faq9Step1": {
+    "message": "Pasang sambungan: tambah alat ke pelayar anda dan pastikan ia dipin ke bar alat."
+  },
+  "faq9Step2": {
+    "message": "Imbas video: buka Telegram Web dan klik ikon sambungan untuk melihat senarai semua video yang tersedia pada halaman semasa."
+  },
+  "faq9Step3": {
+    "message": "Muat Turun Langsung: alternatifnya, cari butang hijau \"Download\" yang muncul terus di atas imej dan video dalam bar sembang anda."
+  },
+  "faq9Step4": {
+    "message": "Imej Pukal: tukar ke tab \"Images\" dalam sambungan untuk pratonton dan muat turun semua gambar dari sembang sekaligus."
+  },
+  "faq9Step5": {
+    "message": "Pantau Kemajuan: gunakan tab \"Downloads\" untuk menjejaki kemajuan langsung, dan muat semula halaman untuk menetapkan semula pengimbas."
+  },
+  "faq9VideoLabel": {
+    "message": "Tonton tutorial langkah demi langkah penuh"
+  },
+  "faq10Question": {
+    "message": "Bagaimana untuk menterjemah mesej menggunakan Discord Web Translator?"
+  },
+  "faq10Intro": {
+    "message": "Discord Web Translator membantu anda memecahkan halangan bahasa dalam pelayan dan DM. Ikuti langkah-langkah ini:"
+  },
+  "faq10StepsTitle": {
+    "message": "Arahan langkah demi langkah:"
+  },
+  "faq10Step1": {
+    "message": "Pasang sambungan: muat turun dan pin sambungan Discord Translator ke pelayar Chrome anda."
+  },
+  "faq10Step2": {
+    "message": "Terjemahan Serta-merta: buka Discord Web dan klik ikon penterjemah pada mana-mana mesej untuk melihat versi terjemahan dengan segera."
+  },
+  "faq10Step3": {
+    "message": "Pengenalan Bahasa: tampal sebarang teks ke dalam alat untuk mengesan bahasa sumber secara automatik."
+  },
+  "faq10Step4": {
+    "message": "Hantar mesej terjemahan: taip jawapan anda, pilih bahasa sasaran, dan alat akan menterjemah teks anda untuk sembang."
+  },
+  "faq10Step5": {
+    "message": "Auto-Terjemah Latar Belakang: dayakan ciri auto-terjemah untuk mengendalikan mesej masuk dan keluar secara automatik."
+  },
+  "faq10VideoLabel": {
+    "message": "Tonton tutorial langkah demi langkah penuh"
+  },
+  "faq11Question": {
+    "message": "Bagaimana untuk membuat sandaran sembang WhatsApp menggunakan WA Chat Backup?"
+  },
+  "faq11Intro": {
+    "message": "WA Chat Backup membolehkan anda mengeksport dan menyimpan sembang WhatsApp Web dengan mudah mengikut bilangan mesej atau julat tarikh, dengan sokongan untuk pelbagai format fail."
+  },
+  "faq11StepsTitle": {
+    "message": "Arahan langkah demi langkah:"
+  },
+  "faq11Step1": {
+    "message": "Pasang sambungan WA Chat Backup dan buka WhatsApp Web."
+  },
+  "faq11Step2": {
+    "message": "Klik ikon sambungan dan pilih \"Backup based on\" daripada menu lungsur."
+  },
+  "faq11Step3": {
+    "message": "Pilih Count of messages atau Date range untuk sandaran anda."
+  },
+  "faq11Step4": {
+    "message": "Mulakan sandaran dan tunggu sehingga sembang anda dieksport."
+  },
+  "faq11Step5": {
+    "message": "Klik \"Download Chats\" untuk menyimpan perbualan yang dieksport."
+  },
+  "faq11Step6": {
+    "message": "Pilih format pilihan anda, seperti HTML, Excel, CSV atau JSON, untuk melihat dan menyimpan sembang anda."
+  },
+  "faq11VideoLabel": {
+    "message": "Tonton tutorial langkah demi langkah penuh"
+  },
+  "toggleAllPrivacy": {
+    "message": "Tukar Semua Ciri Privasi"
+  },
+  "blurIntensity": {
+    "message": "Keamatan Kabur"
+  },
+  "blurMessages": {
+    "message": "Kabur Mesej"
+  },
+  "blurLastMessagePreview": {
+    "message": "Kabur Pratonton Mesej Terakhir"
+  },
+  "blurUserGroupNames": {
+    "message": "Kabur Nama Pengguna/Kumpulan"
+  },
+  "blurProfilePictures": {
+    "message": "Kabur Gambar Profil"
+  },
+  "blurImages": {
+    "message": "Kabur Gambar"
+  },
+  "blurMediaGallery": {
+    "message": "Kabur Galeri Media"
+  },
+  "blurEntireWhatsapp": {
+    "message": "Kabur Seluruh WhatsApp"
+  },
+  "review": {
+    "message": "Ulasan"
+  },
+  "extPremiumSender": {
+    "message": "Penghantar Premium"
+  },
+  "extWADownloader": {
+    "message": "Pemuat Turun Kumpulan WhatsApp"
+  },
+  "extWAFilter": {
+    "message": "Penapis Nombor WhatsApp"
+  },
+  "extTGBulkSender": {
+    "message": "Penghantar Mesej Pukal Telegram"
+  },
+  "extWABackup": {
+    "message": "Sandaran Sembang WhatsApp"
+  },
+  "extWAStatusDownloader": {
+    "message": "Pemuat Turun Status WhatsApp"
+  },
+  "extDCTranslator": {
+    "message": "Penterjemah Discord Web"
+  },
+  "extTGDownloader": {
+    "message": "Pemuat Turun Media Telegram"
+  },
+  "extTGTranslator": {
+    "message": "Penterjemah Telegram Web"
+  },
+  "extWATranslator": {
+    "message": "Penterjemah WhatsApp Web"
+  },
+  "extTGPrivacy": {
+    "message": "Privasi Telegram"
+  },
+  "howToUse": {
+    "message": "Cara Menggunakan?"
+  },
+  "support": {
+    "message": "Sokongan"
+  },
+  "growOnWA": {
+    "message": "Berkembang di WA"
+  },
+  "version": {
+    "message": "Versi"
+  }
+} 
