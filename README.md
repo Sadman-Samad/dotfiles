@@ -7,7 +7,8 @@ Other branches (`main`, `arch`, `fedora`) hold Linux setups and are **not** affe
 ## Layout
 
 ```
-aerospace/aerospace.toml   # AeroSpace tiling WM config
+aerospace/aerospace.toml   # AeroSpace tiling WM config (per-display 1–10 workspaces, Ctrl+3 monitor toggle)
+aerospace/ws.sh            # Monitor-aware workspace switch/move helper
 ai-cli/                    # AI CLI configs, skills, commands, extensions (no secrets/DBs)
 alacritty/                 # Alacritty config (Catppuccin Mocha, 0.85 opacity)
 brew/Brewfile              # Minimal desktop-app bundle (aerospace, sketchybar, stats, ghostty, kitty, fonts)
@@ -17,6 +18,7 @@ git/gitconfig              # Git config
 kitty/kitty.conf           # Kitty terminal config
 nvim/                      # LazyVim config (TypeScript, Flutter, Prettier, auto-save + format)
 p10k/p10k.zsh              # Powerlevel10k prompt
+sketchybar/                # Custom Catppuccin Mocha top bar (AeroSpace, media, weather, stats, clock)
 zsh/                       # zshrc, zshenv, zprofile
 ```
 
@@ -41,6 +43,7 @@ ln -sf "$PWD/kitty/kitty.conf"         ~/.config/kitty/kitty.conf
 ln -sfn "$PWD/alacritty/.config/alacritty" ~/.config/alacritty
 ln -sfn "$PWD/chromium-brave" ~/.config/chromium-brave  # then run ~/.config/chromium-brave/install.sh
 ln -sfn "$PWD/nvim/.config/nvim"       ~/.config/nvim
+ln -sfn "$PWD/sketchybar"              ~/.config/sketchybar
 
 # 4. Symlink AI CLI configs (secrets/auth tokens & chat DBs are intentionally excluded)
 mkdir -p ~/.config/opencode ~/.codex ~/.config/muse/skills \
@@ -84,6 +87,11 @@ ln -sf "$PWD/ai-cli/karigor/agent/extensions/notify-on-turn-end.ts" ~/.karigor/a
 #    - AeroSpace: System Settings → General → Login Items → confirm "Allow in Background"
 #      (start-at-login is already true in aerospace.toml)
 #    - Stats: open app → Settings → General → Start at login
+#    - SketchyBar:
+#      brew trust --formula felixkratz/formulae/sketchybar
+#      brew services start felixkratz/formulae/sketchybar
+#    - Auto-hide native macOS menu bar:
+#      osascript -e 'tell application "System Events" to set autohide menu bar of dock preferences to true'
 ```
 
 ## Workspace layout (AeroSpace)

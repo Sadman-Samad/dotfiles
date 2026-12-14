@@ -1,0 +1,355 @@
+#!/usr/bin/env bash
+# SketchyBar configuration — Catppuccin Mocha + AeroSpace integration
+# Stored in ~/dotfiles/sketchybar and symlinked to ~/.config/sketchybar
+
+export PATH="/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:$PATH"
+
+CONFIG_DIR="${CONFIG_DIR:-$HOME/.config/sketchybar}"
+PLUGIN_DIR="$CONFIG_DIR/plugins"
+
+source "$CONFIG_DIR/colors.sh"
+source "$CONFIG_DIR/icons.sh"
+
+FONT_TEXT="JetBrainsMono Nerd Font"
+FONT_ICON="JetBrainsMono Nerd Font Propo"
+
+# ---------------------------------------------------------------------------
+# Bar appearance (floating translucent Catppuccin Mocha bar on all displays)
+# topmost=off allows the auto-hidden native macOS menu bar to slide over
+# SketchyBar whenever you hover the very top pixel edge.
+# ---------------------------------------------------------------------------
+sketchybar --bar \
+  position=top \
+  height=34 \
+  margin=8 \
+  y_offset=4 \
+  corner_radius=10 \
+  color="$BAR_BG" \
+  blur_radius=24 \
+  border_width=1 \
+  border_color="$BAR_BORDER" \
+  padding_left=8 \
+  padding_right=8 \
+  shadow=on \
+  display=all \
+  topmost=off \
+  sticky=on \
+  notch_width=0
+
+# Global item defaults
+sketchybar --default \
+  updates=when_shown \
+  icon.font="$FONT_ICON:Regular:15.0" \
+  icon.color="$TEXT" \
+  icon.padding_left=6 \
+  icon.padding_right=4 \
+  label.font="$FONT_TEXT:SemiBold:12.0" \
+  label.color="$TEXT" \
+  label.padding_left=2 \
+  label.padding_right=8 \
+  padding_left=3 \
+  padding_right=3 \
+  background.height=24 \
+  background.corner_radius=7 \
+  background.drawing=off \
+  popup.background.color="$POPUP_BG" \
+  popup.background.corner_radius=10 \
+  popup.background.border_width=1 \
+  popup.background.border_color="$POPUP_BORDER" \
+  popup.blur_radius=24 \
+  popup.y_offset=4
+
+# Custom AeroSpace events
+sketchybar --add event aerospace_workspace_change
+sketchybar --add event aerospace_mode_change
+
+# ---------------------------------------------------------------------------
+# LEFT: Apple menu + AeroSpace mode + AeroSpace workspaces + Front app
+# ---------------------------------------------------------------------------
+sketchybar --add item apple left \
+  --set apple \
+    icon="$ICON_APPLE" \
+    icon.font="$FONT_ICON:Regular:16.0" \
+    icon.color="$MAUVE" \
+    icon.padding_left=8 \
+    icon.padding_right=8 \
+    label.drawing=off \
+    background.drawing=on \
+    background.color="$PILL_BG" \
+    click_script="sketchybar --set apple popup.drawing=toggle" \
+  --add item apple.settings popup.apple \
+  --set apple.settings \
+    icon="󰒓" \
+    icon.color="$BLUE" \
+    label="System Settings" \
+    click_script="open -a 'System Settings'; sketchybar --set apple popup.drawing=off" \
+  --add item apple.reload_bar popup.apple \
+  --set apple.reload_bar \
+    icon="󰑓" \
+    icon.color="$TEAL" \
+    label="Reload SketchyBar" \
+    click_script="sketchybar --set apple popup.drawing=off; sketchybar --reload" \
+  --add item apple.reload_wm popup.apple \
+  --set apple.reload_wm \
+    icon="󰖲" \
+    icon.color="$MAUVE" \
+    label="Reload AeroSpace" \
+    click_script="sketchybar --set apple popup.drawing=off; /opt/homebrew/bin/aerospace reload-config; sketchybar --trigger aerospace_workspace_change" \
+  --add item apple.lock popup.apple \
+  --set apple.lock \
+    icon="󰌾" \
+    icon.color="$PEACH" \
+    label="Lock Screen" \
+    click_script="sketchybar --set apple popup.drawing=off; pmset displaysleepnow"
+
+# AeroSpace binding mode badge (hidden in main mode, visible in service mode)
+sketchybar --add item aerospace_mode left \
+  --set aerospace_mode \
+    drawing=off \
+    updates=on \
+    icon="$ICON_MODE" \
+    icon.color="$BASE" \
+    label="SERVICE" \
+    label.color="$BASE" \
+    label.font="$FONT_TEXT:Bold:11.5" \
+    background.drawing=on \
+    background.color="$PEACH" \
+    script="$PLUGIN_DIR/aerospace_mode.sh" \
+  --subscribe aerospace_mode aerospace_mode_change
+
+# Pre-register per-display AeroSpace workspaces:
+# - Display 1 (main):      space.1..space.10  (shown as 1..10 on Display 1)
+# - Display 2 (secondary): space.11..space.20 (shown as 1..10 on Display 2; hidden on single display)
+for sid in 1 2 3 4 5 6 7 8 9 10; do
+  sketchybar --add item "space.$sid" left \
+    --set "space.$sid" \
+      display=1 \
+      drawing=on \
+      icon="$sid" \
+      icon.font="$FONT_TEXT:Bold:12.0" \
+      icon.color="$OVERLAY0" \
+      icon.padding_left=7 \
+      icon.padding_right=7 \
+      label="" \
+      label.drawing=off \
+      label.font="$FONT_ICON:Regular:13.0" \
+      label.color="$SUBTEXT1" \
+      label.padding_left=0 \
+      label.padding_right=0 \
+      background.drawing=off \
+      background.color="$PILL_BG" \
+      background.corner_radius=7 \
+      background.height=24 \
+      padding_left=1 \
+      padding_right=1 \
+      click_script="/opt/homebrew/bin/aerospace workspace $sid"
+done
+
+for num in 1 2 3 4 5 6 7 8 9 10; do
+  sid=$((num + 10))
+  sketchybar --add item "space.$sid" left \
+    --set "space.$sid" \
+      display=2 \
+      drawing=off \
+      icon="$num" \
+      icon.font="$FONT_TEXT:Bold:12.0" \
+      icon.color="$OVERLAY0" \
+      icon.padding_left=7 \
+      icon.padding_right=7 \
+      label="" \
+      label.drawing=off \
+      label.font="$FONT_ICON:Regular:13.0" \
+      label.color="$SUBTEXT1" \
+      label.padding_left=0 \
+      label.padding_right=0 \
+      background.drawing=off \
+      background.color="$PILL_BG" \
+      background.corner_radius=7 \
+      background.height=24 \
+      padding_left=1 \
+      padding_right=1 \
+      click_script="/opt/homebrew/bin/aerospace workspace $sid"
+done
+
+# Single batched AeroSpace workspace controller (fast: 1 script + 1 IPC batch)
+sketchybar --add item aerospace_watcher left \
+  --set aerospace_watcher \
+    drawing=off \
+    updates=on \
+    update_freq=5 \
+    script="$PLUGIN_DIR/aerospace.sh" \
+  --subscribe aerospace_watcher aerospace_workspace_change front_app_switched display_change system_woke
+
+# Subtle divider + Front App indicator
+sketchybar --add item front_app_sep left \
+  --set front_app_sep \
+    icon="│" \
+    icon.color="$SURFACE2" \
+    icon.padding_left=4 \
+    icon.padding_right=4 \
+    label.drawing=off \
+    padding_left=0 \
+    padding_right=0
+
+sketchybar --add item front_app left \
+  --set front_app \
+    icon.color="$LAVENDER" \
+    icon.font="$FONT_ICON:Regular:14.5" \
+    label.color="$TEXT" \
+    label.font="$FONT_TEXT:Bold:12.0" \
+    label.max_chars=24 \
+    script="$PLUGIN_DIR/front_app.sh" \
+  --subscribe front_app front_app_switched
+
+# ---------------------------------------------------------------------------
+# CENTER: Media / Now Playing (auto-hides when nothing is playing)
+# ---------------------------------------------------------------------------
+sketchybar --add item media center \
+  --set media \
+    drawing=off \
+    updates=on \
+    update_freq=3 \
+    icon="$ICON_MEDIA_PLAY" \
+    icon.color="$PINK" \
+    icon.padding_left=8 \
+    icon.padding_right=5 \
+    label.color="$TEXT" \
+    label.max_chars=34 \
+    label.padding_right=10 \
+    background.drawing=on \
+    background.color="$PILL_BG" \
+    background.border_width=1 \
+    background.border_color="0x44f5c2e7" \
+    script="$PLUGIN_DIR/media.sh" \
+    click_script="$PLUGIN_DIR/media.sh toggle" \
+  --subscribe media media_change
+
+# ---------------------------------------------------------------------------
+# RIGHT: [ Weather ] [ CPU RAM ] [ Vol Wi-Fi Battery ] [ Clock ]
+# Note: SketchyBar places 'right' items from right-to-left in declaration order.
+# ---------------------------------------------------------------------------
+
+# 1. Clock & Date (rightmost)
+sketchybar --add item clock right \
+  --set clock \
+    update_freq=10 \
+    icon="$ICON_CLOCK" \
+    icon.color="$SAPPHIRE" \
+    icon.padding_left=8 \
+    label.color="$TEXT" \
+    label.font="$FONT_TEXT:Bold:12.0" \
+    label.padding_right=9 \
+    background.drawing=on \
+    background.color="$PILL_BG" \
+    script="$PLUGIN_DIR/clock.sh" \
+    click_script="open -a Calendar"
+
+# 2. Battery
+sketchybar --add item battery right \
+  --set battery \
+    update_freq=60 \
+    icon="$ICON_BATT_100" \
+    icon.color="$GREEN" \
+    background.drawing=on \
+    background.color="$PILL_BG" \
+    script="$PLUGIN_DIR/battery.sh" \
+  --subscribe battery system_woke power_source_change
+
+# 3. Wi-Fi (click opens status/IP popup)
+sketchybar --add item wifi right \
+  --set wifi \
+    update_freq=15 \
+    icon="$ICON_WIFI_ON" \
+    icon.color="$TEAL" \
+    background.drawing=on \
+    background.color="$PILL_BG" \
+    script="$PLUGIN_DIR/wifi.sh" \
+    click_script="sketchybar --set wifi popup.drawing=toggle" \
+  --add item wifi.ip popup.wifi \
+  --set wifi.ip \
+    icon="󰩟" \
+    icon.color="$SAPPHIRE" \
+    label="IP: --" \
+  --add item wifi.settings popup.wifi \
+  --set wifi.settings \
+    icon="󰒓" \
+    icon.color="$BLUE" \
+    label="Open Wi-Fi Settings" \
+    click_script="open 'x-apple.systempreferences:com.apple.wifi-settings-extension'; sketchybar --set wifi popup.drawing=off" \
+  --subscribe wifi wifi_change system_woke
+
+# 4. Volume (click mutes/unmutes, scroll adjusts volume)
+sketchybar --add item volume right \
+  --set volume \
+    icon="$ICON_VOL_HIGH" \
+    icon.color="$YELLOW" \
+    background.drawing=on \
+    background.color="$PILL_BG" \
+    script="$PLUGIN_DIR/volume.sh" \
+    click_script="$PLUGIN_DIR/volume.sh toggle" \
+  --subscribe volume volume_change mouse.scrolled
+
+# 5. RAM / Memory
+sketchybar --add item memory right \
+  --set memory \
+    update_freq=5 \
+    icon="$ICON_MEMORY" \
+    icon.color="$MAUVE" \
+    background.drawing=on \
+    background.color="$PILL_BG" \
+    script="$PLUGIN_DIR/memory.sh" \
+    click_script="open -a 'Activity Monitor'"
+
+# 6. CPU
+sketchybar --add item cpu right \
+  --set cpu \
+    update_freq=3 \
+    icon="$ICON_CPU" \
+    icon.color="$PEACH" \
+    background.drawing=on \
+    background.color="$PILL_BG" \
+    script="$PLUGIN_DIR/cpu.sh" \
+    click_script="open -a 'Activity Monitor'"
+
+# 7. Weather (Dhaka — click opens forecast details popup)
+sketchybar --add item weather right \
+  --set weather \
+    update_freq=1800 \
+    icon="󰖕" \
+    icon.color="$SKY" \
+    label="--°C" \
+    background.drawing=on \
+    background.color="$PILL_BG" \
+    script="$PLUGIN_DIR/weather.sh" \
+    click_script="sketchybar --set weather popup.drawing=toggle" \
+  --add item weather.location popup.weather \
+  --set weather.location \
+    icon="󰍎" \
+    icon.color="$MAUVE" \
+    label="Dhaka" \
+  --add item weather.condition popup.weather \
+  --set weather.condition \
+    icon="󰖕" \
+    icon.color="$SKY" \
+    label="Loading..." \
+  --add item weather.feels popup.weather \
+  --set weather.feels \
+    icon="󰔏" \
+    icon.color="$PEACH" \
+    label="Feels like: --" \
+  --add item weather.details popup.weather \
+  --set weather.details \
+    icon="󰖝" \
+    icon.color="$TEAL" \
+    label="Humidity / Wind: --" \
+  --add item weather.refresh popup.weather \
+  --set weather.refresh \
+    icon="󰑓" \
+    icon.color="$GREEN" \
+    label="Refresh weather" \
+    click_script="sketchybar --set weather popup.drawing=off; $PLUGIN_DIR/weather.sh force"
+
+# Force initial update of all items so nothing starts blank
+sketchybar --update
+"$PLUGIN_DIR/volume.sh" &
+"$PLUGIN_DIR/front_app.sh" &

@@ -8,7 +8,15 @@ config-version = 2
 
 # You can use it to add commands that run after AeroSpace startup.
 # Available commands : https://nikitabobko.github.io/AeroSpace/commands
-after-startup-command = []
+after-startup-command = [
+    'exec-and-forget /opt/homebrew/bin/sketchybar',
+]
+
+# Notify SketchyBar immediately on AeroSpace workspace switch
+exec-on-workspace-change = [
+    '/bin/bash', '-c',
+    '/opt/homebrew/bin/sketchybar --trigger aerospace_workspace_change FOCUSED_WORKSPACE=$AEROSPACE_FOCUSED_WORKSPACE',
+]
 
 # Start AeroSpace at login
 start-at-login = true
@@ -34,30 +42,30 @@ default-root-container-layout = 'tiles'
 #               tall monitor (anything higher than wide) gets vertical orientation
 default-root-container-orientation = 'auto'
 
-# Mouse follows focus when focused monitor changes
-# Drop it from your config, if you don't like this behavior
-# See https://nikitabobko.github.io/AeroSpace/guide#on-focus-changed-callbacks
-# See https://nikitabobko.github.io/AeroSpace/commands#move-mouse
-# Fallback value (if you omit the key): on-focused-monitor-changed = []
-on-focused-monitor-changed = ['move-mouse monitor-lazy-center']
+# Mouse follows focus when focused monitor changes + refresh SketchyBar focus highlight
+on-focused-monitor-changed = [
+    'move-mouse monitor-lazy-center',
+    'exec-and-forget /opt/homebrew/bin/sketchybar --trigger aerospace_workspace_change',
+]
 
 # You can effectively turn off macOS "Hide application" (cmd-h) feature by toggling this flag
 # Useful if you don't use this macOS feature, but accidentally hit cmd-h or cmd-alt-h key
 # Also see: https://nikitabobko.github.io/AeroSpace/goodies#disable-hide-app
 automatically-unhide-macos-hidden-apps = false
 
-# List of workspaces that should stay alive even when they contain no windows,
-# even when they are invisible.
-# This config option is only available since 'config-version = 2'
-# Fallback value (if you omit the key): persistent-workspaces = []
-persistent-workspaces = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B",
-                         "C", "D", "E", "F", "G", "I", "M", "N", "O", "P", "Q",
-                         "R", "S", "T", "U", "V", "W", "X", "Y", "Z"]
+# 10 workspaces for Main display (1-10) + 10 separate workspaces for Secondary display (11-20).
+# When only 1 display is connected, only 1-10 are used and shown in SketchyBar.
+persistent-workspaces = [
+    "1", "2", "3", "4", "5", "6", "7", "8", "9", "10",
+    "11", "12", "13", "14", "15", "16", "17", "18", "19", "20",
+]
 
 # A callback that runs every time binding mode changes
 # See: https://nikitabobko.github.io/AeroSpace/guide#binding-modes
 # See: https://nikitabobko.github.io/AeroSpace/commands#mode
-on-mode-changed = []
+on-mode-changed = [
+    'exec-and-forget /opt/homebrew/bin/sketchybar --trigger aerospace_mode_change',
+]
 
 focus-follows-mouse.enabled = false
 
@@ -77,8 +85,30 @@ gaps.inner.horizontal = 0
 gaps.inner.vertical =   0
 gaps.outer.left =       0
 gaps.outer.bottom =     0
-gaps.outer.top =        0
+gaps.outer.top =        42
 gaps.outer.right =      0
+
+[workspace-to-monitor-force-assignment]
+1  = 'main'
+2  = 'main'
+3  = 'main'
+4  = 'main'
+5  = 'main'
+6  = 'main'
+7  = 'main'
+8  = 'main'
+9  = 'main'
+10 = 'main'
+11 = ['secondary', 'main']
+12 = ['secondary', 'main']
+13 = ['secondary', 'main']
+14 = ['secondary', 'main']
+15 = ['secondary', 'main']
+16 = ['secondary', 'main']
+17 = ['secondary', 'main']
+18 = ['secondary', 'main']
+19 = ['secondary', 'main']
+20 = ['secondary', 'main']
 
 # 'main' binding mode declaration
 # See: https://nikitabobko.github.io/AeroSpace/guide#binding-modes
@@ -133,71 +163,40 @@ gaps.outer.right =      0
     alt-minus = 'resize smart -50'
     alt-equal = 'resize smart +50'
 
-    # See: https://nikitabobko.github.io/AeroSpace/commands#workspace
-    alt-1 = 'workspace 1'
-    alt-2 = 'workspace 2'
-    alt-3 = 'workspace 3'
-    alt-4 = 'workspace 4'
-    alt-5 = 'workspace 5'
-    alt-6 = 'workspace 6'
-    alt-7 = 'workspace 7'
-    alt-8 = 'workspace 8'
-    alt-9 = 'workspace 9'
-    alt-a = 'workspace A' # In your config, you can drop workspace bindings that you don't need
-    alt-b = 'workspace B'
-    alt-c = 'workspace C'
-    alt-d = 'workspace D'
-    alt-e = 'workspace E'
-    alt-f = 'workspace F'
-    alt-g = 'workspace G'
-    alt-i = 'workspace I'
-    alt-m = 'workspace M'
-    alt-n = 'workspace N'
-    alt-o = 'workspace O'
-    alt-p = 'workspace P'
-    alt-q = 'workspace Q'
-    alt-r = 'workspace R'
-    alt-s = 'workspace S'
-    alt-t = 'workspace T'
-    alt-u = 'workspace U'
-    alt-v = 'workspace V'
-    alt-w = 'workspace W'
-    alt-x = 'workspace X'
-    alt-y = 'workspace Y'
-    alt-z = 'workspace Z'
+    # Toggle focus between Display 1 and Display 2 (press again to switch back)
+    ctrl-3 = [
+        'focus-monitor --wrap-around next',
+        'exec-and-forget /opt/homebrew/bin/sketchybar --trigger aerospace_workspace_change',
+    ]
+    # Move focused window to the other display and follow it
+    ctrl-shift-3 = [
+        'move-node-to-monitor --wrap-around next --focus-follows-window',
+        'exec-and-forget /opt/homebrew/bin/sketchybar --trigger aerospace_workspace_change',
+    ]
 
-    # See: https://nikitabobko.github.io/AeroSpace/commands#move-node-to-workspace
-    alt-shift-1 = 'move-node-to-workspace 1'
-    alt-shift-2 = 'move-node-to-workspace 2'
-    alt-shift-3 = 'move-node-to-workspace 3'
-    alt-shift-4 = 'move-node-to-workspace 4'
-    alt-shift-5 = 'move-node-to-workspace 5'
-    alt-shift-6 = 'move-node-to-workspace 6'
-    alt-shift-7 = 'move-node-to-workspace 7'
-    alt-shift-8 = 'move-node-to-workspace 8'
-    alt-shift-9 = 'move-node-to-workspace 9'
-    alt-shift-a = 'move-node-to-workspace A'
-    alt-shift-b = 'move-node-to-workspace B'
-    alt-shift-c = 'move-node-to-workspace C'
-    alt-shift-d = 'move-node-to-workspace D'
-    alt-shift-e = 'move-node-to-workspace E'
-    alt-shift-f = 'move-node-to-workspace F'
-    alt-shift-g = 'move-node-to-workspace G'
-    alt-shift-i = 'move-node-to-workspace I'
-    alt-shift-m = 'move-node-to-workspace M'
-    alt-shift-n = 'move-node-to-workspace N'
-    alt-shift-o = 'move-node-to-workspace O'
-    alt-shift-p = 'move-node-to-workspace P'
-    alt-shift-q = 'move-node-to-workspace Q'
-    alt-shift-r = 'move-node-to-workspace R'
-    alt-shift-s = 'move-node-to-workspace S'
-    alt-shift-t = 'move-node-to-workspace T'
-    alt-shift-u = 'move-node-to-workspace U'
-    alt-shift-v = 'move-node-to-workspace V'
-    alt-shift-w = 'move-node-to-workspace W'
-    alt-shift-x = 'move-node-to-workspace X'
-    alt-shift-y = 'move-node-to-workspace Y'
-    alt-shift-z = 'move-node-to-workspace Z'
+    # Monitor-aware workspace switching: Alt+1..9 & Alt+0 controls 1..10 on the focused display
+    alt-1 = 'exec-and-forget /Users/sadman/dotfiles/aerospace/ws.sh switch 1'
+    alt-2 = 'exec-and-forget /Users/sadman/dotfiles/aerospace/ws.sh switch 2'
+    alt-3 = 'exec-and-forget /Users/sadman/dotfiles/aerospace/ws.sh switch 3'
+    alt-4 = 'exec-and-forget /Users/sadman/dotfiles/aerospace/ws.sh switch 4'
+    alt-5 = 'exec-and-forget /Users/sadman/dotfiles/aerospace/ws.sh switch 5'
+    alt-6 = 'exec-and-forget /Users/sadman/dotfiles/aerospace/ws.sh switch 6'
+    alt-7 = 'exec-and-forget /Users/sadman/dotfiles/aerospace/ws.sh switch 7'
+    alt-8 = 'exec-and-forget /Users/sadman/dotfiles/aerospace/ws.sh switch 8'
+    alt-9 = 'exec-and-forget /Users/sadman/dotfiles/aerospace/ws.sh switch 9'
+    alt-0 = 'exec-and-forget /Users/sadman/dotfiles/aerospace/ws.sh switch 10'
+
+    # Monitor-aware move window: Alt+Shift+1..9 & Alt+Shift+0 moves window on the focused display
+    alt-shift-1 = 'exec-and-forget /Users/sadman/dotfiles/aerospace/ws.sh move 1'
+    alt-shift-2 = 'exec-and-forget /Users/sadman/dotfiles/aerospace/ws.sh move 2'
+    alt-shift-3 = 'exec-and-forget /Users/sadman/dotfiles/aerospace/ws.sh move 3'
+    alt-shift-4 = 'exec-and-forget /Users/sadman/dotfiles/aerospace/ws.sh move 4'
+    alt-shift-5 = 'exec-and-forget /Users/sadman/dotfiles/aerospace/ws.sh move 5'
+    alt-shift-6 = 'exec-and-forget /Users/sadman/dotfiles/aerospace/ws.sh move 6'
+    alt-shift-7 = 'exec-and-forget /Users/sadman/dotfiles/aerospace/ws.sh move 7'
+    alt-shift-8 = 'exec-and-forget /Users/sadman/dotfiles/aerospace/ws.sh move 8'
+    alt-shift-9 = 'exec-and-forget /Users/sadman/dotfiles/aerospace/ws.sh move 9'
+    alt-shift-0 = 'exec-and-forget /Users/sadman/dotfiles/aerospace/ws.sh move 10'
 
     # See: https://nikitabobko.github.io/AeroSpace/commands#workspace-back-and-forth
     alt-tab = 'workspace-back-and-forth'
