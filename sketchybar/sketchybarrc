@@ -202,49 +202,28 @@ sketchybar --add item front_app left \
   --subscribe front_app front_app_switched
 
 # ---------------------------------------------------------------------------
-# CENTER: Media / Now Playing (auto-hides when nothing is playing)
+# CENTER: Month Day Time (dead-center on every display)
 # ---------------------------------------------------------------------------
-sketchybar --add item media center \
-  --set media \
-    drawing=off \
-    updates=on \
-    update_freq=3 \
-    icon="$ICON_MEDIA_PLAY" \
-    icon.color="$PINK" \
-    icon.padding_left=8 \
-    icon.padding_right=5 \
-    label.color="$TEXT" \
-    label.max_chars=34 \
-    label.padding_right=10 \
-    background.drawing=on \
-    background.color="$PILL_BG" \
-    background.border_width=1 \
-    background.border_color="0x44f5c2e7" \
-    script="$PLUGIN_DIR/media.sh" \
-    click_script="$PLUGIN_DIR/media.sh toggle" \
-  --subscribe media media_change
-
-# ---------------------------------------------------------------------------
-# RIGHT: [ Weather ] [ CPU RAM ] [ Vol Wi-Fi Battery ] [ Clock ]
-# Note: SketchyBar places 'right' items from right-to-left in declaration order.
-# ---------------------------------------------------------------------------
-
-# 1. Clock & Date (rightmost)
-sketchybar --add item clock right \
+sketchybar --add item clock center \
   --set clock \
     update_freq=10 \
     icon="$ICON_CLOCK" \
     icon.color="$SAPPHIRE" \
-    icon.padding_left=8 \
+    icon.padding_left=9 \
     label.color="$TEXT" \
-    label.font="$FONT_TEXT:Bold:12.0" \
-    label.padding_right=9 \
+    label.font="$FONT_TEXT:Bold:12.5" \
+    label.padding_right=10 \
     background.drawing=on \
     background.color="$PILL_BG" \
     script="$PLUGIN_DIR/clock.sh" \
     click_script="open -a Calendar"
 
-# 2. Battery
+# ---------------------------------------------------------------------------
+# RIGHT: [ Media ] [ Weather ] [ CPU RAM ] [ Vol Wi-Fi Battery ]
+# Note: SketchyBar places 'right' items from right-to-left in declaration order.
+# ---------------------------------------------------------------------------
+
+# 1. Battery (rightmost)
 sketchybar --add item battery right \
   --set battery \
     update_freq=60 \
@@ -348,6 +327,27 @@ sketchybar --add item weather right \
     icon.color="$GREEN" \
     label="Refresh weather" \
     click_script="sketchybar --set weather popup.drawing=off; $PLUGIN_DIR/weather.sh force"
+
+# Media / Now Playing (auto-hides when nothing is playing; sits beside weather so clock stays centered)
+sketchybar --add item media right \
+  --set media \
+    drawing=off \
+    updates=on \
+    update_freq=3 \
+    icon="$ICON_MEDIA_PLAY" \
+    icon.color="$PINK" \
+    icon.padding_left=8 \
+    icon.padding_right=5 \
+    label.color="$TEXT" \
+    label.max_chars=24 \
+    label.padding_right=10 \
+    background.drawing=on \
+    background.color="$PILL_BG" \
+    background.border_width=1 \
+    background.border_color="0x44f5c2e7" \
+    script="$PLUGIN_DIR/media.sh" \
+    click_script="$PLUGIN_DIR/media.sh toggle" \
+  --subscribe media media_change
 
 # Force initial update of all items so nothing starts blank
 sketchybar --update
