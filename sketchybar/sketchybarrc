@@ -296,6 +296,46 @@ sketchybar --add item disk right \
     click_script="open 'x-apple.systempreferences:com.apple.settings.Storage'; sketchybar --set disk popup.drawing=off" \
   --subscribe disk system_woke
 
+# 5b. Caches (click opens per-cache sizes popup; Clean deletes regenerable caches)
+sketchybar --add item cache right \
+  --set cache \
+    update_freq=60 \
+    icon="🧹" \
+    icon.color="$YELLOW" \
+    label="--" \
+    background.drawing=on \
+    background.color="$PILL_BG" \
+    script="$PLUGIN_DIR/caches.sh" \
+    click_script="sketchybar --set cache popup.drawing=toggle" \
+  --add item cache.total popup.cache \
+  --set cache.total \
+    icon="$ICON_DISK" \
+    icon.color="$BLUE" \
+    label="Total: --" \
+  --add item cache.homebrew popup.cache \
+  --set cache.homebrew label="Homebrew — --" \
+  --add item cache.gobuild popup.cache \
+  --set cache.gobuild label="Go build — --" \
+  --add item cache.colima popup.cache \
+  --set cache.colima label="Colima — --" \
+  --add item cache.chromium popup.cache \
+  --set cache.chromium label="Chromium — --" \
+  --add item cache.xcodederiveddata popup.cache \
+  --set cache.xcodederiveddata label="Xcode DerivedData — --" \
+  --add item cache.npm popup.cache \
+  --set cache.npm label="npm — --" \
+  --add item cache.pip popup.cache \
+  --set cache.pip label="pip — --" \
+  --add item cache.yarn popup.cache \
+  --set cache.yarn label="Yarn — --" \
+  --add item cache.clean popup.cache \
+  --set cache.clean \
+    icon="🧹" \
+    icon.color="$RED" \
+    label="Clean caches now" \
+    click_script="$PLUGIN_DIR/caches.sh clean; sketchybar --set cache popup.drawing=off" \
+  --subscribe cache system_woke
+
 # 6. RAM / Memory
 sketchybar --add item memory right \
   --set memory \

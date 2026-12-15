@@ -5,7 +5,7 @@ if [[ -r "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh" ]]
   source "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh"
 fi
 
-if [[ -f "/opt/homebrew/bin/brew" ]];then
+if [[ -z "$HOMEBREW_PREFIX" && -f "/opt/homebrew/bin/brew" ]]; then
   # If you're using macOS, you'll want this enabled
   eval "$(/opt/homebrew/bin/brew shellenv)"
 fi
@@ -274,7 +274,8 @@ export SDKMAN_DIR="$HOME/.sdkman"
 export PATH="/home/galib/.config/shorebird/bin:$PATH"
 
 # Claude Code Templates - Global Agents
-export PATH="/home/galib/.claude-code-templates/bin:$PATH"export PATH="/opt/nvim/bin:$PATH"
+export PATH="/home/galib/.claude-code-templates/bin:$PATH"
+export PATH="/opt/nvim/bin:$PATH"
 export PATH="$HOME/.rbenv/bin:$PATH"
 command -v rbenv >/dev/null 2>&1 && eval "$(rbenv init - zsh)"
 
