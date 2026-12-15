@@ -6,6 +6,7 @@ export ICON_MODE="󰘳"
 export ICON_CLOCK="󰃭"
 export ICON_CPU=""
 export ICON_MEMORY="󰍛"
+export ICON_DISK="󰋊"
 export ICON_WIFI_ON="󰖩"
 export ICON_WIFI_OFF="󰖪"
 export ICON_VOL_HIGH="󰕾"
@@ -20,6 +21,7 @@ export ICON_BATT_25="󰁼"
 export ICON_BATT_0="󰂃"
 export ICON_MEDIA_PLAY="󰎈"
 export ICON_MEDIA_PAUSE="󰏤"
+export ICON_UPDATES="󰚰"
 
 # Map macOS app name (case-insensitive) to a crisp Nerd Font icon
 app_icon() {

@@ -219,7 +219,7 @@ sketchybar --add item clock center \
     click_script="open -a Calendar"
 
 # ---------------------------------------------------------------------------
-# RIGHT: [ Media ] [ Weather ] [ CPU RAM ] [ Vol Wi-Fi Battery ]
+# RIGHT: [ Media ] [ Weather ] [ Updates ] [ CPU RAM Disk ] [ Vol Wi-Fi Battery ]
 # Note: SketchyBar places 'right' items from right-to-left in declaration order.
 # ---------------------------------------------------------------------------
 
@@ -268,7 +268,35 @@ sketchybar --add item volume right \
     click_script="$PLUGIN_DIR/volume.sh toggle" \
   --subscribe volume volume_change mouse.scrolled
 
-# 5. RAM / Memory
+# 5. Storage / Disk (click opens usage/free details popup)
+sketchybar --add item disk right \
+  --set disk \
+    update_freq=60 \
+    icon="$ICON_DISK" \
+    icon.color="$BLUE" \
+    background.drawing=on \
+    background.color="$PILL_BG" \
+    script="$PLUGIN_DIR/disk.sh" \
+    click_script="sketchybar --set disk popup.drawing=toggle" \
+  --add item disk.usage popup.disk \
+  --set disk.usage \
+    icon="$ICON_DISK" \
+    icon.color="$BLUE" \
+    label="Used: -- / --" \
+  --add item disk.free popup.disk \
+  --set disk.free \
+    icon="󰋊" \
+    icon.color="$GREEN" \
+    label="Free: --" \
+  --add item disk.settings popup.disk \
+  --set disk.settings \
+    icon="󰒓" \
+    icon.color="$SAPPHIRE" \
+    label="Open Storage Settings" \
+    click_script="open 'x-apple.systempreferences:com.apple.settings.Storage'; sketchybar --set disk popup.drawing=off" \
+  --subscribe disk system_woke
+
+# 6. RAM / Memory
 sketchybar --add item memory right \
   --set memory \
     update_freq=5 \
@@ -279,7 +307,7 @@ sketchybar --add item memory right \
     script="$PLUGIN_DIR/memory.sh" \
     click_script="open -a 'Activity Monitor'"
 
-# 6. CPU
+# 7. CPU
 sketchybar --add item cpu right \
   --set cpu \
     update_freq=3 \
@@ -290,7 +318,45 @@ sketchybar --add item cpu right \
     script="$PLUGIN_DIR/cpu.sh" \
     click_script="open -a 'Activity Monitor'"
 
-# 7. Weather (Dhaka — click opens forecast details popup)
+# 8. Homebrew Updates (auto-hides when up to date; left-click upgrades in terminal, right-click opens details popup)
+sketchybar --add item updates right \
+  --set updates \
+    drawing=off \
+    updates=on \
+    update_freq=3600 \
+    icon="$ICON_UPDATES" \
+    icon.color="$GREEN" \
+    background.drawing=on \
+    background.color="$PILL_BG" \
+    background.border_width=1 \
+    background.border_color="0x44a6e3a1" \
+    script="$PLUGIN_DIR/updates.sh" \
+    click_script="$PLUGIN_DIR/updates.sh click" \
+  --add item updates.summary popup.updates \
+  --set updates.summary \
+    icon="$ICON_UPDATES" \
+    icon.color="$GREEN" \
+    label="Checking Homebrew updates..." \
+  --add item updates.list popup.updates \
+  --set updates.list \
+    icon="󰏖" \
+    icon.color="$SUBTEXT1" \
+    label="--" \
+  --add item updates.upgrade popup.updates \
+  --set updates.upgrade \
+    icon="" \
+    icon.color="$PEACH" \
+    label="Upgrade all in Terminal" \
+    click_script="$PLUGIN_DIR/updates.sh upgrade" \
+  --add item updates.refresh popup.updates \
+  --set updates.refresh \
+    icon="󰑓" \
+    icon.color="$SKY" \
+    label="Refresh update check" \
+    click_script="sketchybar --set updates popup.drawing=off; $PLUGIN_DIR/updates.sh force" \
+  --subscribe updates system_woke
+
+# 9. Weather (Dhaka — click opens forecast details popup)
 sketchybar --add item weather right \
   --set weather \
     update_freq=1800 \
