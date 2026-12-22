@@ -1,8 +1,8 @@
 [Daemon]
-Autolock=false
+Autolock=true
 LockGrace=0
 LockOnResume=false
-Timeout=0
+Timeout=5
 
 [Greeter]
 Theme=com.sadman.animelock

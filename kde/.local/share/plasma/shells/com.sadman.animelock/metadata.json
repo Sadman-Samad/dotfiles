@@ -8,12 +8,14 @@
     ],
     "Category": "",
     "Description": "Anime live-wallpaper lock screen shell package (Luffy, Gojo, Itadori, Kakashi, Ichigo, Aizen)",
+    "Icon": "user-desktop",
     "Id": "com.sadman.animelock",
-    "License": "GPLv2+",
-    "Name": "AnimeLock (Lock Screen)",
+    "License": "GPL-2.0+",
+    "Name": "AnimeLock",
     "Website": ""
   },
   "Keywords": "lock;screen;anime;",
   "X-KDE-ParentApp": "org.kde.plasmashell",
-  "X-Plasma-APIVersion": "2"
+  "X-Plasma-APIVersion": "2",
+  "X-Plasma-FallbackPackage": "org.kde.plasma.desktop"
 }
