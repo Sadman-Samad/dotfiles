@@ -46,7 +46,6 @@ zinit snippet OMZP::command-not-found
 
 # TOOLS
 
-zinit snippet OMZP::zoxide
 zinit snippet OMZP::tmux
 zinit snippet OMZP::ssh
 zinit snippet OMZP::rsync
@@ -104,13 +103,10 @@ zstyle ':fzf-tab:complete:__zoxide_z:*' fzf-preview 'ls --color $realpath'
 alias ls='eza --color=always --long --git --icons=always'
 alias v='nvim .'
 alias vi='nvim'
-alias cd='z'
 alias t='tmux-se'
 alias c='clear'
 alias fv='nvim $(fd . -H ~ | fzf --algo=v1 -m --preview="bat --color=always {}")'
 alias fp='tmux-se'
-alias kube_vps='ssh -i ~/.ssh/id_ed25519 faisal@13.126.197.249'
-alias local_vps='ssh -i ~/.ssh/id_ed25519 root@vm.softcellbd.net -p 65535'
 
 # Claude Code aliases
 alias cc='claude'
@@ -122,19 +118,49 @@ alias ccv='claude --verbose'   # Verbose logging
 alias ccu='claude update'      # Update Claude Code
 alias ccm='claude mcp'         # MCP server configuration
 
+# Muse Code wrapper & aliases (keep approval prompts on + allow SSH git push in interactive/resume runs)
+muse() {
+  case "${1:-}" in
+    exec|config|export|trace|model-profile|skills|voice|plugins|sandbox|schema|serve|attach|acp|session-message|sessions|mcp|auth|login|logout|usage|init|-h|--help|-V|--version)
+      command muse "$@"
+      return
+      ;;
+  esac
+  local -a extra=()
+  local has_approval=0 has_net=0 arg
+  for arg in "$@"; do
+    case "$arg" in
+      --yolo|--permission-profile|--permission-profile=*) has_approval=1; has_net=1 ;;
+      --approval-mode|--approval-mode=*|--disable-approval) has_approval=1 ;;
+      --sandbox-network|--sandbox-network=*|--disable-sandbox) has_net=1 ;;
+    esac
+  done
+  (( has_approval )) || extra+=(--approval-mode on-request)
+  (( has_net )) || extra+=(--sandbox-network enabled)
+  if [[ "${1:-}" == "resume" ]]; then
+    shift
+    command muse resume "${extra[@]}" "$@"
+  else
+    command muse "${extra[@]}" "$@"
+  fi
+}
+alias ms='muse'
+alias msr='muse resume'
+alias msy='muse --disable-sandbox'
+alias msry='muse resume --disable-sandbox'
+
 # ADD Env
 
 export PATH="$HOME/dotfiles:$PATH"
 export PATH="$HOME/.local/script:$PATH"
-export PATH="/opt/flutter/bin:$PATH"
-export PATH="$PATH:$HOME/.config/composer/vendor/bin"
+[[ -d "/opt/flutter/bin" ]] && export PATH="/opt/flutter/bin:$PATH"
+[[ -d "$HOME/.config/composer/vendor/bin" ]] && export PATH="$PATH:$HOME/.config/composer/vendor/bin"
 # bun
 export BUN_INSTALL="$HOME/.bun"
-export PATH="$BUN_INSTALL/bin:$PATH"
-#mason
-export PATH="$PATH":"$HOME/.pub-cache/bin"
-#shorebird
-export PATH="$PATH":"$HOME/.shorebird/bin/shorebird"
+[[ -d "$BUN_INSTALL/bin" ]] && export PATH="$BUN_INSTALL/bin:$PATH"
+# pub / shorebird
+[[ -d "$HOME/.pub-cache/bin" ]] && export PATH="$PATH:$HOME/.pub-cache/bin"
+[[ -d "$HOME/.shorebird/bin" ]] && export PATH="$HOME/.shorebird/bin:$PATH"
 # Shell integrations
 
 
@@ -207,7 +233,6 @@ eval "$(zoxide init --cmd cd zsh)"
 
 # bun completions
 [ -s "$HOME/.bun/_bun" ] && source "$HOME/.bun/_bun"
-export PATH="$HOME/.shorebird/bin:$PATH"
 
 # Shorebird token conditional activation
 # Function to load Shorebird token only when needed
