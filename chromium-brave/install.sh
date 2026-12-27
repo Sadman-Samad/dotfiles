@@ -1,16 +1,17 @@
 #!/usr/bin/env bash
 # Installs the Brave-style configuration into Chromium and rebrands the app
-# bundle so it appears as "Brave" everywhere (Dock, Spotlight, menu bar).
+# bundle so it appears as "lian" everywhere (Dock, Spotlight, menu bar).
 #
 # What this does, in order:
 #   1. Links the managed-policy plist into ~/Library/Managed Preferences/.
-#   2. Locates the Chromium app bundle (Chromium.app or Brave.app if previously
-#      rebranded), renames it to Brave.app, swaps the icon to brave.icns, and
-#      sets CFBundleName / CFBundleDisplayName to "Brave".
+#   2. Locates the Chromium app bundle (lian.app if already installed, else
+#      Brave.app or Chromium.app), renames it to lian.app, swaps the icon to brave.icns, and
+#      sets CFBundleName / CFBundleDisplayName to "lian".
 #   3. Wraps the real Chromium binary with a shell script that prepends
 #      --force-dark-mode, --load-extension (theme + NTP), and telemetry-off
 #      flags. The wrapper also pins ack_existing_ntp_extensions so Chromium
-#      can't prompt to revert the NTP when the search engine changes.
+#      can't prompt to revert the NTP when the search engine changes, and it
+#      stops loading extensions that were removed inside the browser.
 #   4. Re-registers the bundle with LaunchServices and restarts the Dock.
 #
 # Idempotent. Re-run after any Chromium upgrade. Preserves backups of the
@@ -22,13 +23,13 @@ BUNDLE_ID="org.chromium.Chromium"   # kept as Chromium so policy still applies
 MANAGED_DIR="$HOME/Library/Managed Preferences"
 LSREGISTER="/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/LaunchServices.framework/Versions/A/Support/lsregister"
 
-# Locate the app bundle. Fresh install: Chromium.app. After this script: Brave.app.
+# Locate the app bundle. Fresh install: Chromium.app. After this script: lian.app.
 APP=""
-for candidate in "/Applications/Brave.app" "/Applications/Chromium.app"; do
+for candidate in "/Applications/lian.app" "/Applications/Brave.app" "/Applications/Chromium.app"; do
   if [ -d "$candidate" ]; then APP="$candidate"; break; fi
 done
 if [ -z "$APP" ]; then
-  echo "ERROR: neither /Applications/Brave.app nor /Applications/Chromium.app found." >&2
+  echo "ERROR: no lian.app, Brave.app or Chromium.app found in /Applications." >&2
   exit 1
 fi
 
@@ -41,15 +42,11 @@ if ! defaults read "$MANAGED_DIR/$BUNDLE_ID.plist" >/dev/null 2>&1; then
 fi
 echo "Policy plist:  OK"
 
-# --- 2. Rebrand to Brave.app -------------------------------------------------
-if [ "$APP" != "/Applications/Brave.app" ]; then
-  if [ -d "/Applications/Brave.app" ]; then
-    echo "ERROR: /Applications/Brave.app already exists but $APP also found." >&2
-    echo "       Resolve manually before re-running." >&2; exit 1
-  fi
-  mv "$APP" /Applications/Brave.app
-  APP=/Applications/Brave.app
-  echo "Renamed:       Chromium.app -> Brave.app"
+# --- 2. Rebrand to lian.app --------------------------------------------------
+if [ "$APP" != "/Applications/lian.app" ]; then
+  mv "$APP" /Applications/lian.app
+  echo "Renamed:       $(basename "$APP") -> lian.app"
+  APP=/Applications/lian.app
 fi
 
 BIN_DIR="$APP/Contents/MacOS"
@@ -67,9 +64,9 @@ echo "Icon:          brave.icns installed"
 if [ ! -f "$PLIST.chromium-backup" ]; then
   cp "$PLIST" "$PLIST.chromium-backup"
 fi
-defaults write "$PLIST" CFBundleName        -string "Brave"
-defaults write "$PLIST" CFBundleDisplayName -string "Brave"
-echo "Plist:         CFBundleName=Brave, CFBundleIdentifier=$BUNDLE_ID (unchanged)"
+defaults write "$PLIST" CFBundleName        -string "lian"
+defaults write "$PLIST" CFBundleDisplayName -string "lian"
+echo "Plist:         CFBundleName=lian, CFBundleIdentifier=$BUNDLE_ID (unchanged)"
 
 # --- 3. Binary wrapper -------------------------------------------------------
 if [ -x "$BIN_DIR/Chromium" ] && [ ! -x "$BIN_DIR/Chromium.real" ]; then
@@ -85,7 +82,7 @@ fi
 
 cat > "$BIN_DIR/Chromium" <<'WRAPPER'
 #!/usr/bin/env bash
-# Brave-styled Chromium launcher. Lives inside Brave.app.
+# Brave-styled Chromium launcher. Lives inside lian.app.
 #
 # Loads every extension via --load-extension (unpacked dirs under
 # ~/.config/chromium-brave/extensions/). This bypasses the macOS restriction
@@ -101,6 +98,67 @@ EXT_DIR="$HOME/.config/chromium-brave/extensions"
 PROFILE_DIR="$HOME/Library/Application Support/Chromium"
 PREFS="$PROFILE_DIR/Default/Preferences"
 
+# Remember extensions removed inside the browser. Chromium drops a removed
+# extension from the profile but leaves its folder in $EXT_DIR, so it used to
+# come back on the next launch. Anything loaded last launch that is now missing
+# from a profile used since then goes into $REMOVED and is not loaded again (in
+# any profile). To bring one back, delete its line from that file.
+REMOVED="$PROFILE_DIR/lian-removed-extensions.txt"
+python3 - "$EXT_DIR" "$PROFILE_DIR" "$REMOVED" "${LIAN_DISABLE_EXTENSIONS:-0}" <<'PY' || true
+import glob, json, os, sys, time
+ext_dir, profile_dir, removed_file, disabled = sys.argv[1:5]
+state_file = os.path.join(profile_dir, "lian-last-launch.json")
+
+def running():
+    try:
+        pid = int(os.readlink(os.path.join(profile_dir, "SingletonLock")).rsplit("-", 1)[1])
+        os.kill(pid, 0)
+        return True
+    except (OSError, ValueError, IndexError):
+        return False
+
+def registered(prefs):
+    with open(prefs) as f:
+        entries = json.load(f).get("extensions", {}).get("settings", {}).values()
+    root = os.path.realpath(ext_dir)
+    paths = [e.get("path") or "" for e in entries]
+    return {os.path.basename(p) for p in paths
+            if os.path.realpath(os.path.dirname(p)) == root}
+
+# Already open: this launch only opens a window in the running browser.
+if not os.path.isdir(profile_dir) or running():
+    sys.exit()
+
+removed = []
+if os.path.exists(removed_file):
+    with open(removed_file) as f:
+        removed = [line.strip() for line in f if line.strip()]
+try:
+    with open(state_file) as f:
+        last = json.load(f)
+except (OSError, ValueError):
+    last = {"time": 0, "loaded": []}
+
+for prefs in glob.glob(os.path.join(glob.escape(profile_dir), "*", "Secure Preferences")):
+    try:
+        if os.path.getmtime(prefs) <= last["time"]:
+            continue  # profile not used since the last launch
+        present = registered(prefs)
+    except (OSError, ValueError):
+        continue
+    # None left at all means the profile was reset, not that all were removed.
+    if present & set(last["loaded"]):
+        removed += [n for n in last["loaded"] if n not in present and n not in removed]
+
+with open(removed_file, "w") as f:
+    f.writelines(n + "\n" for n in removed)
+loaded = [] if disabled == "1" else sorted(
+    n for n in os.listdir(ext_dir)
+    if n not in removed and os.path.isfile(os.path.join(ext_dir, n, "manifest.json")))
+with open(state_file, "w") as f:
+    json.dump({"time": time.time(), "loaded": loaded}, f)
+PY
+
 # Build a comma-separated list of every unpacked extension under $EXT_DIR.
 # Every directory with a manifest.json loads on every launch, so adding an
 # extension is just dropping its unpacked folder into $EXT_DIR (no store
@@ -110,6 +168,7 @@ EXT_LIST=""
 if [ "${LIAN_DISABLE_EXTENSIONS:-0}" != "1" ]; then
   for d in "$EXT_DIR"/*/; do
     [ -f "${d}manifest.json" ] || continue
+    grep -qxF "$(basename "$d")" "$REMOVED" 2>/dev/null && continue
     EXT_LIST="${EXT_LIST:+$EXT_LIST,}${d%/}"
   done
 fi
@@ -127,6 +186,11 @@ except Exception:
 PY
 fi
 
+EXT_ARGS=()
+if [ -n "$EXT_LIST" ]; then
+  EXT_ARGS+=(--load-extension="$EXT_LIST")
+fi
+
 exec "$BIN" \
   --force-dark-mode \
   --disable-background-mode \
@@ -135,7 +199,7 @@ exec "$BIN" \
   --disable-metrics \
   --disable-metrics-system-data \
   --no-pings \
-  --load-extension="$EXT_LIST" \
+  ${EXT_ARGS[@]+"${EXT_ARGS[@]}"} \
   --user-data-dir="$PROFILE_DIR" \
   "$@"
 WRAPPER
@@ -149,5 +213,5 @@ killall Dock >/dev/null 2>&1 || true
 echo "Registered:    $APP with LaunchServices"
 
 # --- Done --------------------------------------------------------------------
-echo "Done. Launch via Dock / Spotlight / 'open -a Brave'."
+echo "Done. Launch via Dock / Spotlight / 'open -a lian'."
 echo "The Brave theme + NTP survive search-engine changes (NTP-ack pref pinned)."
