@@ -12,6 +12,7 @@ var LianAdBlock = (function () {
     blockAnnoyances: true,
     stripTrackingParams: true,
     hideCosmetic: true,
+    blockPopups: true,
     showBadge: true,
     allowlist: []
   };
@@ -23,6 +24,7 @@ var LianAdBlock = (function () {
     'blockAnnoyances',
     'stripTrackingParams',
     'hideCosmetic',
+    'blockPopups',
     'showBadge'
   ];
 

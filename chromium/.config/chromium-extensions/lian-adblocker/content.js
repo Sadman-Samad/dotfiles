@@ -13,16 +13,19 @@
   root.dataset.laInstalled = '1';
 
   var host = LianAdBlock.cleanHost(location.hostname);
+  var refHost = LianAdBlock.hostFromUrl(document.referrer);
 
   function applySettings(raw) {
     var settings = LianAdBlock.cleanSettings(raw);
     var paused =
       !settings.enabled ||
-      (host !== null && LianAdBlock.isHostAllowlisted(host, settings.allowlist));
+      (host !== null && LianAdBlock.isHostAllowlisted(host, settings.allowlist)) ||
+      (refHost !== null && LianAdBlock.isHostAllowlisted(refHost, settings.allowlist));
 
     root.dataset.laPaused = paused ? '1' : '0';
     root.dataset.laCosmetic = !paused && settings.hideCosmetic ? '1' : '0';
     root.dataset.laAnnoyances = !paused && settings.blockAnnoyances ? '1' : '0';
+    root.dataset.laPopups = !paused && settings.blockPopups ? '1' : '0';
   }
 
   chrome.storage.local.get(['settings'], function (result) {
