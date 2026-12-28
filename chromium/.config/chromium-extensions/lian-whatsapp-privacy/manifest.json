@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "Lian WhatsApp Privacy",
+  "version": "1.0.0",
+  "description": "Blur messages, names, photos and previews on WhatsApp Web until you press and hold. Private by design: no account, no tracking, nothing leaves your browser.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": ["storage"],
+  "host_permissions": ["https://web.whatsapp.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_title": "Lian WhatsApp Privacy",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://web.whatsapp.com/*"],
+      "js": ["settings.js", "content.js"],
+      "css": ["privacy.css"],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ]
+}

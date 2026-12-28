@@ -35,6 +35,7 @@ Or apply individual packages with [GNU Stow](https://www.gnu.org/software/stow/)
 | `git` | git identity |
 | `bin` | helper scripts (~/.local/script, ~/bin) |
 | `vscode` | VSCode keybindings/settings |
+| `chromium` | Chromium flags (`~/.config/chromium-flags.conf`) + `lian-whatsapp-privacy` MV3 extension |
 | `ai-cli` | portable AI CLI configs (Claude, Codex, Antigravity/Gemini, Muse, OpenCode, Karigor) + shared global skills linker (`./ai-cli/link.sh`) |
 
 ## Capturing live KDE config after changes

@@ -15,6 +15,7 @@ GNU Stow packages; each top-level dir maps to `$HOME`:
 | `alacritty` `kitty` `ghostty` `wezterm` | terminal configs | daily drivers: Ghostty, Kitty, Alacritty |
 | `zsh` `bash` `p10k` `tmux` `nvim` `git` `vscode` `rofi` `fcitx5` | shells/editor/tools | nvim is LazyVim (`lazy-lock.json` committed) |
 | `bin` | helper scripts | `capture-kde-config`, `sync-kde-config`, `kde-shortcuts`, `apply-shortcuts-preset`, `gen-lockscreen-stills` |
+| `chromium` | `~/.config/chromium-flags.conf`, `~/.config/chromium-extensions/lian-whatsapp-privacy` | Chromium flags + local `Lian WhatsApp Privacy` MV3 extension |
 | `ai-cli` | `~/.claude`, `~/.codex`, `~/.gemini`, `~/.config/{muse,opencode}`, `~/.karigor/agent`, `~/.agents/skills` | portable AI CLI configs (no tokens/DBs) + `./ai-cli/link.sh` wiring global skills from `agent-hub/.agents/skills` |
 
 ## Setup
