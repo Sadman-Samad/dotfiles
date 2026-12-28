@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="popup.css" />
+    <title>Lian AdBlocker</title>
+  </head>
+  <body>
+    <main>
+      <h1>Lian AdBlocker</h1>
+
+      <label class="shield" id="shieldRow">
+        <input type="checkbox" id="enabled" />
+        <span id="shieldLabel">Shield enabled</span>
+      </label>
+
+      <div class="site-box" id="siteBox" hidden>
+        <div class="site-row">
+          <span class="site-host" id="siteHost"></span>
+          <button type="button" id="siteToggle">Pause on site</button>
+        </div>
+        <p class="hint" id="siteStatus"></p>
+      </div>
+
+      <fieldset>
+        <legend>Block</legend>
+        <label><input type="checkbox" id="blockAds" /> Ad networks</label>
+        <label><input type="checkbox" id="blockTrackers" /> Trackers &amp; analytics</label>
+        <label><input type="checkbox" id="blockAnnoyances" /> Cookie &amp; popup annoyances</label>
+        <label><input type="checkbox" id="stripTrackingParams" /> Strip URL tracking params</label>
+        <label><input type="checkbox" id="hideCosmetic" /> Hide ad spaces (CSS)</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Toolbar</legend>
+        <label><input type="checkbox" id="showBadge" /> Show blocked count badge</label>
+      </fieldset>
+
+      <fieldset id="allowlistBox" hidden>
+        <legend>Paused sites</legend>
+        <ul id="allowlist"></ul>
+      </fieldset>
+    </main>
+    <script src="settings.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

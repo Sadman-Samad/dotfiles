@@ -1,0 +1,48 @@
+[
+  {
+    "id": 1,
+    "priority": 2,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "transform": {
+          "queryTransform": {
+            "removeParams": [
+              "utm_source",
+              "utm_medium",
+              "utm_campaign",
+              "utm_term",
+              "utm_content",
+              "utm_id",
+              "fbclid",
+              "gclid",
+              "gbraid",
+              "wbraid",
+              "dclid",
+              "msclkid",
+              "yclid",
+              "mc_cid",
+              "mc_eid",
+              "_hsenc",
+              "_hsmi",
+              "igshid",
+              "ref_src",
+              "ref_url",
+              "vero_id",
+              "mkt_tok",
+              "oly_enc_id",
+              "oly_anon_id",
+              "rb_clickid",
+              "s_cid"
+            ]
+          }
+        }
+      }
+    },
+    "condition": {
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  }
+]
