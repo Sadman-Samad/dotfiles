@@ -1,0 +1,109 @@
+/*
+ * Lian WhatsApp Privacy — visual rules.
+ *
+ * Fail-closed by design: every category is blurred by default, including
+ * before content.js has run or read storage. A category is only unblurred
+ * when content.js sets data-lp-<category>="0" on <html> from validated
+ * settings. If storage is corrupt or JS fails, chats stay blurred.
+ *
+ * No per-element JS: these selectors track WhatsApp's live DOM for free,
+ * so there is no MutationObserver and no flicker on new messages.
+ */
+
+:root {
+  --lp-blur: 12px;
+}
+
+/* ---------- Messages in the open conversation ---------- */
+[data-id] {
+  filter: blur(var(--lp-blur)) !important;
+}
+html[data-lp-messages="0"] [data-id] {
+  filter: none !important;
+}
+
+/* ---------- Last-message preview & name in the chat list ---------- */
+/* Located per-leaf by content.js (WhatsApp keeps moving these elements
+   in the DOM). Classes keep the two settings strictly separate: the
+   name leaf and the preview leaf are different elements. */
+.lp-preview,
+.lp-name {
+  filter: blur(var(--lp-blur)) !important;
+}
+html[data-lp-reveal="hold"] .lp-preview:active,
+html[data-lp-reveal="hold"] .lp-name:active {
+  filter: none !important;
+}
+html[data-lp-reveal="hover"] .lp-preview:hover,
+html[data-lp-reveal="hover"] .lp-name:hover {
+  filter: none !important;
+}
+
+/* ---------- Contact / group names ---------- */
+/* Chat-list names are handled per-leaf by content.js (.lp-name above);
+   this covers only the open-chat header. */
+header [data-testid="conversation-info-header-chat-title"],
+header [data-testid="conversation-info-header-chat-subtitle"] {
+  filter: blur(var(--lp-blur)) !important;
+}
+html[data-lp-names="0"] header [data-testid="conversation-info-header-chat-title"],
+html[data-lp-names="0"] header [data-testid="conversation-info-header-chat-subtitle"] {
+  filter: none !important;
+}
+
+/* ---------- Profile pictures ---------- */
+[aria-label="Chat list"] img[draggable="false"]:not([crossorigin="anonymous"]),
+header img[draggable="false"]:not([crossorigin="anonymous"]) {
+  filter: blur(var(--lp-blur)) !important;
+}
+html[data-lp-avatars="0"] [aria-label="Chat list"] img[draggable="false"]:not([crossorigin="anonymous"]),
+html[data-lp-avatars="0"] header img[draggable="false"]:not([crossorigin="anonymous"]) {
+  filter: none !important;
+}
+
+/* ---------- Images inside messages ---------- */
+[data-id] img:not([crossorigin="anonymous"]),
+[data-id] video:not([crossorigin="anonymous"]) {
+  filter: blur(var(--lp-blur)) !important;
+}
+html[data-lp-images="0"] [data-id] img:not([crossorigin="anonymous"]),
+html[data-lp-images="0"] [data-id] video:not([crossorigin="anonymous"]) {
+  filter: none !important;
+}
+
+/* ---------- Media gallery in contact / group info ---------- */
+[title="Contact info"] img:not([crossorigin="anonymous"]),
+[title="Group info"] img:not([crossorigin="anonymous"]) {
+  filter: blur(var(--lp-blur)) !important;
+}
+html[data-lp-gallery="0"] [title="Contact info"] img:not([crossorigin="anonymous"]),
+html[data-lp-gallery="0"] [title="Group info"] img:not([crossorigin="anonymous"]) {
+  filter: none !important;
+}
+
+/* ---------- Panic lock (blur everything) ---------- */
+html[data-lp-entire="1"] body,
+html[data-lp-autolock="1"] body {
+  filter: blur(calc(var(--lp-blur) * 1.5)) !important;
+}
+
+/* ---------- Intentional reveal ---------- */
+/* hold (default): press-and-hold or keyboard-focus a blurred item to peek.
+   A passing glance or a screenshot at rest never reveals it. */
+html[data-lp-reveal="hold"] [data-id]:active,
+html[data-lp-reveal="hold"] [data-id]:focus-within,
+html[data-lp-reveal="hold"] [role="gridcell"][aria-colindex="1"]:active,
+html[data-lp-reveal="hold"] [role="gridcell"][aria-colindex="1"]:focus-within,
+html[data-lp-reveal="hold"] [role="gridcell"][aria-colindex="2"]:active,
+html[data-lp-reveal="hold"] [role="gridcell"][aria-colindex="2"]:focus-within {
+  filter: none !important;
+}
+
+/* hover: parity with classic privacy extensions, weaker on purpose. */
+html[data-lp-reveal="hover"] [data-id]:hover,
+html[data-lp-reveal="hover"] [role="gridcell"][aria-colindex="1"]:hover,
+html[data-lp-reveal="hover"] [role="gridcell"][aria-colindex="2"]:hover {
+  filter: none !important;
+}
+
+/* never: no reveal rule exists; unlock via popup or Alt+L. */

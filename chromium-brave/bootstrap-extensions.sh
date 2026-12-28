@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Populates ~/.config/chromium-brave/extensions/ with:
-#   1. The three extensions from the real Brave profile (ColorZilla, Meta Pixel
-#      Helper, Privacy Extension For WhatsApp Web).
+#   1. The two extensions from the real Brave profile (ColorZilla, Meta Pixel
+#      Helper). (The WhatsApp privacy extension is our own, in
+#      extensions/lian-whatsapp-privacy/ in this repo.)
 #   2. uBlock Origin Lite (MV3) from the Chrome Web Store.
 #
 # Each extension's manifest.json has its `update_url` stripped so Chromium
@@ -65,7 +66,6 @@ PY
 echo "Populating extensions from Brave profile:"
 copy_from_brave bhlhnicpbhignbdhedgjhgdocnmhomnp   # ColorZilla
 copy_from_brave fdgfkebogiimcoedlicjlajpkdmockpc   # Meta Pixel Helper
-copy_from_brave mbcghjiodcjankhkllfohcgnckhdbkmi   # Privacy Extension For WhatsApp Web
 
 echo "Fetching from Chrome Web Store:"
 fetch_from_cws  ddkjiahejlhfcafbddmgiahcphecmpfh   # uBlock Origin Lite (MV3)
