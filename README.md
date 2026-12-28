@@ -17,8 +17,9 @@ cd ~/dotfiles
 Or apply individual packages with [GNU Stow](https://www.gnu.org/software/stow/):
 
 ```bash
-./stowup      # stow all packages (symlinks configs into ~)
-./stowDown    # unstow all packages
+./stowup            # stow all packages (symlinks configs into ~)
+./stowDown          # unstow all packages
+./ai-cli/link.sh    # symlink AI CLI configs + wire global skills for all CLIs
 ```
 
 ## Packages
@@ -34,6 +35,7 @@ Or apply individual packages with [GNU Stow](https://www.gnu.org/software/stow/)
 | `git` | git identity |
 | `bin` | helper scripts (~/.local/script, ~/bin) |
 | `vscode` | VSCode keybindings/settings |
+| `ai-cli` | portable AI CLI configs (Claude, Codex, Antigravity/Gemini, Muse, OpenCode, Karigor) + shared global skills linker (`./ai-cli/link.sh`) |
 
 ## Capturing live KDE config after changes
 

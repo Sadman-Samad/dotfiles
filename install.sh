@@ -194,6 +194,12 @@ apply_dotfiles() {
     # Apply configurations using stow
     print_info "Applying dotfiles with stow..."
     ./stowup
+
+    # Link portable AI CLI configs and global skills
+    if [ -x "./ai-cli/link.sh" ]; then
+        print_info "Linking AI CLI configs and global skills..."
+        ./ai-cli/link.sh
+    fi
     
     print_success "Dotfiles applied successfully"
 }

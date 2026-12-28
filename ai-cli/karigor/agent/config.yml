@@ -1,0 +1,11 @@
+symbolPreset: unicode
+theme: 
+  dark: titanium
+  light: light
+setupVersion: 1
+modelRoles: 
+  default: karigor/karigor-free
+  slow: ollama/glm-4.7-flash-80k:latest
+contextPromotion: 
+  enabled: false
+defaultThinkingLevel: auto

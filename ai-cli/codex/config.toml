@@ -1,0 +1,22 @@
+[tui]
+screen_reader_detection_done = true
+
+[tui.model_availability_nux]
+"gpt-6.1-sol" = 1
+
+[projects."/home/sadman/Documents/kube-app-flutter"]
+trust_level = "trusted"
+
+[projects."/home/sadman/Documents/University/agent-hub"]
+trust_level = "trusted"
+
+[projects."/home/sadman/Documents/app-user-react"]
+trust_level = "trusted"
+
+[mcp_servers.gflow]
+command = "/home/sadman/.local/bin/gflow"
+args = ["mcp", "run"]
+tool_timeout_sec = 900
+[mcp_servers.gflow.env]
+CHROME_BINARY = "/usr/bin/chromium"
+GFLOW_CLI_PROFILE = "personal"

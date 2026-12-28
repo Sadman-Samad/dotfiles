@@ -1,0 +1,12 @@
+{
+  "model": "Gemini 4 Neon (XHigh)",
+  "trustedWorkspaces": [
+    "/home/sadman",
+    "/home/sadman/Documents/University",
+    "/home/sadman/Documents/University/PeerDrop",
+    "/home/sadman/Documents/University/agent-hub",
+    "/home/sadman/Documents/University/compiler",
+    "/home/sadman/Documents/University/readers-writers-simulator",
+    "/home/sadman/Documents/University/OS Lab"
+  ]
+}

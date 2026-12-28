@@ -14,6 +14,7 @@ GNU Stow packages; each top-level dir maps to `$HOME`. Key packages:
 | `alacritty` `kitty` `ghostty` `wezterm` | terminal configs | daily drivers: Ghostty, Kitty, Alacritty |
 | `zsh` `bash` `p10k` `tmux` `nvim` `git` `vscode` `rofi` `fcitx5` | shells/editor/tools | nvim is LazyVim (`lazy-lock.json` committed) |
 | `bin` | helper scripts | `capture-kde-config`, `sync-kde-config`, `kde-shortcuts`, `apply-shortcuts-preset`, `gen-lockscreen-stills` |
+| `ai-cli` | `~/.claude`, `~/.codex`, `~/.gemini`, `~/.config/{muse,opencode}`, `~/.karigor/agent`, `~/.agents/skills` | portable AI CLI configs (no tokens/DBs) + `./ai-cli/link.sh` wiring global skills from `agent-hub/.agents/skills` |
 
 ## Setup
 
@@ -21,6 +22,7 @@ GNU Stow packages; each top-level dir maps to `$HOME`. Key packages:
 ./install.sh   # deps, yay, packages, then stowup — full fresh-Arch bootstrap
 ./stowup       # stow ALL packages (takes NO package args; fixed list inside)
 ./stowDown     # unstow all
+./ai-cli/link.sh [skills-dir]  # symlink AI CLI configs + global skills (default: ~/Documents/University/agent-hub/.agents/skills)
 stow -t ~ <pkg>  # manual single package
 ```
 

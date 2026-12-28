@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "projects": {
+    "/home/sadman": {
+      "decision": "trusted"
+    },
+    "/home/sadman/Documents/University": {
+      "decision": "trusted"
+    },
+    "/home/sadman/Documents/University/PeerDrop": {
+      "decision": "trusted"
+    },
+    "/home/sadman/Documents/University/agent-hub": {
+      "decision": "trusted"
+    },
+    "/home/sadman/Documents/University/readers-writers-simulator": {
+      "decision": "trusted"
+    },
+    "/home/sadman/Documents/University/rust_red_dust": {
+      "decision": "trusted"
+    }
+  }
+}

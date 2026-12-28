@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "gflow": {
+      "args": [
+        "mcp",
+        "run"
+      ],
+      "command": "/home/sadman/.local/bin/gflow",
+      "disabled": false,
+      "env": {
+        "CHROME_BINARY": "/usr/bin/chromium",
+        "GFLOW_CLI_PROFILE": "personal"
+      }
+    }
+  }
+}
