@@ -1,0 +1,60 @@
+/*
+ * Lian AdBlocker — pure-CSS cosmetic hiding.
+ *
+ * Fail-closed until content.js applies validated settings from storage:
+ * cosmetic ad slots stay hidden unless data-la-paused="1" or
+ * data-la-cosmetic="0" is set on <html>. Zero MutationObserver overhead.
+ */
+
+/* ---------- Cosmetic ad slots & sponsored widgets ---------- */
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) ins.adsbygoogle,
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) [id^="google_ads_iframe"],
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) [id^="div-gpt-ad"],
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) [data-google-query-id],
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) [data-ad-slot],
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) amp-ad,
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) amp-embed[type="taboola"],
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) amp-embed[type="outbrain"],
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) iframe[src*="doubleclick.net"],
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) iframe[src*="googlesyndication.com"],
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) iframe[src*="amazon-adsystem.com"],
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) iframe[src*="criteo.com"],
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) iframe[src*="taboola.com"],
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) iframe[src*="outbrain.com"],
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) iframe[src*="adnxs.com"],
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) iframe[src*="pubmatic.com"],
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) iframe[src*="rubiconproject.com"],
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) .OUTBRAIN,
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) [data-widget-id^="outbrain"],
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) [id^="taboola-"],
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) .trc_related_container,
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) [id^="mgid_"],
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) [id^="rc-widget-"],
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) .carbon-wrap,
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) #carbonads,
+/* YouTube ad containers */
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) ytd-ad-slot-renderer,
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) ytd-in-feed-ad-layout-renderer,
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) ytd-promoted-sparkles-web-renderer,
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) ytd-promoted-video-renderer,
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) ytd-display-ad-renderer,
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) ytd-action-companion-ad-renderer,
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) ytd-companion-slot-renderer,
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) ytd-banner-promo-renderer,
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) #masthead-ad,
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) #player-ads,
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) .ytp-ad-overlay-container,
+html:not([data-la-paused="1"]):not([data-la-cosmetic="0"]) .ytp-ad-message-container {
+  display: none !important;
+}
+
+/* ---------- Cookie-consent & annoyance banners ---------- */
+html:not([data-la-paused="1"]):not([data-la-annoyances="0"]) #onetrust-consent-sdk,
+html:not([data-la-paused="1"]):not([data-la-annoyances="0"]) #CybotCookiebotDialog,
+html:not([data-la-paused="1"]):not([data-la-annoyances="0"]) #qc-cmp2-container,
+html:not([data-la-paused="1"]):not([data-la-annoyances="0"]) .fc-consent-root,
+html:not([data-la-paused="1"]):not([data-la-annoyances="0"]) #didomi-host,
+html:not([data-la-paused="1"]):not([data-la-annoyances="0"]) #usercentrics-root,
+html:not([data-la-paused="1"]):not([data-la-annoyances="0"]) [id^="sp_message_container_"] {
+  display: none !important;
+}
