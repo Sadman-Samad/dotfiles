@@ -74,15 +74,20 @@
     if (current.autoLockOnBlur) setAutoLock(document.hidden);
   });
 
-  // ---------- Last-message preview (chat list) ----------
-  // WhatsApp keeps relocating the preview element, so CSS guesses miss.
-  // Find it structurally per row: the longest text leaf that is neither
-  // the contact/group name (mirrored in its title attribute) nor the
-  // time / unread count. The chat list is virtualised, so re-apply when
-  // mutations happen inside the list itself.
+  // ---------- Last-message preview & name (chat list) ----------
+  // Locate the contact/group name on Line 1 and blur the ENTIRE Line 2
+  // preview container per chat row (so emojis, 1-char messages, group
+  // sender prefixes, drafts, media/voice/call labels, and chats dated
+  // "Yesterday"/weekdays are never missed or partially revealed).
   var previewEls = new Set();
   var nameEls = new Set();
   var previewScheduled = false;
+  var listSeen = false;
+
+  var SIDEBAR_SELECTOR =
+    '#pane-side, [aria-label="Chat list"], [aria-label="Archived"], [aria-label="Search results."]';
+  var LIST_SELECTORS =
+    '[aria-label="Chat list"], [aria-label="Search results."], [aria-label="Archived"], #pane-side [role="grid"], #pane-side [role="list"]';
 
   function clearPreview() {
     previewEls.forEach(function (el) {
@@ -95,98 +100,228 @@
     nameEls.clear();
   }
 
-  function textLeaves(row) {
+  function isTimeOrDateOrCount(text) {
+    if (!text) return false;
+    var t = text.trim();
+    if (!t) return true;
+    if (/^\d{1,2}:\d{2}(\s*[ap]\.?m\.?)?$/i.test(t)) return true;
+    if (/^\d+\+?$/.test(t)) return true;
+    if (/^\d{1,4}[\/.\-]\d{1,2}[\/.\-]\d{1,4}$/.test(t)) return true;
+    if (
+      /^(yesterday|today|monday|tuesday|wednesday|thursday|friday|saturday|sunday|mon|tue|wed|thu|fri|sat|sun)$/i.test(
+        t
+      )
+    ) {
+      return true;
+    }
+    return false;
+  }
+
+  function isAvatarImg(img) {
+    return (
+      img.tagName === 'IMG' &&
+      img.getAttribute('draggable') === 'false' &&
+      img.getAttribute('crossorigin') !== 'anonymous' &&
+      !img.classList.contains('emoji') &&
+      !img.getAttribute('data-plain-text')
+    );
+  }
+
+  function hasAvatar(el) {
+    var imgs = el.querySelectorAll('img');
+    for (var i = 0; i < imgs.length; i++) {
+      if (isAvatarImg(imgs[i])) return true;
+    }
+    return false;
+  }
+
+  function hasAnyContent(el) {
+    if (!el) return false;
+    if ((el.textContent || '').trim().length > 0) return true;
+    return !!el.querySelector('img, svg');
+  }
+
+  function findNameEl(row) {
+    var col2 = row.querySelector('[role="gridcell"][aria-colindex="2"]');
+    if (col2) return col2;
+
+    var titled = row.querySelectorAll('span[title]');
+    for (var i = 0; i < titled.length; i++) {
+      var t = (titled[i].getAttribute('title') || titled[i].textContent || '').trim();
+      if (t && !isTimeOrDateOrCount(t)) return titled[i];
+    }
+
     var nodes = row.querySelectorAll('span, div');
-    var leaves = [];
-    for (var i = 0; i < nodes.length; i++) {
-      var el = nodes[i];
+    for (var j = 0; j < nodes.length; j++) {
+      var el = nodes[j];
       if (el.childElementCount > 0) continue;
-      var text = (el.textContent || '').trim();
-      if (text.length < 2) continue;
-      leaves.push({ el: el, text: text });
+      var txt = (el.textContent || '').trim();
+      if (txt && !isTimeOrDateOrCount(txt)) return el;
     }
-    return leaves;
+    return null;
   }
 
-  function isTimeOrCount(text) {
-    return /^\d{1,2}:\d{2}/.test(text) || /^\d+$/.test(text);
+  // Walk up from nameEl inside row to find the container whose sibling(s)
+  // sit vertically below nameEl (handles both stacked Line 1/Line 2 flex
+  // layouts, flat CSS Grid rows, and 3-line Community rows).
+  function findPreviewContainers(row, nameEl) {
+    var results = [];
+
+    if (nameEl) {
+      var node = nameEl;
+      while (node && node !== row && node.parentElement) {
+        var parent = node.parentElement;
+        if (hasAvatar(parent)) break;
+        var r1 = node.getBoundingClientRect();
+        var sib = node.nextElementSibling;
+        while (sib) {
+          if (!sib.contains(nameEl) && !nameEl.contains(sib) && !hasAvatar(sib)) {
+            var isBelow = false;
+            var r2 = sib.getBoundingClientRect();
+            if (r1.height > 0 && r2.height > 0) {
+              // Preview sits vertically below the name row, whereas the
+              // timestamp sits on the same horizontal band as the name.
+              isBelow = r2.top >= r1.top + Math.min(10, r1.height * 0.45);
+            } else {
+              // Fallback when layout geometry is unavailable (e.g. offscreen):
+              var sibTxt = (sib.textContent || '').trim();
+              isBelow =
+                !isTimeOrDateOrCount(sibTxt) ||
+                !!sib.querySelector('[role="gridcell"][aria-colindex="1"], img, svg');
+            }
+            if (isBelow) results.push(sib);
+          }
+          sib = sib.nextElementSibling;
+        }
+        if (results.length) return results;
+        node = parent;
+      }
+    }
+
+    // Gridcell fallback: WhatsApp's preview row often wraps [aria-colindex="1"].
+    var col1 = row.querySelector('[role="gridcell"][aria-colindex="1"]');
+    if (col1) {
+      var p = col1.parentElement;
+      if (
+        p &&
+        p !== row &&
+        row.contains(p) &&
+        (!nameEl || (!p.contains(nameEl) && !nameEl.contains(p))) &&
+        !hasAvatar(p)
+      ) {
+        return [p];
+      }
+      if (!nameEl || (!col1.contains(nameEl) && !nameEl.contains(col1))) {
+        return [col1];
+      }
+    }
+
+    // Last-resort fallback: blur every preview element/leaf/emoji after nameEl
+    // (including 1-char text and inline emojis, never just one single leaf).
+    var candidates = row.querySelectorAll('span[title], span, div, img');
+    var seenName = !nameEl;
+    for (var i = 0; i < candidates.length; i++) {
+      var el = candidates[i];
+      if (el === nameEl || (nameEl && nameEl.contains(el))) {
+        seenName = true;
+        continue;
+      }
+      if (!seenName) continue;
+      if (nameEl && el.contains(nameEl)) continue;
+      if (el.tagName === 'IMG') {
+        if (!isAvatarImg(el)) results.push(el);
+        continue;
+      }
+      if (el.childElementCount > 0) continue;
+      var txt = (el.textContent || '').trim();
+      if (txt && !isTimeOrDateOrCount(txt)) results.push(el);
+    }
+    return results;
   }
 
-  // The name is the first line of a chat row: WhatsApp mirrors it in the
-  // title attribute; otherwise it is the first real text leaf.
-  function findNameLeaf(leaves) {
-    var first = null;
-    for (var i = 0; i < leaves.length; i++) {
-      var leaf = leaves[i];
-      if (isTimeOrCount(leaf.text)) continue;
-      if (leaf.el.title && leaf.el.title.trim() === leaf.text) return leaf;
-      if (!first) first = leaf;
+  function collectRows() {
+    var lists = document.querySelectorAll(LIST_SELECTORS);
+    var rowSet = new Set();
+    for (var l = 0; l < lists.length; l++) {
+      var list = lists[l];
+      var rows = list.querySelectorAll('[role="listitem"]');
+      if (!rows.length) rows = list.querySelectorAll('[role="row"]');
+      if (!rows.length) rows = list.querySelectorAll(':scope > div > div');
+      for (var r = 0; r < rows.length; r++) {
+        rowSet.add(rows[r]);
+      }
     }
-    return first;
-  }
-
-  // The preview is the second line: the longest text leaf after the name.
-  // Positional matching keeps a short preview ("ok") from being mistaken
-  // for the name, and keeps the name from being taken as the preview, so
-  // the two settings always act separately.
-  function findPreviewLeaf(leaves, nameLeaf) {
-    var best = null;
-    var nameIndex = nameLeaf ? leaves.indexOf(nameLeaf) : -1;
-    for (var i = 0; i < leaves.length; i++) {
-      var leaf = leaves[i];
-      if (leaf === nameLeaf || i < nameIndex) continue;
-      if (isTimeOrCount(leaf.text)) continue;
-      if (!best || leaf.text.length > best.text.length) best = leaf;
-    }
-    return best;
+    return Array.from(rowSet);
   }
 
   function applyPreview() {
-    var list = document.querySelector('[aria-label="Chat list"]');
-    if (!list) return;
-    clearPreview();
-    var rows = list.querySelectorAll(
-      '[role="row"], [role="listitem"], [role="gridcell"]'
-    );
-    if (!rows.length) rows = list.querySelectorAll(':scope > div > div');
-    for (var i = 0; i < rows.length; i++) {
-      var leaves = textLeaves(rows[i]);
-      if (!leaves.length) continue;
-      var nameLeaf = findNameLeaf(leaves);
-      var previewLeaf = findPreviewLeaf(leaves, nameLeaf);
-      if (
-        current.blurLastMessagePreview &&
-        previewLeaf &&
-        !previewEls.has(previewLeaf.el)
-      ) {
-        previewLeaf.el.classList.add('lp-preview');
-        previewEls.add(previewLeaf.el);
+    var rows = collectRows();
+    if (!rows.length) {
+      if (document.querySelector(SIDEBAR_SELECTOR)) {
+        listSeen = true;
       }
-      if (current.blurNames && nameLeaf && !nameEls.has(nameLeaf.el)) {
-        nameLeaf.el.classList.add('lp-name');
-        nameEls.add(nameLeaf.el);
+      return;
+    }
+    listSeen = true;
+    clearPreview();
+
+    for (var i = 0; i < rows.length; i++) {
+      var row = rows[i];
+      var nameEl = findNameEl(row);
+      var previews = findPreviewContainers(row, nameEl);
+
+      if (current.blurLastMessagePreview) {
+        for (var p = 0; p < previews.length; p++) {
+          var pel = previews[p];
+          if (
+            pel &&
+            hasAnyContent(pel) &&
+            !previewEls.has(pel) &&
+            (!nameEl || (!pel.contains(nameEl) && !nameEl.contains(pel)))
+          ) {
+            pel.classList.add('lp-preview');
+            previewEls.add(pel);
+          }
+        }
+      }
+
+      if (current.blurNames && nameEl && !nameEls.has(nameEl)) {
+        nameEl.classList.add('lp-name');
+        nameEls.add(nameEl);
       }
     }
+
+    root.dataset.lpListReady = '1';
   }
 
   function schedulePreview() {
     if (previewScheduled) return;
     previewScheduled = true;
-    requestAnimationFrame(function () {
+    Promise.resolve().then(function () {
       previewScheduled = false;
       applyPreview();
     });
   }
 
+  document.addEventListener('DOMContentLoaded', schedulePreview);
+  window.addEventListener('focus', schedulePreview);
+
+  function isInSidebar(node) {
+    if (!node) return false;
+    var el = node.nodeType === 1 ? node : node.parentElement;
+    if (!el || !el.closest) return false;
+    return !!el.closest(SIDEBAR_SELECTOR);
+  }
+
   var previewObserver = new MutationObserver(function (mutations) {
+    if (!listSeen) {
+      if (document.querySelector(SIDEBAR_SELECTOR)) {
+        schedulePreview();
+      }
+      return;
+    }
     for (var i = 0; i < mutations.length; i++) {
-      var t = mutations[i].target;
-      if (
-        t &&
-        t.nodeType === 1 &&
-        t.closest &&
-        t.closest('[aria-label="Chat list"]')
-      ) {
+      if (isInSidebar(mutations[i].target)) {
         schedulePreview();
         return;
       }
@@ -194,6 +329,16 @@
   });
   previewObserver.observe(document.documentElement, {
     childList: true,
-    subtree: true
+    subtree: true,
+    characterData: true
   });
+
+  // Virtualised chat lists recycle rows during scroll; re-tag smoothly.
+  document.addEventListener(
+    'scroll',
+    function (e) {
+      if (isInSidebar(e.target)) schedulePreview();
+    },
+    true
+  );
 })();

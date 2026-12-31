@@ -23,15 +23,25 @@ html[data-lp-messages="0"] [data-id] {
 }
 
 /* ---------- Last-message preview & name in the chat list ---------- */
-/* Located per-leaf by content.js (WhatsApp keeps moving these elements
-   in the DOM). Classes keep the two settings strictly separate: the
-   name leaf and the preview leaf are different elements. */
+/* Fail-closed before content.js tags rows on first paint, then handled per
+   chat-row line by content.js so name and preview stay strictly separate. */
+html:not([data-lp-list-ready="1"]):not([data-lp-preview="0"])
+  #pane-side
+  div:not([role="row"]):not([role="listitem"]):not(:has([role="gridcell"][aria-colindex="2"])):has(> [role="gridcell"][aria-colindex="1"]),
 .lp-preview,
 .lp-name {
   filter: blur(var(--lp-blur)) !important;
 }
+html[data-lp-preview="0"] .lp-preview {
+  filter: none !important;
+}
+html[data-lp-names="0"] .lp-name {
+  filter: none !important;
+}
 html[data-lp-reveal="hold"] .lp-preview:active,
-html[data-lp-reveal="hold"] .lp-name:active {
+html[data-lp-reveal="hold"] .lp-preview:focus-within,
+html[data-lp-reveal="hold"] .lp-name:active,
+html[data-lp-reveal="hold"] .lp-name:focus-within {
   filter: none !important;
 }
 html[data-lp-reveal="hover"] .lp-preview:hover,
